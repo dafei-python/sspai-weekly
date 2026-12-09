@@ -12,7 +12,7 @@
 
 - 少数派：标签接口 `sspai.com/api/v1/article/tag/page/get` + 整站 feed 兜底，按标题前缀过滤。
 - 喷嚏图卦：`dapenti.com/blog/member-search/api.asp?channel=tugua` 列表 + 文章页正文。
-- iDaily：`idaily-cdn.idailycdn.com/api/list/v3/iphone/zh-hans`；图床对非浏览器 UA 防盗链，默认经 wsrv.nl 输出 1600px 图片。
+- iDaily：`idaily-cdn.idailycdn.com/api/list/v3/iphone/zh-hans`；图片直连图床（又拍云 CDN）的 1920px 封面，避免 wsrv.nl 代理在部分网络下不稳定。
 
 ## 本地生成
 

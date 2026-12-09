@@ -3,8 +3,8 @@
 
 数据来源：iDaily 官方公开接口
     https://idaily-cdn.idailycdn.com/api/list/v3/iphone/zh-hans
-图片：iDaily 图床（yupoo）对非浏览器 UA 有防盗链，默认经 wsrv.nl 代理输出
-    1600px JPEG；设置 IDAILY_ORIGINAL_IMG=1 可改用原图地址。
+图片：默认直连 iDaily 图床（又拍云 CDN）的 1920px 封面，国内可直连；
+    设置 IDAILY_PROXY=1 可改经 wsrv.nl 代理输出 1600px JPEG。
 
 用法：
     python3 idaily_feed.py            # 输出 idaily.xml
@@ -30,7 +30,7 @@ UA = (
     "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) "
     "AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
 )
-USE_PROXY = os.environ.get("IDAILY_ORIGINAL_IMG", "") != "1"
+USE_PROXY = os.environ.get("IDAILY_PROXY", "") == "1"
 PROXY = "https://wsrv.nl/?url={}&w=1600&output=jpg"
 
 
@@ -111,9 +111,9 @@ def main() -> int:
         if not ts:
             continue
         img = image_url(
-            ui.get("cover_landscape_hd_4k")
-            or entry.get("cover_landscape_hd")
+            entry.get("cover_landscape_hd")
             or entry.get("cover_landscape")
+            or ui.get("cover_landscape_hd_4k")
             or ""
         )
         body = str(entry.get("content") or "").strip()
