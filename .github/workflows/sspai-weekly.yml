@@ -1,4 +1,4 @@
-name: 更新订阅源（少数派 / 喷嚏图卦 / iDaily）
+name: 更新订阅源（少数派 / 喷嚏图卦 / iDaily / 极客公园 / Matrix）
 
 on:
   schedule:
@@ -13,6 +13,8 @@ on:
       - feed.xml
       - dapenti-tugua.xml
       - idaily.xml
+      - geekpark.xml
+      - sspai-matrix.xml
   workflow_dispatch:
 
 permissions:
@@ -49,11 +51,23 @@ jobs:
           FEED_URL: https://dafei-python.github.io/sspai-weekly/idaily.xml
         run: python3 idaily_feed.py idaily.xml
 
+      - name: 生成极客公园
+        continue-on-error: true
+        env:
+          FEED_URL: https://dafei-python.github.io/sspai-weekly/geekpark.xml
+        run: python3 geekpark_feed.py geekpark.xml
+
+      - name: 生成少数派 Matrix
+        continue-on-error: true
+        env:
+          FEED_URL: https://dafei-python.github.io/sspai-weekly/sspai-matrix.xml
+        run: python3 sspai_matrix_feed.py sspai-matrix.xml
+
       - name: 提交更新
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add feed.xml dapenti-tugua.xml idaily.xml
+          git add feed.xml dapenti-tugua.xml idaily.xml geekpark.xml sspai-matrix.xml
           git diff --cached --quiet || git commit -m "chore: 更新订阅源"
           git pull --rebase --autostash origin main
           git push
@@ -61,7 +75,7 @@ jobs:
       - name: 刷新 CDN 缓存
         continue-on-error: true
         run: |
-          for f in feed.xml dapenti-tugua.xml idaily.xml; do
+          for f in feed.xml dapenti-tugua.xml idaily.xml geekpark.xml sspai-matrix.xml; do
             curl -sS "https://purge.jsdelivr.net/gh/${{ github.repository }}@main/$f" || true
           done
 
@@ -71,8 +85,8 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git fetch origin gh-pages
           git checkout -B gh-pages origin/gh-pages
-          git checkout main -- feed.xml dapenti-tugua.xml idaily.xml
-          git add feed.xml dapenti-tugua.xml idaily.xml
+          git checkout main -- feed.xml dapenti-tugua.xml idaily.xml geekpark.xml sspai-matrix.xml
+          git add feed.xml dapenti-tugua.xml idaily.xml geekpark.xml sspai-matrix.xml
           git diff --cached --quiet || git commit -m "pages: 同步订阅源"
           git push origin gh-pages
           git checkout main
