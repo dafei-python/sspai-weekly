@@ -6,8 +6,165 @@
 <atom:link href="https://dafei-python.github.io/sspai-weekly/geekpark.xml" rel="self" type="application/rss+xml"/>
 <description>极客公园（全文，图片为 800px webp 缩略图）</description>
 <language>zh-CN</language>
-<lastBuildDate>Tue, 22 Dec 2026 16:20:15 +0800</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 17:58:02 +0800</lastBuildDate>
 <ttl>60</ttl>
+<item>
+<title><![CDATA[我们试了拓竹版「扫一扫」，比想象中好玩]]></title>
+<link>http://www.geekpark.net/news/375789</link>
+<guid isPermaLink="true">http://www.geekpark.net/news/375789</guid>
+<pubDate>Tue, 22 Dec 2026 17:58:02 +0800</pubDate>
+<description><![CDATA[<section data-mpa-template="t">
+<section data-pm-slice="3 5 []">
+<section><strong>作者｜苏子华</strong><strong><br /></strong></section>
+<section><strong>编辑｜郑玄</strong></section>
+</section>
+</section>
+<p>电影《侏罗纪公园》里有一个著名的设定：科学家从琥珀里的蚊子身上提取恐龙 DNA，再通过技术手段让已经灭绝的恐龙重新出现。</p>
+<p>虽然是科幻，但它跟 3D 扫描和 3D 打印的组合特别像。比如，对于一块已经停产的汽车零件，或一件艺术家雕塑，可以先用 3D 扫描仪扫描成数字模型，相当于「提取 DNA」，再将数字模型用 3D 打印机重新制造出来。</p>
+<p>这也有点像物理世界里的「复制、粘贴」。被复制的不再是一段文字、一张图片，而是一个真实存在的物体。</p>
+<p>如果可以，谁不想拥有这套能力？</p>
+<p>这套流程里，用于「粘贴」的 3D 打印机大家都用过或听说过，但用来「复制」的 3D 扫描对于大多数人来说，实在有些陌生和遥远了。</p>
+<p>很多人是不知道有这类产品存在的。我特地去问了学艺术的朋友，知道 3D 扫描仪是啥吗？对方疑惑。我说，它能把你做的雕塑作品，变成 3D 模型，然后无限「复制、粘贴」打印出来。朋友听闻，瞬间来了兴致。</p>
+<p>有些时候，需求不是不存在，是解决方案远在我们的视野之外。</p>
+<p>有懂行的朋友告诉我，3D 扫描仪的应用场景其实比较广泛，只是一直不出名。比如，汽车厂做停产零件的逆向设计、模具检测、文物数字化、修补残缺的造像、牙科做隐形正畸的牙模都在用，全球一年是 50 亿美元上下的市场。</p>
+<p>之所以让人感觉如此遥远，一方面专业 3D 扫描仪价格动辄几十万；另一方面是硬件操作复杂，而且扫描之后还需要学习一系类的配套软件和术语。</p>
+<p>在过去，使用扫描仪的时候，光源怎么选、扫描距离怎么控制、不同表面如何处理、数据怎样对齐，扫描完成之后又该如何修补网格、去除噪点、封闭模型，每一步都要经验，这活儿基本只面向工程师。</p>
+<p>变化发生在这两年：专业经验正被软件和 AI 接管。就像 ChatGPT 已经可以自己操作很多门槛很高的专业软件了。这件事的意义是，当一个人不用专业训练，就能把实物变成可编辑的 3D 模型，那个人制造的能力会不会被抬高到一个新的层级？</p>
+<p>11 月末，擅长把工业级产品做出消费级体验的拓竹，发布了他们首款手持 3D 扫描仪 S1，号称能把这事儿变简单。</p>
+<p>我不知道这些公司如何定义「简单」。我对「简单」的定义是，普通人不需要学习，也能够玩起来；达不到的，都归类为「复杂」。</p>
+<p>我们第一时间体验了这款产品，究竟能否让我随意复制、改造身边的万物？接下来，说说这款产品和使用感受。</p>
+<section>
+<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/aa/19/aa19338117cd774a2fa43f841dcdecd3.png?imageView2/2/w/800/format/webp" /></p>
+<span data-mpa-action-id="mxo4p1ct19li" data-pm-slice="0 0 []"><img />拓竹 S1 扫描仪，可以单手操作</span></section>
+<section data-mpa-action-id="mxo4q4obdmc" data-pm-slice="0 0 []"></section>
+<section data-mpa-action-id="mxo4q4obdmc" data-pm-slice="0 0 []"></section>
+<section data-mpa-template="t" data-mpa-action-id="mxo4q4obvf5">
+<section data-mpa-template="t">
+<section>
+<section>
+<section>
+<section>
+<section></section>
+</section>
+</section>
+</section>
+</section>
+<h2><strong><span data-pm-slice="1 1 [&quot;para&quot;,{&quot;tagName&quot;:&quot;p&quot;,&quot;attributes&quot;:{&quot;style&quot;:&quot;margin: 25px 8px; text-align: justify; color: rgb(0, 0, 0); letter-spacing: 1px; font-size: 16px; line-height: 1.75;&quot;,&quot;mpa-paragraph-type&quot;:&quot;body&quot;},&quot;namespaceURI&quot;:&quot;http://www.w3.org/1999/xhtml&quot;,&quot;data-layout-id&quot;:null,&quot;data-dm-class&quot;:null}]">复制一个「大卫」，还剩几步？</span></strong></h2>
+</section>
+</section>
+<p>在 3D 扫描这方面，我完全是个新手。拆箱之后，我随手找了一件「大卫」的石膏摆件，扫描「复制」了一下，整个过程比我想像中的要简单许多。</p>
+<p>说说扫描的过程。首先，初次使用时，要先对着一块产品自带的标定版，按照屏幕上的提示，上下移动扫描仪进行校准，没有难度。拓竹的 S1 提供无线和有线两种连接模式。因为手边没有无线网卡，我就选择了将扫描仪通过它自带的数据线，直接连接在电脑上。</p>
+<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/88/dd/88ddfef2587e8a2579caca18d6d88669.png?imageView2/2/w/800/format/webp" /></p>
+<p>S1 的机身设计比较简洁，一共就 3 个按钮</p>
+<p><img /></p>
+<p>校准之后，可以在扫描仪 S1 的屏幕上，或者在拓竹电脑端的扫描仪软件 Bambu Scan 上，选择扫描对象，像这样：</p>
+<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/34/fe/34febdc534808f93feea7ce74384b52f.png?imageView2/2/w/800/format/webp" /></p>
+<p>&nbsp;</p>
+<p><img /><img /></p>
+<p>到这一步，依旧非常简单。S1 提供了 14 类场景预设，包括人脸、人体、桌面模型、迷你手办、大型模型、文物艺术品、小型零件、中大型零件、汽车零部件等等。</p>
+<p>选「人脸」，扫描仪就会自动选用红外散斑，选「零件」等就自动切到高功率蓝激光，你不需要知道为什么，只需要根据手头的物品，选择要扫的是什么、多大、要多细、有哪些特征就行了。</p>
+<p>机器自己会自动把相关的光源和参数配好。</p>
+<p>扫描之前，还得在实物表面或者实物周边的固定位置上贴上一些「标记点」，方便激光定位。下图「大卫」身上那些黑色小圆点就是「标记点」贴纸。</p>
+<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/7d/7a/7d7a73634835a289a68f1545f1468a43.jpg?imageView2/2/w/800/format/webp" /></p>
+<p><img /><img /></p>
+<p>然后，就可以对着「大卫」开始扫描了。Bambu Scan 上会实时显示扫描的进展：</p>
+<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/86/8a/868a9e564cce8584e2c997209c23597c.png?imageView2/2/w/800/format/webp" /></p>
+<p><img /><img /></p>
+<p>我只是粗略地环绕「大卫」扫描一圈，整个过程也就大概一两分钟。Bambu Scan 上的「大卫」三维图像逐渐完整，我就点击了结束按钮。然后，就可以自动得到它的「融合点云」&mdash;&mdash;就是把从不同角度扫描同一个物体得到的多份三维数据，拼接、对齐，最终合成一个完整的三维模型：</p>
+<p><img /><img /></p>
+<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/ab/17/ab17b0d9bf196054ef0751787223a2d7.png?imageView2/2/w/800/format/webp" /></p>
+<p>&nbsp;</p>
+<p>可以看到，扫描仪把地毯也给扫描进去了。以及，因为我是手扶着「大卫」的头进行了转动，扫描仪应该是把我的手也扫描了进去，因此它的头上也出现了一些杂乱的数据。</p>
+<p>获得了「融合点云」并没有办法直接打印。</p>
+<p>因为「点云」相当于是大量的三维坐标点。还需要通过软件，将这些点连接起来，生成由三角形组成的表面，经过修复和封闭处理，生成「网格模型」，才能真正变成一个可以在电脑里编辑、修改，并进一步交给 3D 打印机制造的数字模型。</p>
+<p>这一步，S1 也给自动化了，可以一键生成网格模型。同时，它提供了模型裁剪、孔洞修补与底座平整、雕刻之类的功能，都能在同一界面内直观完成。这一步和使用「美图秀秀」P 图的过程非常像，两者难度在一个水平线。</p>
+<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/23/15/2315e820899a0e3a261c579436e2c1ce.png?imageView2/2/w/800/format/webp" /></p>
+<p>这是简单清理后的网格模型</p>
+<p>&nbsp;</p>
+<p>然后，就可以一键导出到拓竹打印机的切片软件 Bambu Studio 里进行打印了。在 Bambu Studio 里，我将获得的 1:1 大小尺寸的「大卫」模型，更改到了更小的尺寸。展示一下复制、改造的成果：</p>
+<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/74/dc/74dc4f8f4130a7092f5d0326da489dbc.jpg?imageView2/2/w/800/format/webp" /></p>
+<p>&nbsp;</p>
+<p><img /><img />左边是「复制」的缩小版的大卫，右边是原版的石膏大卫。无论是 3D 扫描还是 3D 打印的过程，为了快速尝鲜，我都没有选择最「精细」的那一档，外加受制于小尺寸，打印出来的「复刻」品在精致程度上跟原版还弱了一些。</p>
+<p>一个小白的初次 3D 扫描体验就完成了。</p>
+<p>过去，每一环节的编辑功能几乎都有对应的付费软件存在。换句话说，扫描只是开始。真正让数据变得有用的，是后面的处理工作。这也解释了为什么 3D 扫描长期以来更多出现在专业工作室、制造企业和工程师的工作台上。</p>
+<p>这次复刻「大卫」的过程之所以很丝滑，我觉得很大原因在于 S1 将用户自己调试机器的过程做到了自动化，甚至「傻瓜化」。</p>
+<p>以及，Bambu Scan 将原本分散在不同专业软件中的一部分能力，整合进一个普通用户更容易接触的工作流。包括后续处理所需要快速速测量、雕刻、三维热力图等八项高级编辑功能，Bambu Scan 都做了免费开放。</p>
+<p>这是一个比较「反共识」的选择。</p>
+<p data-mpa-action-id="mxo5jqtc1ag4" data-pm-slice="0 0 []">可以说，它的工作流设计和软件商业模式，是我觉得最有可能改变市场格局的地方。</p>
+<p>以往，行业认为硬件的利润空间有限，要靠后续的软件订阅来收费，才更有想象空间。但拓竹没有在软件上再收一道钱。</p>
+<p>这个选择本身也说明了拓竹想让谁进来，以及他们在做扫描仪这个品类上的世界观。在实际体验中，能看到扫描出的点云、模型，在精度上依旧是有瑕疵的。显然，S1 想要服务的不是航空航天质检员那种级别的精度，而是创客、设计师、极客和普通消费者。它在工业精度和消费级易用性之间做了平衡。</p>
+<p>作为对比，传统专业设备通常要求使用者先理解设备，再开始工作。S1 则试图把一部分专业知识转移到软件里，让用户先描述自己的任务，再由软件帮助完成设置。</p>
+<p>这和过去智能手机、消费级相机的发展有些相似。</p>
+<p>早期摄影设备要求用户理解光圈、快门、焦距和曝光。自动对焦、场景识别和计算摄影逐渐成熟之后，更多人不需要掌握全部技术细节，也能获得可用的影像。</p>
+<p>当然，3D 扫描远比拍照复杂。不同材质、表面反光程度、物体尺寸和几何结构都会影响扫描结果，自动化预设也不意味着所有对象都能一次成功。但至少，设备开始尝试把专业经验封装成普通用户能够理解的简单操作。</p>
+<p>S1 比较值得学习的一个设计是，它不是让每个人都成为扫描工程师，而是让更多人有机会使用扫描技术。</p>
+<p>&nbsp;</p>
+<section data-mpa-template="t" data-mpa-action-id="mxo4xruoj4r">
+<section data-mpa-template="t">
+<section>
+<section>
+<section>
+<section>
+<section></section>
+</section>
+</section>
+</section>
+</section>
+<h2><strong><span data-pm-slice="1 1 [&quot;para&quot;,{&quot;tagName&quot;:&quot;p&quot;,&quot;attributes&quot;:{&quot;style&quot;:&quot;margin: 25px 8px; text-align: justify; color: rgb(0, 0, 0); letter-spacing: 1px; font-size: 16px; line-height: 1.75;&quot;,&quot;mpa-paragraph-type&quot;:&quot;body&quot;},&quot;namespaceURI&quot;:&quot;http://www.w3.org/1999/xhtml&quot;,&quot;data-layout-id&quot;:null,&quot;data-dm-class&quot;:null}]">AI 是背后的大变量</span></strong></h2>
+</section>
+</section>
+<p>写到这里，我基本上也就理解了拓竹为什么要做 3D 扫描仪。</p>
+<p>首先，可以从拓竹自身的生态闭环来解释 S1 的诞生。3D 打印是「虚拟到现实」，3D 扫描是「现实到虚拟」。两者连接起来，才形成一个可以往返的虚实回路。</p>
+<p>从这个角度看，市面上不缺精度更高的设备，也不缺更便宜的设备，缺的是一台让「扫一下」变成和「打印一下」同等自然、简单的消费级设备。</p>
+<p>这就好比拓竹最初通过 X1 系列把高速打印、机器视觉、自动化检测和多色打印等能力带入桌面级产品。它的意义不仅在于打印速度或单项参数的提升，更在于尝试重新组织一台 3D 打印机的使用体验。</p>
+<p>从 3D 打印机到 3D 扫描仪，实际上指向同一件事：降低从一个想法到一件实物之间的摩擦。拓竹逐渐建立的，是一套围绕桌面制造展开的产品体系。这也是为什么，理解拓竹不能只看某一代打印机或某一件单品。</p>
+<p>另外，我们可以将目光投向 2026 年的整个科技产业里，来理解 S1 诞生背后的外部推力。</p>
+<p>一个不能忽略的背景是，消费级 3D 扫描仪的市场规模仍然很小。2025 年全球 GMV 大约 1.5 亿美元，预计到 2030 年才到 4.2 亿美元左右。这个体量放在拓竹百亿营收面前几乎可以忽略不计。</p>
+<p>如果 S1 只是一笔「扫描仪生意」，它可能不值得拓竹在 2026 年这个时间点投入。而现在，AI 正在从两个方向彻底改写 3D 扫描的命运。</p>
+<p>一方面，过去两年，大语言模型和文生视频模型已经把互联网上的二维文本、图片和视频数据几乎榨干了。当 AI 开始向空间智能、具身智能以及 AIGC 3D 内容生成演进时，行业逐渐遇到一个问题：人类互联网上积累的高质量 3D 模型数据，实在是太匮乏了。</p>
+<p>真实的物理世界是三维的、有体积、有拓扑结构、有物理材质属性的。过去，获取一个高精度的 3D 资产，需要专业建模师在 Maya 或 Blender 里耗费数天时间手工布线。因此，通过 3D 扫描仪从现实世界获取数据，成为了许多行业共同的需求缺口。</p>
+<p>另一方面，AI 极大地降低了扫描数据的「后处理门槛」。早期的 3D 扫描仪之所以难用，很大程度上是因为扫描出来的原始点云是「脏」的&mdash;&mdash;充满了环境噪点、缺失的孔洞和扭曲的纹理。要把这些点云变成可用的模型，需要极强的专业软件操作能力。</p>
+<p>但随着 AI 和自动化算法的发展，如今的扫描软件已经能够通过 AI 推理，自动识别物体边界、智能剔除杂散噪点，甚至在扫描视角未能完全覆盖的盲区，根据物体的几何对称性和语义特征进行合理的「脑补」与孔洞修补。</p>
+<p>这也是为啥我们在 Bambu Scan 软件里体验到的那些功能，几乎都是「自动档」。</p>
+<p>这也符合了现在 AI 软件的进化趋势。毫不夸张地说，如今，我对 AI 的预期就是，它应该帮我操作各种专业复杂软件。一切专业软件都应该能够被 Agent 操作。如果不能 vibe coding 完成的，我基本都会考虑先放弃，等 AI 能力赶上来了，我再用。复杂操作和学习交给 AI，审美和喜好的表达，由自己来掌控。</p>
+<p>最后，AI 3D 模型解决的是「从零到一」的生成问题，但它解决不了「从一到精确」的问题。在真实的工业设计与个人创造中，我们想要的不是一个「像」某个零件的模型，而是一个和那个零件尺寸一致、可以装配、可以替换的模型。</p>
+<p>这件事只能靠 3D 扫描，靠确定性的几何数据，而不是概率性的生成。</p>
+<p>因此，无论是独立游戏开发者扫描身边的道具快速构建场景，还是电商卖家扫描商品生成 3D 交互展示，抑或是文保爱好者记录身边的古建筑构件，3D 扫描仪正在从昂贵的「工程师专用测绘仪器」，演变成数字时代每个创作者的「三维相机」。</p>
+<section data-mpa-action-id="mxo4yrwaxbb" data-pm-slice="0 0 []"></section>
+<section data-mpa-template="t" data-mpa-action-id="mxo4yrwaga">
+<section data-mpa-template="t">
+<section>
+<section>
+<section>
+<section>
+<section></section>
+</section>
+</section>
+</section>
+</section>
+<h2><strong><span data-pm-slice="1 1 [&quot;para&quot;,{&quot;tagName&quot;:&quot;p&quot;,&quot;attributes&quot;:{&quot;style&quot;:&quot;margin: 25px 8px; text-align: justify; color: rgb(0, 0, 0); letter-spacing: 1px; font-size: 16px; line-height: 1.75;&quot;,&quot;mpa-paragraph-type&quot;:&quot;body&quot;},&quot;namespaceURI&quot;:&quot;http://www.w3.org/1999/xhtml&quot;,&quot;data-layout-id&quot;:null,&quot;data-dm-class&quot;:null}]">「虚实回路」的一小步</span></strong></h2>
+</section>
+</section>
+<p>简单体验了 S1 的基本功能后，也让我对「个人制造」这件事有了新的认知。</p>
+<p>人一旦拥有了复制、改变现实的工具，就忍不住想要进一步「施展拳脚」，继续做些进阶的改造，创造欲逐渐被打开。比如，我在复制、缩小了「大卫」之后，就想对它进行些二创，但没什么想法。就去模型社区 MakerWorld 里看看有没有人已经做过。不出所料地找到了：</p>
+<p><img /><img /></p>
+<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/8c/02/8c029ae57405a929a6ce6fe85f255af1.png?imageView2/2/w/800/format/webp" /></p>
+<p>MakerWorld 社区用户 @Collecticraft 对「大卫」的二次创作的 3D 打印作品｜图片来源：MakerWorld</p>
+<p>&nbsp;</p>
+<p>果然，在创造这件事情上，有了工具之后，更重要的是想像力。</p>
+<p>当然，即便有了 S1，今天的桌面级「虚实回路」依然处于早期阶段。回路打通，不等于所有环节都已经没有门槛。面对透明与高反光材质的物理局限等等，以及复杂曲面编辑依然需要的学习成本。</p>
+<p>另外，想要使用 S1 还存在一个隐形门槛。截至我写这篇稿子的时候，Bambu Scan 只支持 Windows，且需要 Nvidia 显卡，macOS 版本「即将支持」但没有确切日期，ARM 架构的 Windows 和 AMD 显卡则明确不在支持范围内。</p>
+<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/0b/55/0b55edef6a608afca3b85359b6eb5d7e.png?imageView2/2/w/800/format/webp" /></p>
+<p><img /><img /></p>
+<p>这意味着 Windows 电脑配置不够高的，暂时是体验不了的。</p>
+<p>另一个需要留意的细节是：S1 的完整编辑能力依赖于与电脑的连接，脱离电脑单独使用时部分功能会受限。它的「无线自由」在扫描采集阶段是成立的，710 克机身、3.5 小时续航、单手操作，这些确实让采集过程变得松弛，但后处理仍然是需要在一台高性能电脑上完成。</p>
+<p>这些限制并不影响我们讨论它的产品方向，但决定了我们应该如何评价它。</p>
+<p>回顾消费级工具的发展史，每一次社会生产力的跃迁，本质上都是创作权与制造权的释放。上世纪八十年代，个人电脑与桌面排版软件的结合，打破了大型印刷厂的垄断，让普通人拥有了出版与表达的能力；本世纪初，智能手机与移动剪辑软件的普及，打破了专业电视台的壁垒，让每个人都能成为影像创作者。</p>
+<p>有意思的地方是，3D 打印和 3D 扫描合在一起，正在改变人和物质世界之间的关系。过去，一个人有了想法，还需要找到工厂、模具和供应链，才能把它变成实物。桌面制造正在让这个过程变得更短、更直接。</p>
+<p>而当扫描也加入进来，事情又向前走了一步。</p>
+<p>S1 带来的变化，让一件过去只能被观察、使用或收藏的实物，有机会成为可以被记录、编辑、修改和重新制造的数字资产。让工程师专有的能力，变成大众可获得，进而融入日常生活。</p>
+<p>在这个闭环里，我们身边的每一个物理物件都不再只是终点，也是下一次创造的起点。</p>]]></description>
+</item>
 <item>
 <title><![CDATA[余凯：2026 很糟心，但地平线没有「灰头土脸」]]></title>
 <link>http://www.geekpark.net/news/375780</link>
@@ -3011,74 +3168,6 @@
 <p>克拉克还将 AI 实现「递归自我改进（RSI）」的潜在时间节点从此前的预测提前至 2027 年，并收回了早年关于「AI 导致人类灭绝存在非零概率」的说法，称此前措辞「过于轻率（overly flippant）」，认为人类具有极强的韧性，不会因此灭绝，但仍强调需重点防范生物安全等现实风险。（来源：IT 之家）</p>
 <p>&nbsp;</p>
 <p><span style="font-size: 14px;">头图来源：视觉中国 AI 生成合成</span></p>]]></description>
-</item>
-<item>
-<title><![CDATA[OpenAI 的 Skydive：当速度跨越临界点，交互逻辑就变了]]></title>
-<link>http://www.geekpark.net/news/375486</link>
-<guid isPermaLink="true">http://www.geekpark.net/news/375486</guid>
-<pubDate>Wed, 16 Dec 2026 16:20:20 +0800</pubDate>
-<description><![CDATA[<div data-page-id="IHlAdL3wCo2zvsxDwJqcpfqznBh" data-lark-html-role="root" data-docx-has-block-data="false">
-<div class="ace-line ace-line old-record-id-doxcnYPSlSiJeDQIBEoCZd7iJne"><strong>作者｜Techno 之王</strong></div>
-<div class="ace-line ace-line old-record-id-doxcnPtzh25jy8QtkVcL6yIoU3c"><strong>编辑｜靖宇</strong></div>
-</div>
-<p>当地时间 12 月 14 日，OpenAI 在 macOS 版 ChatGPT 桌面端里上线了一个叫 Skydive 的新功能。</p>
-<p>按下 Control 加 Space 呼出它，开口说出需求，你的话还没说完，屏幕上的鼠标指针已经自己动起来点菜单、切软件、干活了。OpenAI 给它写的宣传语很直白，叫「<strong>以思考的速度使用电脑</strong>」。</p>
-<p>用过早期 AI 操控电脑功能的人，大概都有过那种抓狂的体验。下达指令后，鼠标像慢动作回放一样顿挫、犹豫，每点一下都要等上四五秒，有那功夫自己早就做完了。</p>
-<p>Skydive 底层依然跑在 GPT-6.1 Terra 模型上，甚至在桌面软件基准测试里的任务完成准确度，跟旧版也大致相当。<strong>真正让技术社区讨论热起来的，是它快到接近人类思维节奏的操作速度</strong>，以及这件事对职场人和电脑生态带来的连锁反应。</p>
-<h1><strong><em>01</em></strong></h1>
-<p><strong>速度跨过临界点，</strong></p>
-<p><strong>交互逻辑就变了</strong></p>
-<p>很长一段时间里，AI 行业都在卷模型的智力上限和榜单分数，默认把响应速度当成体验优化。Skydive 证明了一件事，当速度跨过临界点，人与电脑的交互逻辑会直接改写。</p>
-<p>官方放出了一段同屏对比视频，画面非常直观。在同样的网格点击测试里，旧版 ChatGPT Computer Use 每分钟只能点十来下，平均每次反应要等四秒多；Skydive 默认模式直接把反应压到三百毫秒以内，极速模式每分钟能完成约三百次点击，画面里甚至冲到了三百二十次以上。</p>
-<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/4d/b6/4db69dce992d6ea0a2230946abca79a5.gif?imageView2/2/w/800/format/webp" /></p>
-<p>旧版 Computer Use 与 Skydive 两档速度同屏点击对比｜图片来源：OpenAI</p>
-<p>按 OpenAI 公布的口径，单看看到新画面到执行点击的响应速度，<strong>Skydive 默认模式比此前同款模型快了 17 倍，极速模式快了 26 倍。</strong></p>
-<p>放到更贴近真实办公的 OSWorld 2.1 桌面软件测试里，Skydive 的任务完成准确度跟此前同模型大致相当，但单任务平均耗时从约 11 分钟缩短到了约 2 分钟，提速超过 5 倍。作为参照，同一套测试里人类完成任务的中位耗时是 1.6 小时。</p>
-<p>能提速这么多，是因为 OpenAI 重写了整个桌面操控的底层链路。</p>
-<p>以前的方案是一个离散的循环，系统先截一张图发给模型，模型看完吐出一步操作，执行完再截下一张图，天然慢吞吞。Skydive 改成了向模型持续传输整个桌面的实时视频流，麦克风语音也作为连续音频 Token 流直通模型。</p>
-<p><strong>这意味， 模型在电脑桌面上第一次有了对「时间流逝」的感知。</strong>鼠标移动、窗口弹出的过程中它一直在盯着看，只要网页加载不卡顿、本地软件渲染不拖后腿，就能连贯地往下推进。</p>
-<p>这也解释了它为什么取名叫 Skydive。高空跳伞的核心是在高速下坠的过程中感知环境、随时微调姿态和方向。</p>
-<p>过去我们用桌面 Agent，流程是发完指令、手离开键盘干等、祈祷别出错，人必须去迁就机器的慢节奏。现在机器追上了人的语速和思路，<strong>你说完前半句它就开始动手，发现走偏了随时插句话就能纠偏</strong>，或者按 Command 加 D 切到文字输入。交互从「发命令等结果」，变成了「表达意图、边干边看、随时微调」。</p>
-<h1><strong><em>02</em></strong></h1>
-<p><strong>「精通软件」正在贬值</strong></p>
-<p>当 AI 操作图形界面的速度比人手还快，最先感到焦虑的，恰恰是写字楼里「专业软件熟练工」的人。</p>
-<p>在 OpenAI 前沿界面负责人 Ari Weinstein 主持的官方直播里，团队演示了用语音让 Skydive 写 Gmail 邮件、把段落改成俳句、玩 2048 游戏，甚至通过实时视频流给石头剪刀布当裁判，并在人头顶动态记分。但真正让打工人心里一紧的，是它进到专业创作软件里的表现。</p>
-<p>直播里，演示者直接靠说话，让 Skydive 在 Adobe Illustrator 里画表盘、调版式布局。更实用的是它的屏幕叠加层能力。在官方另一段 Mac 修图软件演示里，用户问怎么给樱花树枝做图层蒙版，Skydive 直接在软件界面上画出一个白色箭头，精准指向左侧工具栏的快速选择工具，并在旁边弹出操作指引卡片，一步步带着新手操作。你嫌麻烦，也可以直接让它接管鼠标改图表或者切换深色模式。</p>
-<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/06/0c/060c24a476816a4f6b5b7959c8289bf0.gif?imageView2/2/w/800/format/webp" /></p>
-<p>在修图软件中让 Skydive 演示蒙版操作，AI 直接在界面上画箭头标注工具栏位置｜图片来源：OpenAI</p>
-<p>回头看看过去二十年，招聘网站上无数岗位的基本功要求，都写着「精通 Excel 透视表与宏」「熟练掌握 Photoshop 与 Illustrator」。</p>
-<p>为了跨过这道门槛，设计师、财务、运营花了几个月甚至几年时间，背几百个快捷键，记二级三级菜单里藏着的滤镜和参数。做一份公司三年的经营分析，人得先开浏览器下财报，再开 Excel 洗数据拉公式，最后进 PPT 调对齐和字号。<strong>人的大脑被迫充当了不同软件之间的搬运工和翻译器。</strong></p>
-<p>很多人担心，AI 能直接操作 PS、Excel、Premiere 了，这些软件会不会被淘汰。从目前看未必。专业软件背后的渲染引擎、数据计算体系和工业级工作流，短期内很难被替代。</p>
-<p><strong>真正被重新定价的，是图形界面时代靠熟悉菜单、背熟快捷键建立起来的「操作熟练度壁垒」。</strong></p>
-<p>桌面计算正在从以应用为中心，慢慢转向以意图为中心。未来你只需要说出最终目标，AI 自己决定打开哪几个软件、怎么搬运数据。对软件厂商来说，<strong>以后争夺的重点会变成自己能不能成为 AI 干活时绕不开的底层工具。</strong></p>
-<p>而对职场人来说，如果一个刚入职的新人靠着语音代操和屏幕画圈指引，两分钟就能做出老员工折腾一小时的表格和版式，简历上那句「精通某某软件」就很难再卖出高价。<strong>真正能拉开差距的，会退回到审美判断、业务理解和验收把关这些机器替不了的环节。</strong></p>
-<p>顺着这条线往下看，操作系统本身的角色也在松动。过去操作系统负责管理文件、窗口和应用入口，未来它需要变成一个意图调度器，统筹语音、视觉和键鼠的多模态协作。Skydive 现在还只是看屏幕、模拟鼠标点击，离底层重构操作系统还有很远，但方向已经摆在台面上了。</p>
-<h1><strong><em>03</em></strong></h1>
-<p><strong>Mac 的含金量还在上升</strong></p>
-<p>技术趋势聊起来很热闹，但真到普通用户准备去官网下载尝鲜时，就遇到了第一个难题。</p>
-<p>Skydive 首发只支持 macOS 版的 ChatGPT 桌面端，激活之后图标直接常驻在 Mac 的程序坞里。至于占全球桌面电脑绝对大头的 Windows 用户什么时候能用上，OpenAI 在博客里只留了一句模糊的「soon」。</p>
-<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/ea/cc/eaccb0f81a33ffb694c408b4ac7f895d.png?imageView2/2/w/800/format/webp" /></p>
-<p>首发仅支持 macOS 的 Skydive 直接常驻 Mac 程序坞｜图片来源：OpenAI</p>
-<p>消息一出，Reddit 和 X 上不少 Windows 用户直接破防，评论区刷屏追问上线时间，甚至有人自嘲，以前买 Mac 是为了剪视频和续航，现在为了用上最新 AI 工具，居然也得先去买台 Mac。</p>
-<p>OpenAI 首发偏心 macOS，背后有很清楚的渊源。</p>
-<p>2025 年底，OpenAI 收购了一家叫 Software Applications Incorporated 的初创公司。这家公司的联合创始人 Ari Weinstein 和 Conrad Kramer，正是当年做出效率工具 Workflow、后来被苹果收购并改造成官方「快捷指令」的团队核心。被 OpenAI 收购前，他们一直在打磨一款叫 Sky 的 macOS 原生自然语言界面，把苹果系统的辅助功能接口和桌面交互摸得很透。加入 OpenAI 后，Ari Weinstein 带队负责前沿界面，今天发布的 Skydive 就是这条路线的延续。</p>
-<p>而且放眼整个 2026 年的硅谷，这已经成了常态。</p>
-<p>Anthropic 推出的桌面端智能体 Claude Cowork，同样是先在 macOS 落地，借助苹果的虚拟化框架做本地沙盒隔离。越来越多前沿 AI 桌面客户端，都把 Mac 当成了首发第一站。</p>
-<p>原因其实很现实。硅谷核心开发者和最舍得为 AI 付费的高净值用户，高度集中在 Mac 阵营；<strong>加上 macOS 软硬件高度统一，适配低延迟视频流和系统权限远比 Windows 省心。</strong></p>
-<p>对普通消费者来说，一个微妙的变化正在发生。哪怕苹果自己的端侧 AI 节奏一直被外界吐槽慢半拍，<strong>第三方头部 AI 公司把最新桌面能力优先给到 macOS，反而把 Mac 的含金量往上抬了一截。</strong></p>
-<h1><strong><em>04</em></strong></h1>
-<p><strong>买得起 Mac，但未必烧得起额度</strong></p>
-<p>就算你桌上正好摆着一台 Mac，想要把 Skydive 真正用进每天的工作流，还有两道很现实的门槛。</p>
-<p><strong>价格和额度消耗</strong>。持续上传桌面实时视频流，再加上连续音频流推理，本质上非常吃算力。首发阶段，Skydive 仅向欧洲经济区、英国和瑞士以外的 ChatGPT Pro 用户，以及全球 Business Premium 企业用户开放。</p>
-<p>个人 Pro 订阅分为每月 100 美元、200 美元和 500 美元三档，企业高级席位标准价每月 125 美元、年付每月 100 美元。更关键的是，Skydive 的额度要和日常 ChatGPT 对话以及 Codex 共享。按官方给出的数据，哪怕你把全部额度都用来跑 Skydive，Pro 100 每周大概只能用 5 小时，Pro 200 每周约 10 小时。</p>
-<p>就算是每月花 500 美元的顶配用户，默认模式下每周能跑约 25 小时，可一旦切到 26 倍速的极速模式，每周可用时长会直接掉到约 2.7 小时。算下来每个工作日连半小时都不到，<strong>海外社区不少人吐槽，它现阶段更像按分钟计费的尝鲜品，还撑不起全天工作。</strong></p>
-<p>另外，是把电脑交出去的心理关。想让 Skydive 干活，你必须在 macOS 系统设置里亲手打开屏幕录制、辅助功能设备控制和麦克风权限。这意味着你屏幕上的邮件、聊天记录、财务表格都在它的视野里。</p>
-<p>OpenAI 给出的方案是，承诺不保存录屏画面和麦克风音频，只有在触发安全机制时，才可能保留文字提示词、屏幕文本摘要和操作记录。交互上也留了急刹，只要你动一下自己的鼠标，控制权会立刻回到人手里，连按两下 Esc 可以强制停止，遇到发消息或永久删文件等敏感动作前，系统也会先停几秒等你确认。</p>
-<p>话虽如此，<strong>看着鼠标以每分钟三百次的速度在自己桌面上乱飞，普通人心里难免打鼓。</strong>社区里已经有人开玩笑说，万一浏览网页时碰上恶意的提示词注入，按这个手速，你可能还没来得及按 Esc，它就已经替你把不该发的窗口点出去了。</p>
-<p>高昂的算力账单迟早会降下来，Windows 版本和安全权限也会在接下来的迭代里慢慢补齐。但 Skydive 已经把一个很现实的问题摆到了每个坐在电脑前的人面前。</p>
-<p>当软件操作本身不再需要花几年去苦练，你手里剩下的竞争力，到底还能靠什么撑住。</p>
-<p>*头图来源：OpenAI</p>
-<p>本文为极客公园原创文章，转载请联系极客君微信 geekparkGO</p>]]></description>
 </item>
 </channel>
 </rss>
