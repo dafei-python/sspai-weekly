@@ -16,7 +16,7 @@
 - 喷嚏图卦：`dapenti.com/blog/member-search/api.asp?channel=tugua` 列表 + 文章页正文。
 - iDaily：`idaily-cdn.idailycdn.com/api/list/v3/iphone/zh-hans`；图片直连图床（又拍云 CDN）的 1920px 封面，避免 wsrv.nl 代理在部分网络下不稳定。
 - 极客公园：官方 RSS `www.geekpark.net/rss`。该站有 cookie 挑战，需同一个 CookieJar 先吃一次 403 再重访；正文全文保留，图片 URL 加 `?imageView2/2/w/800/format/webp` 走 800px webp 缩略图。
-- 少数派 Matrix：`sspai.com/api/v1/article/matrix/page/get`，接口本身已是 Matrix 栏目；guid 与旧 RSSHub feed 一致，换订阅地址不会重复计算已读。
+- 少数派 Matrix：列表 `sspai.com/api/v1/article/matrix/page/get`（接口本身已是 Matrix 栏目），正文 `sspai.com/api/v1/article/info/get?id=` 的 `data.body`（完整 HTML，与旧 RSSHub feed 一致）；列表的 `summary` 只是带省略号的摘要，不能当正文。正文全文保留，图片 URL 改 `?imageView2/2/w/800/format/webp` 走 800px webp 缩略图。guid 与旧 RSSHub feed 一致，换订阅地址不会重复计算已读。
 
 ## 本地生成
 
