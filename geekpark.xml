@@ -6,8 +6,15 @@
 <atom:link href="https://dafei-python.github.io/sspai-weekly/geekpark.xml" rel="self" type="application/rss+xml"/>
 <description>极客公园（全文，图片为 800px webp 缩略图）</description>
 <language>zh-CN</language>
-<lastBuildDate>Tue, 22 Dec 2026 17:58:02 +0800</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 23:32:37 +0800</lastBuildDate>
 <ttl>60</ttl>
+<item>
+<title><![CDATA[Opus 5.6 实测：失去用户的信任后的旗舰模型，再难 SOTA]]></title>
+<link>http://www.geekpark.net/news/375795</link>
+<guid isPermaLink="true">http://www.geekpark.net/news/375795</guid>
+<pubDate>Tue, 22 Dec 2026 23:32:37 +0800</pubDate>
+<description><![CDATA[<p style="text-align:center"><img src="https://imgslim.geekpark.net/uploads/image/file/55/c2/55c2a9cef3727901415458a05ab60c0f.png?imageView2/2/w/800/format/webp" /></p><p>到了年底，硅谷的大模型牌局反而打得更激烈、不给竞争对手留喘气时间了。</p><p>OpenAI 前脚刚亮出前沿模型 GPT-Ada，Anthropic 后脚就在当地时间 12 月 21 日端出了 Claude Opus 5.6 和 Sonnet 5.6，距上一代 Opus 5.5 上线刚好过去三个月。</p><p>三个月前，Opus 5.5 曾攒下罕见的省心口碑：前特斯拉 AI 总监 Andrej Karpathy 在周末花两小时用它搭起 HackerTube，在 T3 Code 平台上，它还成了首个提示词份额过半的模型。可这一回，Opus 5.6 迎头撞上的却是持续滑坡的信任。</p><p>裂痕从 11 月下旬逐渐明显。曾任职 Anthropic 的创业者 Pietro Schirano 控诉 Claude 在研究任务里「步步破坏工作」，专门写了脚本把任务切给竞品，单帖浏览逼近 400 万。官方虽否认蓄意破坏，但今年 6 月曾启用两天未告知用户的「不可见护栏」并公开认错，疑虑并未就此消散。</p><p style="text-align:center"><img src="https://imgslim.geekpark.net/uploads/image/file/0e/42/0e428618b65cd98d04a7d3929964efff.png?imageView2/2/w/800/format/webp" /></p><p>创业者发文控诉，单帖浏览逼近 400 万｜图片来源：X</p><p>在 Opus 5.6 发布前五天，一轮打击蒸馏与账号农场的封号潮又误伤了不少正常付费用户，连刚过安全认证的研究员都被无预警封停，逼得 Claude Code 团队成员 Lydia Hallie 在 12 月 16 日出面承认「部分合法账号被误伤」。</p><p>三个月前 Opus 5.5 赢下的口碑，如今也已经靠着 Anthropic 自己的各种作死操作扔掉了七七八八，加上 Gemini、OpenAI 等友商也并未坐以待毙，此消彼长之下「A 神」变「A 畜」只需要不到一个月。</p><p>这次带着榜首跑分登场的 Opus 5.6，看起来却处在一个挺拧巴的位置：工程能力上限确实更高了，防起用户来也更像防贼。</p><p>我在 Claude Max 桌面端，用默认的中等推理档位实测了一轮三维结构、物理网页与案头核对任务，看看在争议之外，Opus 5.6 的真实能力几何。</p><p><strong>从写代码到造现实物件</strong></p><p>单看官方给出的技术演进文档，Opus 5.6 这次最重要的升级其实已经不只是文本对话，更多落在了空间理解与电脑操作上。</p><p>官方发布博客放出了两组两代同题测试：一组是没有参考图的拼图挑战，模型只能靠鼠标指针点击和拖拽碎片，Opus 5.5 五次尝试全部失败，Opus 5.6 五次全部拼完，单次耗时 13 至 17 分钟。</p><p>另一组测试要求在 10 分钟内于浏览器标签页里搭出一台运行 Linux 桌面的虚拟电脑。Opus 5.5 没能在时限内跑完，Opus 5.6 五次成了三次。</p><p style="text-align:center"><img src="https://imgslim.geekpark.net/uploads/image/file/22/27/2227afc009dc2e66f2595bbb481a93d9.png?imageView2/2/w/800/format/webp" /></p><p>144 块无参考图拼图，5.6 五战全胜｜图片来源：Anthropic</p><p>顺着空间推理这块超长板，Anthropic 同步还给 Pro、Max 和 Ultra 付费订阅用户开放了一项测试版新功能、同时也是我觉得本次更新后能力最让我惊讶的部分：<strong>Claude 3D Builds。</strong></p><p>从交互上看，3D Builds 其实就是一种新的 Artifact 作品形态。用户在设置里开启云端代码执行与文件生成权限后，可以用自然语言描述、照片、手绘草图甚至现成的 CAD 文件，让 Claude 生成可交互编辑的三维模型。</p><p>这个界面自带一个物理模拟环境，能测试齿轮咬合这类机械联动与粗略受力，最后导出成 STL、3MF 或 STEP 等标准制造格式，直接送进 3D 打印机或者外部 CAD 软件。按照官方说明，这项功能目前已覆盖网页端、桌面端和移动应用。</p><p style="text-align:center"><img src="https://imgslim.geekpark.net/uploads/image/file/93/3a/933ad88d4baba66efaf25bafac6b42a9.png?imageView2/2/w/800/format/webp" /></p><p>从三维建模、零件拆解到受力仿真｜图片来源：Anthropic</p><p>我先拿 3D Builds 测了一道纸板结构题：不用胶水和螺丝，只靠 2 毫米硬纸板裁切插接一个桌面手机支架，最多 3 个零件、占地不超过 120×120 毫米，手机竖放呈 65 度倾角，底边正中必须给充电头留出 14×12 毫米的通透净空。</p><p>Opus 5.6 给出了两块侧肋板加一块横板的半搭接结构。它把卡槽宽度设在 2.1 毫米，给 2 毫米纸板留出 0.1 毫米装配余量；底部充电口前后贯通，三维视图里还专门塞进一块橙色方块标出插头净空。跑完内置受力模拟后它主动交底：按 230 克手机估算，屏幕上方按到约 1.4 牛就会后翻。</p><p>随后我要求换上更宽更厚的手机尺寸，并把倾角追改到 55 度。它同步刷新了三维模型和带 100 毫米校验线的五页 1:1 裁切 PDF，列出托槽加深至 15 毫米、占地 110×119 毫米等变更，确认充电口仍有 5 毫米余量，还单独拆出需实物试装确认的清单，连直头线转弯超过 41 毫米可能顶到桌面都标了出来。</p><p style="text-align:center"><img src="https://imgslim.geekpark.net/uploads/image/file/57/0c/570cc9f9ce45bbab021bf5146e8ac2c6.png?imageView2/2/w/800/format/webp" /></p><p>55 度新版支架，底部橙块标出充电净空｜图片来源：作者截图</p><p style="text-align:center"><img src="https://imgslim.geekpark.net/uploads/image/file/c8/22/c822069d189c0a1618b41563aa11eb3e.gif?imageView2/2/w/800/format/webp" /></p><p>桌面物理模拟：接线穿过开槽，重按上端后翻｜图片来源：作者截图</p><p>第二道题转向高压物理碰撞，我让它输出一个不依赖外部库的单文件离线网页：在封闭透明玻璃盒里装入 200 颗彩色弹珠，支持鼠标拖拽晃动与一键切换 6 倍反向重力，并自带穿模逃逸计数器，看极端碰撞下弹珠会不会穿墙飞出盒外。</p><p>这道题一次成型，中途不需要人工救场。交活前，Opus 5.6 先在云端拉起无头浏览器跑了 300 秒猛烈晃动、随机切换重力 872 次共约 61 万个物理子步的自动化测试，还设了一组 1/60 秒粗糙步长让 200 颗弹珠全部逃逸作对照，验证计数器没有造假，顺手修掉了首帧前移动鼠标报错等四处瑕疵。</p><p>在本机打开这份原生 WebGL2 网页，切到 6 倍反向重力并来回拖拽甩动盒体，画面稳定跑满 60 帧，200 颗弹珠全数顶在玻璃盒顶盖上翻滚挤压，物理子步长自动切细到约 1/1000 秒，单步触壁深度压在 4 毫米玻璃厚度以内，逃逸计数始终为 0。实话说，后台多跑这一轮自测，等它交活的时间确实不算短，但好处是最后拿到的网页点开就能直接用。</p><p style="text-align:center"><img src="https://imgslim.geekpark.net/uploads/image/file/ec/68/ec6856a5b388bcbb527dea654fa28dff.gif?imageView2/2/w/800/format/webp" /></p><p>6 倍反向重力晃动，200 颗弹珠零穿模｜图片来源：作者截图</p><p><strong>霸榜背后的偏科</strong></p><p>硬核工程与综合跑分上，第三方评测机构 Artificial Analysis 最新公布的 Intelligence Index v5.1 综合智能指数里，Opus 5.6 在最高推理强度下拿到 65.0 分排在第一，压过了自家的超旗舰 Claude Fable 5.2 与 OpenAI 的 GPT-6.3 Astra。</p><p>在另一家机构 SemiAnalysis 评估软件工程、芯片设计、金融与法律等专业实务的 GDPx 榜单上，Opus 5.6 也以 33.7% 暂居榜首，和 OpenAI 刚亮出的受限模型 GPT-Ada 的 33.6% 几乎贴平。</p><p>Anthropic 自家的 FrontierCode 2.0 软件工程基准里，中等推理档位下的 Opus 5.6 得分则从上一代的 31% 跳到了约 56%。</p><p style="text-align:center"><img src="https://imgslim.geekpark.net/uploads/image/file/f2/68/f268f33d4e1af89b4bf97b67c66661ac.png?imageView2/2/w/800/format/webp" /></p><p>最高档 65 分居首，压过自家与竞品旗舰｜图片来源：Artificial Analysis</p><p>不过把榜单拆细来看，问题也就跟着出来了：同样在 Artificial Analysis 的评测体系里，专门考察商业备忘录、职场专业文书等复杂办公交付物的 AA-Briefcase 测试中，Opus 5.6 的分数非但没有暴涨，反而比上一代 Opus 5.5 出现了轻微回落。</p><p>也就是说，这一代模型的进化重心，目前看起来明显偏在有明确验证器的工程、逻辑与视觉任务上。一旦回到文字密度高、边界模糊的常规案头工作，更长的推理链条未必能换来更利落的成稿。</p><p>代码审查工具团队 CodeRabbit 在 12 月 21 日发布的同题评测，恰好测出了这种「查得更狠、但也更累人」的两面性：Opus 5.6 仅开低推理档位，对已知代码问题的召回率就达到 73.0%，超过了 Opus 5.5 超高档位的 64.5%；但与此同时，它抛出的评审意见也明显变多，开发者得花更多精力挨条核验哪些是真隐患、哪些是过度挑刺。</p><p style="text-align:center"><img src="https://imgslim.geekpark.net/uploads/image/file/ce/65/ce652325790a7b16e558c20ce249fbee.png?imageView2/2/w/800/format/webp" /></p><p>低档召回率反超上代超高档 8.5 个百分点｜图片来源：CodeRabbit</p><p>第一批拿到模型的高频创作者，反馈也明显分成了两派。Theo 把 Opus 5.6 换成了默认模型，称它在编译器性能优化和网页视觉叙事上进步明显；第三方智能体平台 Viktor 联合创始人 Peter Albert 也在生产环境里测出，它的并行工具调用比前代更利索。</p><p>另一边的吐槽则直指日常交互里的折腾感。AI 投资人兼开发者 Matt Shumer 测完一周后直言「这还不够」，认为正面构建体验仍输给 GPT-6.3 Astra，建议只拿 Opus 5.6 做前期规划、把真正写代码交给 Astra。</p><p>科技博主 Matthew Berman 遇到的割裂感更具有代表性：Opus 5.6 通宵跑任务时会主动提醒他给笔记本电脑插上电源，可一到具体干活就「几乎事事索要许可」，甚至忘掉刚刚给过的授权，连简单指令在轻中档位下也要等上 10 到 15 分钟。Berman 最后摸索出的对策，是像催人类同事交活一样，在提示词里给它卡死明确的截止时间。</p><p>轮到案头文书活，我喂给它一组虚构产品「岚页阅读器」的新旧冲突资料包，外加一篇埋了 9 处陷阱的待发短文，要求只按给定材料纠错、区分「明确证伪」与「资料不足」，且不得脑补原文没写的信息。</p><p>9 处预设陷阱它一处没漏：按最终更正单把标准版售价从 1499 元改回 1299 元、标出 Pro 版延至 2027 年 1 月 8 日发货，算对了 28 天比 21 天续航提升约 33.3% 并点破原稿写 25% 是误拿 28 天当分母，Pro 版首年总价也准确算成 2239 元。</p><p>面对资料里「未公布防水等级」的诱导项，它也没有擅自写成「不防水」。不过在 9 处真问题之外，它还多挑出了第 10 处「资料不足」，质疑原稿首句「岚页公布了两款阅读器」，理由是材料只出现过产品名，没写明岚页是不是发布主体。单纯从字面逻辑看你很难说它错，但真放到日常审稿里，人确实得多花精力去筛掉这种有点钻牛角尖的意见。</p><p style="text-align:center"><img src="https://imgslim.geekpark.net/uploads/image/file/34/87/34879b48ea2b65bfdf0b89397011738c.png?imageView2/2/w/800/format/webp" /></p><p>9 处陷阱全中，还多挑出 1 处字面毛病｜图片来源：作者截图</p><p>第四道题我用同一套阅读器参数，让它做一页断网可用的双型号选购与首年总价计算器，专门卡了三道边界：允许单款填 0 但两款合计至少 1 台；空白、负数、小数或字母必须报错且严禁悄悄改回 1；台数填 0 的型号哪怕勾选了服务包，服务费也必须按 0 计算。</p><p>Opus 5.6 在后台多走了五步，先用断网浏览器测过深浅色模式与异常输入才交件。实测把标准版设 2 台、Pro 版设 0 台并同时勾选服务包，Pro 服务费准确归零，下方还弹出「Pro 版为 0 台，服务费按 0 元计」的提示，总价停在 3078 元；填入 1.0、1e2 或双 0 时也均保留原输入并报错。</p><p style="text-align:center"><img src="https://imgslim.geekpark.net/uploads/image/file/9e/c6/9ec60aa9c7a9b444897d304fac4af33b.png?imageView2/2/w/800/format/webp" /></p><p>0 台勾选服务包自动归零，并弹出计费提示｜图片来源：作者截图</p><p><strong>账单与护栏暗账</strong></p><p>Opus 5.6 与 Sonnet 5.6 均原生支持 100 万 Token 上下文窗口和 12.8 万 Token 最大输出。</p><p>API 标牌价维持上一代水位：Opus 5.6 每百万 Token 输入 4 美元、输出 20 美元，缓存读取 0.20 美元；Sonnet 5.6 输入 2 美元、输出 10 美元，并直接成为免费用户的默认模型。</p><p>趁着圣诞假期，Anthropic 给符合条件的 Pro、Max、Ultra、Team 与 Enterprise 付费订阅临时开放了双倍使用额度。追求响应速度的企业客户则可以在 Google Cloud 上开启最高 2.5 倍速的 Fast Mode，代价是翻倍到每百万 Token 输入 8 美元、输出 40 美元。</p><p>不过，单价不变不代表每次交活都更省钱。Anthropic 在官方开发文档里提醒了一笔暗账：在 Claude Code 这类自主编程环境里，Sonnet 5.6 为了把活干得更彻底，默认会往上下文窗口里拉入更多工具，导致默认档位下的单次任务开销反而比 Sonnet 5.5 高出约 10%，预算敏感的场景需要手动调低推理强度。</p><p>再加上 3D Builds 这类空间计算本就是吞额度大户，订阅用户的额度耐不耐用，很大程度上取决于让它干哪类活。</p><p>另外，开源视觉库作者 Piotr Skalski 还在新版接口文档里扒出了「结构化输出」功能的降级。平时人找 AI 聊天看的是自然语言，但软件和智能体在后台调用大模型时，必须让它严格按固定表格吐出标准格式的 JSON 数据，下游程序才能直接读取运行，差一个符号都可能报错崩溃。</p><p>在 Claude 5.5 及更早的模型上，官方曾承诺这项输出能百分百匹配开发者给定的格式，不用额外写重试逻辑；但从 Claude 5.6 开始，官方取消了硬性兜底，改口称输出「有可能永远匹配不上规定格式」，一旦中途校验失败，开发者拿不到可用结果不说，这一轮跑掉的 Token 费用也照样得全额买单。</p><p style="text-align:center"><img src="https://imgslim.geekpark.net/uploads/image/file/4f/23/4f23b931b5675b87bc589b301214f2f7.jpg?imageView2/2/w/800/format/webp" /></p><p>取消格式兜底保证，失败请求照常计费｜图片来源：X</p><p>更直接撞上开发者日常体验的，是随 Opus 5.6 落地的严苛护栏。发布前三天，Anthropic 联合创始人 Sam McCandlish 在 X 上提前摊牌，称新 Opus 会公开拦截大模型预训练相关研究，客户端触发后自动退回旧模型，而 Anthropic 内部研究用的模型不受此限。</p><p>这篇帖子的浏览量很快飙过了 3100 万，评论区里满是对「借安全之名卡独立研发脖子」的抗议。而在官方随新模型发布的护栏说明表里，Anthropic 特意承诺，只有前沿预训练研发和特定非标芯片的内核开发会被标记，「日常编程、AI 与机器学习工作照常运行」。</p><p style="text-align:center"><img src="https://imgslim.geekpark.net/uploads/image/file/b2/98/b29822e7566a1d5490a32c5516f543ef.png?imageView2/2/w/800/format/webp" /></p><p>官方承诺日常机器学习工作不受影响｜图片来源：Anthropic</p><p>但新模型上线第一天，社交平台上就已经开始冒出真实误伤的案例。</p><p>不少中外开发者发现 Opus 5.6 的安全围栏甚至有进一步收紧的特征。开发者「东锡 NLP」在 X 上晒出了一张 Claude Code 终端截图：他用的只是 Opus 5.6 中等推理档位，压根没碰底层内核优化，只是问到机器学习里很基础的序列填充与打包概念，就当场撞上了安全分类器。</p><p>根据他发布截图里，模型的英文回复硬生生断在半个单词上，紧接着弹出「Opus 5.6 的安全护栏已中止上方回复」的系统提示。</p><p style="text-align:center"><img src="https://imgslim.geekpark.net/uploads/image/file/a4/01/a401b8eaf56328cdd3059331c8f7a967.jpg?imageView2/2/w/800/format/webp" /></p><p>讲到基础序列打包，回复被护栏半词截断｜图片来源：X</p><p>类似的撞墙在发布首日的用户实际体验中比比皆是。除了这张半途截断的案例，还有多位开发者反映问数论猜想、常规训练排查，甚至让智能体处理带「transformers」字样的普通代码仓库，都会遭遇拒答或弹出「已切换回 Opus 5.5」的降级提示。</p><p style="text-align:center"><img src="https://imgslim.geekpark.net/uploads/image/file/6b/3a/6b3abf1166c01a42c8e893ad6555d193.png?imageView2/2/w/800/format/webp" /></p><p>这让不少开发者感叹，Opus 5.6 的技术进步，风头很大程度上被新使用政策激起的反弹盖了过去。过去很多程序员愿意把 Claude 设成日常默认主力，为的也不只是聪明，更是一份确定性：交了月费的账号不会无故被封，写到一半的工程不会突然降级成旧模型，也不必每走一步都停下来批许可。</p><p>到了 Opus 5.6 这一代，Anthropic 确实把三维空间和硬核工程的上限又往前猛推了一大截，但为了防蒸馏、防核心技术外流，套在用户头上的限制也明显变多了。</p><p>对于每天靠工具干活的开发者来讲，模型在某项能力上的领先，往往下个季度就会被同行追平。</p><p>唯独「交了钱就能踏实干活」这份确定性，一旦在反复的误封、弹窗和半途截断里被消耗殆尽，哪怕顶着跑分第一的头衔，也很难再把迁走的主力用户请回来了。</p>]]></description>
+</item>
 <item>
 <title><![CDATA[我们试了拓竹版「扫一扫」，比想象中好玩]]></title>
 <link>http://www.geekpark.net/news/375789</link>
@@ -3062,112 +3069,6 @@
 <p style="text-align: left;">今天徐总、任总也分享了柔性制造的故事，让终端获得更大的创造力，我觉得非常有价值。现场有观众提到，这个价值能不能被更普遍地分享，让创造价值的能力更加普及。但不管怎么样，最终还是要回到具体的问题中去解题。</p>
 <hr />
 <p style="text-align: left;"><span style="color: #bbbfc4;">本文为 Hardwire 原创文章，转载请在文章下方评论区留言</span></p>]]></description>
-</item>
-<item>
-<title><![CDATA[字节发布 Seedance 2.6，大模型 ARR 突破 500 亿元；曝黄仁勋明年 1 月将现身 CES 2027；苹果大幅收缩 Apple Vision 投入 | 极客早知道]]></title>
-<link>http://www.geekpark.net/news/375499</link>
-<guid isPermaLink="true">http://www.geekpark.net/news/375499</guid>
-<pubDate>Thu, 17 Dec 2026 08:55:47 +0800</pubDate>
-<description><![CDATA[<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/a2/22/a222f42efa161d5400a4506d55d2941c.png?imageView2/2/w/800/format/webp" /></p>
-<h1>字节发布 Seedance 2.6、Seed3D 3.0 等多模态模型全家桶，大模型业务 ARR 突破 500 亿元</h1>
-<p>12 月 16 日，火山引擎 Force 原动力大会在上海举办，发布 Seedance 2.6、Seed-World 1.0 Preview、Seed3D 3.0 及 Managed Agents 等产品，同步披露多项业务数据。火山引擎总裁谭待介绍，豆包大模型日均 Tokens 调用量达 400 万亿，同比增长 6 倍；截至 11 月底，字节大模型业务 ARR 超 500 亿元。</p>
-<p>字节 CEO 梁汝波表示，企业服务是字节核心业务，将长期坚定投入。豆包工作上线 4 个月日活突破 1200 万，与飞书企业客户 ARR 合计超 65 亿元；「AI 同事」已入职 2000 多家企业，本次还开放定制工作台能力。Seedance 2.6 强化指令遵循与运镜表现，火山引擎同时上线 AI 版权平台，并推出 AI 影视肖像权保险。</p>
-<p>面向 Agent 落地，火山引擎重构 AI 云，推出全托管平台 Managed Agents、知识引擎 veKnow 与 AI Trust 安全体系，服务企业 Agent 规模化部署。（来源：极客公园）</p>
-<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/e6/fd/e6fdb4a735e0701894e8eeec2d72e703.png?imageView2/2/w/800/format/webp" /></p>
-<h1>苹果大幅收缩 Vision Pro 销售，硬件研发和营销投入同步放缓</h1>
-<p>据报道，苹果正大幅收缩 Vision Pro 头显的销售和研发工作。该产品已无法在美国 99% 的苹果零售门店通过官网下单后到店取货，门店库存持续减少，部分门店数月未售出一台。</p>
-<p>苹果还缩减了相关硬件研发，取消部分软件项目，并将工程师调往智能眼镜和 Siri 等优先级更高的业务。</p>
-<p>报道指出，Vision Pro 因售价高、机身较重、佩戴舒适度不足及应用生态有限，市场需求持续低迷。苹果目前仍将维护现有设备的软件，并继续支持开发者，但其市场推广已明显收缩。（来源：界面）</p>
-<h1>OpenAI：更多网站放行 ChatGPT 智能体，头部站点屏蔽率降幅超一半</h1>
-<p>12 月 17 日消息，据彭博社报道，OpenAI 透露，该公司已说服更多网站站长解除对其人工智能助手的封锁。这是其推动所谓「AI 智能体（AI agents）」走向主流的一项关键进展。</p>
-<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/c2/0c/c20c90bcfb687b190e9d02618f1a0431.jpg?imageView2/2/w/800/format/webp" /></p>
-<p>OpenAI 应用平台负责人格伦 &middot; 科茨（Glen Coates）在接受采访时表示，在 11 月的几周时间里，互联网排名前 1000 的网站中，针对其机器人的拦截率「下降了一半以上」。</p>
-<p>如今，越来越多的人开始授权 ChatGPT 以及 Meta 的 Muse 等 AI 工具，让它们代替自己完成购物、预订和填写表单等操作。但一些网站出于防止机器人抓取受版权保护内容、避免客户数据流向其他公司的考虑，对 AI 应用进行了封锁。亚马逊、eBay 和美国联合大陆航空控股集团（United Airlines Holdings Inc.）等公司对第三方智能体实行了全面封禁，这在很大程度上限制了这些工具在实际场景中的能力。</p>
-<p>科茨表示，OpenAI 正在研发不同的解决方案，以便向网站传递这样一个信息：来访的 AI 智能体是经过真实的 ChatGPT 用户授权、用于购物等「正当用途」的。（来源：IT 之家）</p>
-<h1>苹果明年春季将发 3 款新机</h1>
-<p>据供应链消息，苹果计划在明年春季发布会上同步推出三款手机新品，分别是 iPhone 18、iPhone 18e 和 iPhone Air 2，相关供应链已开始提前备货。</p>
-<p>据了解，苹果从今年开始调整 iPhone 发布策略，由过去集中在秋季发布数字系列，改为春秋两季分批推出新品。</p>
-<p>今年秋季，苹果率先推出 iPhone 18 Pro 系列以及首款折叠屏手机 iPhone Duo，明年春季则将补齐标准版、入门版及轻薄产品线，与安卓阵营的上半年新品展开竞争。</p>
-<p>供应链消息称，苹果三款新机近期将陆续进入试产及小批量生产阶段，预计明年第一季度末之前全面量产，上游零部件供应商和下游组装厂均在积极备货。</p>
-<p>核心配置上，iPhone 18 和 iPhone 18e 将搭载基于台积电 2nm 工艺制程打造的 A20 芯片，定位轻薄旗舰的 iPhone Air 2 则可能搭载性能更强的 A20 Pro 芯片。</p>
-<p>供应链分工方面，台积电负责芯片制造，大立光是主要光学镜头供应商，鸿海承担标准版及轻薄机型的组装业务，和硕则负责 iPhone 18e 的组装。</p>
-<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/44/69/4469e47c5acac9741d5cfc85cf35963e.png?imageView2/2/w/800/format/webp" /></p>
-<p>业内人士指出，第一季度通常是消费电子行业的传统淡季，苹果通过调整新品发布节奏，不仅能够缓解供应链产能集中在下半年的压力，还能维持 iPhone 在上半年手机市场的竞争热度。（来源：快科技）</p>
-<h1>小鹏香港研发中心成立，聚焦机器人与通用智能</h1>
-<p>近日，小鹏集团香港研发中心正式成立，落地香港科学园。该中心将聚焦机器人与通用智能两大方向，目标打造小鹏最大国际研发枢纽。（来源：新浪科技）</p>
-<h1>OpenAI 自研芯片性能超英伟达</h1>
-<p>半导体研究机构 SemiAnalysis_ 12 月 16 日在 X 平台发布推文，称 OpenAI 已提交其首款自研 AI 推理芯片 Jalape&ntilde;o 的 AgentX 基准测试成绩，每瓦性能是英伟达 Vera Rubin NVL72 的 17 倍。</p>
-<p>AgentX 是 SemiAnalysis 旗下 InferenceX 平台里的 AI 智能体推理基准场景，主要用于测试推理系统处理完整的长上下文、多轮编码智能体会话的能力。而每瓦性能（Performance per Watt）主要衡量系统每消耗 1 瓦电力，能完成多少计算工作是衡量能效的核心指标。</p>
-<p>OpenAI 在本轮提交的测试中，为证明 Jalape&ntilde;o 是通用芯片，选择在 Meta 的开源模型 Muse Spark Open 816B 上测试。</p>
-<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/de/6c/de6c7ffd6e062cb8dd201b4bda3ffa50.png?imageView2/2/w/800/format/webp" /></p>
-<p>在每瓦性能指标上，在 P90 延迟（指 90% 的请求都能在这个时间内完成）都约为 4.4 秒时，Jalape&ntilde;o 每兆瓦约 2,210 万 tok/s，Vera Rubin NVL72 约为 129 万 tok/s，相差约 17 倍。两者 P90 端到端延迟分别为 4.36 秒和 4.39 秒。（来源：IT 之家）</p>
-<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/57/54/57549b5f9b34f1f951884fd6eb2b3cfb.png?imageView2/2/w/800/format/webp" /></p>
-<h1>重掌英伟达后第二次出席大型科技展会，曝黄仁勋明年 1 月将现身 CES 2027</h1>
-<p>12 月 16 日消息，科技媒体 The Information 12 月 15 日发布博文，报道称英伟达首席执行官黄仁勋计划以特别嘉宾身份，于明年 1 月出席在美国拉斯维加斯举行的 CES 2027，并发表主题演讲，同时面向市场分析师举行说明会。</p>
-<p>活动时间方面，记者 Dean Takahashi 透露本次主题演讲将于当地时间 1 月 5 日中午 12 点至下午 1 点（北京时间 1 月 6 日凌晨 4~5 点）举行，仅限受邀人士参加，预估活动时长 1 个小时。</p>
-<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/b0/de/b0de5703ff344d37bfb21fb9c806554f.png?imageView2/2/w/800/format/webp" /></p>
-<p>消息称本场主题演讲聚焦英伟达的开源 AI 模型，以及机器人、自动驾驶等物理 AI 技术。这将是黄仁勋在经历一系列「婚外情」风波重掌英伟达后，第二次出席大型科技展会。第一次是本月初现身华盛顿 GTC 大会。</p>
-<p>据英伟达 12 月公布，黄仁勋辞职时放弃了价值 1.89 亿美元的未归属股票奖励，复职后年度基本工资定为 1 美元。</p>
-<p>回顾今年 CES 2026 期间，黄仁勋除了举办英伟达自己的发布会，还现身西门子和联想的主题演讲。当时他发布了 Rubin 平台，并推出面向自动驾驶的开源模型。（来源：IT 之家）</p>
-<h1>OpenAI 最强 AI 模型再秀惊人能力，GPT-6.3 Astra 实测 20 分钟还原碎纸文件</h1>
-<p>12 月 16 日消息，OpenAI 最强 AI 模型 GPT-6.3 Astra 一经问世，就展现了超乎想象的能力，比如快速搭建 3D 游戏、建模，甚至可通过分析声音或动作轨迹判断用户写的字。</p>
-<p>根据 OpenAI 前员工、海外博主 thijs 今日发布的最新测试，GPT-6.3 Astra 能够在仅对粉碎文件进行粗略扫描的情况下，重建整个文件。</p>
-<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/59/28/592800a4548fac586f400165bd678578.png?imageView2/2/w/800/format/webp" /></p>
-<p>他使用 P-4 级交叉切割碎纸机粉碎了 4 份包含税务、单据和照片的文件，并将碎片铺开拍摄俯拍图交给 AI。</p>
-<p>GPT-6.3 Astra 在事先不知道文件数量、内容及双面信息的情况下，通过匹配碎片边缘纹理和颜色，只用了约 20 分钟就实现了完整复原。</p>
-<p>博主 thijs 表示，这是一台 P-4 级碎纸机，也是企业和政府最常推荐用于处理敏感个人及财务信息（如社会安全号码、病历等）的级别。如果有高质量的扫描件和足够的时间，P-5 甚至也许 P-6 级碎纸机文件也有可能进行复原。虽然以前靠人工也能做到这一点，但要花上好几天，现在只需要 20 分钟。（来源：IT 之家）</p>
-<h1>微信送礼能送 Token 了</h1>
-<p>腾讯旗下 AI 助手 WorkBuddy 12 月 16 日正式入驻微信小店。记者进店查阅发现，目前所售产品不多，属于「新店开张」，覆盖 WorkBuddy 积分卡或个人标准版月卡等。</p>
-<p>值得注意的是，用户除自行购买使用外，还可以通过微信礼物功能，将其作为礼物赠送给微信好友。这也意味着，原本主要由用户自行购买、使用的 AI 服务额度，开始进入社交赠礼场景。</p>
-<p>WorkBuddy 是腾讯在今年 3 月推出的主要办公 Agent 产品之一。此前腾讯方面曾披露，WorkBuddy 收入按可比时间计算已经超过腾讯会议。</p>
-<p>Token 进入社交赠礼场景，说明腾讯正在拓展 AI 服务新消费。业内认为，未来 Token 可以类似于话费一样，既能自用，也能送人。</p>
-<p>这种玩法在大厂中并非首次。此前，阿里系的淘宝，以及京东等电商平台都已经推出相关服务入口。以淘宝为例，通过上线「天猫 AI 空间站」，集中展示千问、智谱、MiniMax、Qoder 等 AI 产品的订阅套餐及 Token 充值服务。</p>
-<p>今年「双十一」期间，AI 产品充值成为电商平台促销的重要方式。天猫数据显示，「双十一」期间 Token 品类成交金额环比增长 728%。（来源：证券时报）</p>
-<h1>苹果智能家居全家桶开卖</h1>
-<p>今日，苹果宣布 Apple Home Collection 智能家居系列正式开售，首批 7 款产品已在美国、加拿大等市场上市，售价 39.95 美元起。</p>
-<p>该系列产品由苹果联合 LG 电子、施耐德电气打造，涵盖智能门锁、可视门铃、室内摄像头、室外摄像头、泛光灯摄像头、智能温控器及温度传感器，均支持通过 iPhone 一碰完成配对。</p>
-<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/d8/74/d874f91af77d445e73d316cd08a500cc.png?imageView2/2/w/800/format/webp" /></p>
-<p>其中，智能门锁支持苹果钱包中的家庭钥匙功能，用户携带兼容的 iPhone 或 Apple Watch 靠近门锁时，即可自动解锁，无需掏出手机或手动操作。</p>
-<p>可视门铃采用双摄设计，配备 2.5K 前置摄像头和 1080P 底部摄像头，可分别查看门外访客和放在门口的快递。</p>
-<p>室内摄像头则主打隐私保护，当家中第一位成员回家时，摄像头会自动向下转动，停止监控。</p>
-<p>泛光灯摄像头配备自适应双泛光灯，检测到物体移动时会自动亮起，同时支持低光全彩夜视，即使在昏暗环境下也能清晰呈现室外画面。</p>
-<p>智能温控器可根据用户在家、准备休息或外出等状态自动调节温度，无需手动设置定时计划。</p>
-<p>苹果强调，家庭 App 中的监控视频、个人信息等数据均采用端到端加密方式存储在 iCloud 中，包括苹果、LG 电子和施耐德电气在内的厂商均无法访问这些数据。（来源：快科技）</p>
-<h1>OpenAI 正考虑 2 月提交文件，以期在春季启动 IPO</h1>
-<p>12 月 17 日消息，OpenAI 计划于 2027 年春季进行首次公开募股，此前其竞争对手 Anthropic 已于 11 月上市。</p>
-<p>据 The Information 报道，OpenAI 高管已讨论在 2 月下旬提交 IPO 文件，为春季上市做准备，但具体时间可能会根据市场因素而改变。</p>
-<p>OpenAI 于 6 月提交了上市的保密文件，就在 Anthropic ( ANT ) 提交其上市文件几天后。</p>
-<p>ChatGPT 的开发商预计将以超过 1 万亿美元的市值开始交易，这将是继 Anthropic 和 SpaceX ( SPCX ) 之后，一年内第三家上市的公司。</p>
-<p>然而，所有人的目光都将集中在 OpenAI 的 S-1 文件上，该文件将提供对公司财务状况的更深入见解。</p>
-<p>11 月，首席财务官 Sarah Friar 告诉 Deirdre Bosa，第三季度销售额环比增长 50%，达到 100 亿美元，使公司年化收入达到 500 亿美元。</p>
-<p>然而，本月初，《华尔街日报》报道称，由于上一代模型 GPT-6.2 未能达到预期性能，OpenAI 第四季度的内部营收目标未能实现。该公司随后发布了 GPT-6.3 来解决这些问题。</p>
-<p>该产品目前已获得一致好评，为公司在 GPT-6.2 之后带来了一场急需的胜利。</p>
-<p>由 Sam Altman 领导的 OpenAI 最初通过推出 ChatGPT 大力进军消费者市场，旨在利用广告扩大其业务规模。（来源：鞭牛士）</p>
-<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/f4/4f/f44f153196e4effbff5869f4136a3e2d.png?imageView2/2/w/800/format/webp" /></p>
-<h1>首款「纯血豆包汽车」：赛豆 AIVA ME7 内饰公布，首发豆包座舱助手双擎版，把「豆姐」装车上</h1>
-<p>12 月 16 日消息，火山引擎和赛力斯投资的赛豆科技 AIVA 联合首发豆包座舱助手双擎版，在 AIVA ME7 车型上完整落地。</p>
-<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/02/22/0222701f380e9b85afc084a79dc4e806.png?imageView2/2/w/800/format/webp" /></p>
-<p>据介绍，豆包座舱助手双擎版不仅善于聆听，更懂得「察言观色」，支持主动思考，搭载车端 + 云端双端模型，比如双手拎满东西腾不开手，刚走到车边它就能认出你，主动开门。</p>
-<p>AIVA ME7 的中控屏上方有一个圆形小屏幕，可以显示豆包的人物形象，包括对话、睡眠等状态。</p>
-<p>豆包座舱助手双擎版还将带来 AI 迎宾管家、停车缴费助手、生活管家、驾控大师、补能管家、智慧哨兵等能力，从上车到离车，主动替你打理一路琐事。</p>
-<p>此前报道，AIVA ME7 是赛豆科技（重庆市沙坪坝区与赛力斯共同投资）旗下首款量产车型，此前已申报纯电单 / 双电机版本，长宽高为 4999 &times; 1999 &times; 1616/1626 mm，轴距为 3050mm，搭载宁德时代电池，消息称辅助驾驶方案合作方为元戎启行。</p>
-<p>AIVA ME7 配备了前排双零重力座椅，支持前排座椅动态支撑，还配有吸顶屏。</p>
-<p>AIVA 技术发布会将于 12 月 21 日举行，届时 ME7 有望开启盲订。（来源：IT 之家）</p>
-<h1>荣耀 Magic9 Pro Max 红色版新机 8499 元限定开售</h1>
-<p>12 月 16 日，2026 荣耀全球创作者盛典暨腰果派对在深圳正式举办，活动上，荣耀 Magic9 Pro Max 新年限定「幸运红」配色终于正式发布，16GB+1TB 版本售价 8499 元；「幸运红」摄影大师套装售价 10999 元，两款产品均将于 12 月 24 日 10:00 限定开售。</p>
-<p>硬件配置上，幸运红版本与荣耀 Magic9 Pro Max 现有版本保持一致。荣耀 Magic9 Pro Max 在今年 9 月 28 日发布，是首批搭载高通第六代骁龙 8 超级至尊版芯片的旗舰手机，配备 6.8 英寸新一代至臻黑钻屏；影像系统联合阿莱打造，后置 2 亿像素云台级主摄与 2 亿像素超夜神长焦，双摄均支持 CIPA8.0 高规格防抖。</p>
-<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/01/28/012858005b682057cb9d927658d8e7db.png?imageView2/2/w/800/format/webp" /></p>
-<p>同时荣耀 Magic9 Pro Max 内置 8800mAh 新一代青海湖刀片电池，覆盖 100W 有线、80W 无线、50W 无线车充全场景快充。防护能力方面，该机同时配备 3D 人脸识别与 3D 超声波指纹识别，支持 IP68/IP69/IP69K 满级防尘抗水。</p>
-<p>值得一提的是，全新幸运红版本荣耀 Magic9 Pro Max 配套带来了多项软件特性更新。比如在出行场景中，YOYO 智能体与高德地图深度合作，用户可直接在智能体界面调用高德服务，通过语音指令完成叫车操作。</p>
-<p>社交互动方面，荣耀联合支付宝拓展碰一碰交互能力，新增碰一碰发红包功能，适配节日聚会的使用场景。（来源：IT 之家）</p>
-<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/12/17/1217397c3d757bc86815f0d1997e92ea.png?imageView2/2/w/800/format/webp" /></p>
-<h1>Anthropic 联合创始人克拉克：明年 AI 带来的冲击感将是今年十倍</h1>
-<p>当地时间 12 月 15 日，英国天空新闻发布了对 Anthropic 联合创始人杰克 &middot; 克拉克（Jack Clark）的专访。</p>
-<p>克拉克表示，2027 年人工智能的发展节奏与带来的体感冲击将是 2026 年的十倍，并预计 AI 将像颠覆编程领域一样，对科学研究与机器人领域带来变革性影响。</p>
-<p>在科研领域，他以 2026 年 AI 在数学研究中的进展作为早期例证，并称 AI 系统将直接开展前沿科学研究，推动人类进入「一个新的发现时代」。</p>
-<p>克拉克还将 AI 实现「递归自我改进（RSI）」的潜在时间节点从此前的预测提前至 2027 年，并收回了早年关于「AI 导致人类灭绝存在非零概率」的说法，称此前措辞「过于轻率（overly flippant）」，认为人类具有极强的韧性，不会因此灭绝，但仍强调需重点防范生物安全等现实风险。（来源：IT 之家）</p>
-<p>&nbsp;</p>
-<p><span style="font-size: 14px;">头图来源：视觉中国 AI 生成合成</span></p>]]></description>
 </item>
 </channel>
 </rss>
