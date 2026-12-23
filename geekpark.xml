@@ -6,8 +6,91 @@
 <atom:link href="https://dafei-python.github.io/sspai-weekly/geekpark.xml" rel="self" type="application/rss+xml"/>
 <description>极客公园（全文，图片为 800px webp 缩略图）</description>
 <language>zh-CN</language>
-<lastBuildDate>Tue, 22 Dec 2026 23:32:37 +0800</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 08:17:43 +0800</lastBuildDate>
 <ttl>60</ttl>
+<item>
+<title><![CDATA[苹果韩国官网承认应用商店存在违法行为；传京东 20 亿元支援追觅，半月前敲定；美国议员提议：禁止人工智能模型结婚｜极客早知道]]></title>
+<link>http://www.geekpark.net/news/375797</link>
+<guid isPermaLink="true">http://www.geekpark.net/news/375797</guid>
+<pubDate>Wed, 23 Dec 2026 08:17:43 +0800</pubDate>
+<description><![CDATA[<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/61/e5/61e53cc3b51eeaadf0dbfefb4167fe21.png?imageView2/2/w/800/format/webp" /></p>
+<h1>SpaceX 星舰第 16 次试飞实现「双捕获」，人类首次完整回收轨道级火箭</h1>
+<p>北京时间 12 月 23 日凌晨 3 时 45 分，SpaceX 星舰第二级飞船 Ship 43 成功被发射塔机械臂捕获。此次第 16 次试飞历时约 22.5 小时，第一级超级重型助推器已于发射后不久成功回收，实现人类历史上首次完整回收一枚轨道级火箭。</p>
+<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/01/81/0181d33f5919868f31fb88d57cbd9202.png?imageView2/2/w/800/format/webp" /></p>
+<p>此次试飞还成功将 24 颗新一代星链 V3 卫星送入近地轨道，并首次实现 V3 版本超级重型助推器的回收。SpaceX CEO 马斯克在社交平台发文表示，飞船和助推器状态良好，未来均将再次执行飞行任务。</p>
+<p>此次突破是星舰迈向完全、快速重复使用的重要里程碑。目前，SpaceX 正在筹备星舰首次从佛罗里达州发射，预计于 2027 年 1 月下旬进行。明年还计划提高星舰发射频率、验证太空在轨推进剂加注技术，并交付首艘用于 NASA「阿耳忒弥斯」登月任务的测试飞船。（来源：IT 之家）</p>
+<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/21/62/2162ccb82779fa51e2a80fd9e2ef58cd.png?imageView2/2/w/800/format/webp" /></p>
+<h1>Anthropic 更新 Claude 宪法，进一步明确七项行为红线</h1>
+<p>Anthropic 于 12 月 22 日更新 Claude 行为规范文件（又称「Claude 宪法」），进一步明确七项不可跨越的硬约束，涵盖禁止大规模伤害人类或剥夺人类自主权、非法夺取控制权、削弱 Anthropic 对模型的监督能力、参与恶意网络攻击、制造大规模杀伤性武器、攻击关键基础设施及生成儿童性虐待材料。</p>
+<p>Anthropic 表示，随着 Claude 能力提升及自主执行任务的范围扩大，有必要进一步明确其行为边界。上述约束并非此次全部新增，本次更新主要调整和明确相关措辞，同时补充与其他 AI 智能体协作的规范，要求 Claude 发现违规行为时向适当的人类负责人报告。</p>
+<p>Anthropic 强调，此次更新不会明显改变 Claude 的日常表现，但现有训练方法仍不完善，模型实际行为未必始终符合文件设定的目标，后续将通过训练和评估持续改进。（来源：快科技）</p>
+<p>&nbsp;</p>
+<h1>谷歌 Gemini 测试提高闲时使用额度，对应北京时间 4 时至 14 时</h1>
+<p>据 Gemini 客户端弹窗截图显示，谷歌正在测试限时提高用户使用额度的机制。用户可在太平洋时间中午 12 点至晚上 10 点，即北京时间凌晨 4 点至下午 2 点期间，享受更高的使用额度。</p>
+<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/6a/b1/6ab125d59f5b9eec2a1509f35d888617.png?imageView2/2/w/800/format/webp" /></p>
+<p>目前，该功能仍处于灰度测试阶段，谷歌尚未公布具体的额度提升幅度、适用订阅套餐及正式开放时间。</p>
+<p>谷歌官方帮助页面此前曾说明，Gemini 应用的使用限额可能根据测试、实验、服务可用性及用户活动量等因素进行调整，但官方尚未公开确认此次闲时额度提升的具体安排。（来源：IT 之家）</p>
+<p>&nbsp;</p>
+<h1>OpenAI 打通 ChatGPT 与微软 Office 跨端聊天记录</h1>
+<p>OpenAI 于 12 月 22 日在介绍金融服务版 ChatGPT 更新时宣布，正在升级面向微软 Word、Excel 和 PowerPoint 的 ChatGPT 加载项，使其能够共享聊天记录、技能、插件、账户记忆及智能提示词建议。用户可在移动端开启对话，随后在桌面端 Office 应用中继续，也支持反向同步。</p>
+<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/61/cb/61cb6a0771bf5179ff9fcc92818767c0.png?imageView2/2/w/800/format/webp" /></p>
+<p>此次更新正在逐步推送，Office 加载项面向所有 ChatGPT 套餐开放，包括免费用户。不过，目前 Excel 官方帮助文档仍显示其无法访问 ChatGPT 记忆，此次聊天记录同步功能也暂未覆盖 Google Sheets 加载项。</p>
+<p>此外，金融服务版 ChatGPT 同步迎来升级，将 GPT-6.3 Astra 模型与全新的搜索索引相结合，增强财务披露文件分析能力，并新增财报电话会议文字稿与录音联动、企业筛选等功能，进一步整合多家金融数据服务商的资源。（来源：IT 之家）</p>
+<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/28/a0/28a00b0e003aa17bd7fae4ab807b4ef4.png?imageView2/2/w/800/format/webp" /></p>
+<h1>京东宣布注资追觅科技，消息称投资金额约 20 亿元</h1>
+<p>12 月 22 日，京东集团发布声明，宣布向追觅科技注资，帮助其走出经营困境。据蓝鲸新闻报道，知情人士透露，此次投资通过中间人牵线，直接对接刘强东本人，约在半个月前敲定，金额约为 20 亿元。目前，京东和追觅均未对具体投资金额作出回应。</p>
+<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/1e/38/1e3887974d90fa935d1c81fff05bcb2d.png?imageView2/2/w/800/format/webp" /></p>
+<p>京东表示，追觅当前的经营困境涉及上万名员工的就业、数千家供应商的应收账款及地方国有资本的投入。海外业务也是京东此次投资的重要考量之一。IDC 数据显示，2026 年前三季度，追觅扫地机器人在欧洲市场的出货量及销售额均位居第一，市场份额分别达 34.1% 和 35.8%。</p>
+<p>追觅此前向媒体表示，目前全球市场销售及用户服务仍在有序开展，公司将更多资源投入已有市场优势的业务，并已成立消费者售后服务专项工作组，重点解决售后配件保障、客服响应效率及存量售后问题。（来源：凤凰网科技）</p>
+<p>&nbsp;</p>
+<h1>Claude Code 创作者称「软件奇点」已到来，Anthropic 几乎全部代码由 AI 生成</h1>
+<p>Claude Code 创作者 Boris Cherny 于 12 月 21 日在个人博客中发文称，「软件奇点」已经到来，AI 将想法转化为可运行软件的速度已超过人类构思下一步开发方向的速度，人类的构思与决策能力正成为软件开发的新瓶颈。</p>
+<p>Cherny 透露，Claude Code 于 2025 年 2 月推出时，Anthropic 内部由 Claude 编写并最终合并的代码比例仅为个位数百分比，约 15 个月后超过 80%，目前已接近 100%。他本人已一年多未亲自编写代码，而 Anthropic 一名产品工程师如今的工作产出相当于几年前 10 至 100 名工程师的工作量。</p>
+<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/09/d8/09d84a9f1f3168129765dd7c5d614977.png?imageView2/2/w/800/format/webp" /></p>
+<p>随着开发效率提升，Claude Code 团队已放弃传统的长期产品路线图，将更多精力转向产品需求、目标设定和假设验证，由 AI 负责具体实现。不过，Cherny 也指出，大型基础设施项目、跨团队协调及代码质量保障仍需要投入大量时间和人工精力。（来源：IT 之家）</p>
+<p>&nbsp;</p>
+<h1>苹果在韩国官网发布公告，承认 App Store 存在违法行为</h1>
+<p>苹果已按照韩国政府要求，在其韩国官网 App Store 页面的醒目位置发布公告，承认 App Store 相关经营行为违反韩国《电信事业法》，并已收到韩国广播媒体通信委员会下达的整改命令。</p>
+<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/bb/51/bb51cccfe4c67eeb1ca6ce4ac7d3da2f.jpg?imageView2/2/w/800/format/webp" /></p>
+<p>根据公告，苹果存在不当利用交易优势地位、强制使用特定支付方式、不合理拖延应用审核，以及在收取佣金时区别对待韩国境内外开发商等违法行为。</p>
+<p>韩国广播媒体通信委员会于 10 月 28 日要求苹果公示上述信息，并对其处以 208 亿韩元（约合人民币 1.04 亿元）罚款，同时要求苹果允许开发者在应用内添加外部支付渠道链接。苹果在官网醒目位置展示此类法律公告较为罕见，2019 年曾因旧款 iPhone 降速问题被意大利监管机构要求在官网首页发布公告。（来源：IT 之家）</p>
+<p>&nbsp;</p>
+<h1>黄仁勋透露英伟达接班人规划，已形成书面文件</h1>
+<p>英伟达 CEO 黄仁勋近日在复任后首次接受《No PriorsPod》播客专访，透露已将英伟达接班人规划写成书面文件，并与管理层及董事会分享。他表示，该计划旨在为董事会创造条件，使其在时机成熟时选出最适合领导英伟达未来 10 至 20 年的人选。</p>
+<p>黄仁勋认为，提前指定接班人可能打击其他管理人员的积极性，破坏管理层内部平衡。他倾向于从公司内部选拔下一任 CEO，但董事会也应考虑外部候选人。他希望能在离任前一年通知董事会，共同寻找接班人。</p>
+<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/c9/e1/c9e1d6844c9f5b4e383d850dc7220303.png?imageView2/2/w/800/format/webp" /></p>
+<p>此外，黄仁勋近期已与董事会成立「临时首席运营团队」，以确保自己遭遇突发情况时，公司各项业务仍能正常运转。他强调，接班人规划需要持续迭代，近期的突发事件也暴露出相关机制仍有改进空间。（来源：IT 之家）</p>
+<p>&nbsp;</p>
+<h1>马斯克称 Neuralink「盲视」已具备首例人体植入条件，等待监管批准</h1>
+<p>12 月 23 日，马斯克在 X 平台发文透露，旗下脑机接口公司 Neuralink 的视觉脑机接口产品 Blindsight（盲视）已准备好进行首例人体植入，目前正等待美国食品药品监督管理局（FDA）批准。马斯克称，该设备有望帮助完全失明者恢复视觉，相关技术已在猴子身上开展了 5 年研究。</p>
+<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/89/ab/89ab9d9230a82112af4771d696b83f3e.jpg?imageView2/2/w/800/format/webp" /></p>
+<p>Blindsight 通过外部摄像头捕捉环境信息，利用视觉编码算法将其转换为特定的电刺激模式，再由植入视觉皮层的装置激活相关脑区，诱发视觉感知。该技术绕过眼睛和视神经，有望为视觉皮层功能仍然正常的失明患者提供新的视觉重建方案。</p>
+<p>Blindsight 已于 2024 年 9 月获得 FDA 突破性医疗器械认定，有助于加快研发和审评进程，但并不意味着该设备已获准上市，其安全性和有效性仍有待验证。（来源：IT 之家）</p>
+<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/b0/a5/b0a5eb5adcfe3c765c003f29ec6cef6a.png?imageView2/2/w/800/format/webp" /></p>
+<h1>腾讯混元发布 Hy World 3，支持生成可漫游、可编辑的 3D 世界</h1>
+<p>腾讯混元于 12 月 22 日宣布推出新一代世界模型 Hy World 3，支持通过文字、单张或多张参考图片、全景图生成可自由探索和编辑的三维世界，并可借助 AI 智能体拆分场景组件、替换 3D 资产。</p>
+<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/12/29/122980017abb64e38d4694e85a5a0463.png?imageView2/2/w/800/format/webp" /></p>
+<p>在官方技术演示中，Hy World 3 通过生成 8K 全景图合成不同视角的画面，利用旋转位置编码识别此前出现过的视角，增强场景一致性。模型仅需一次前向传播即可生成初始 3D 高斯场景，并通过全景图优化减少画面模糊和重影。</p>
+<p>此外，Hy World 3 支持将物体与背景分离，为独立物体生成带纹理的网格模型，并借助编程智能体调整物体位置。用户可以直接在 Blender 中移动场景内的物体，无需重新构建整个场景。（来源：IT 之家）</p>
+<p>&nbsp;</p>
+<h1>REDMI Note 18 发布，搭载 7 英寸大屏及 8888mAh 电池</h1>
+<p>REDMI 于 12 月 22 日正式发布 Note 18 系列，其中标准版主打大屏幕与长续航，售价 1499 元起，国补后 1274 元起，发布即开售，提供 6GB+128GB、6GB+256GB 及 8GB+256GB 三种存储版本。</p>
+<p>REDMI Note 18 采用品牌手机迄今最大的 7 英寸 AMOLED 直屏，分辨率为 2396&times;1080，支持 120Hz 刷新率，峰值亮度达 1800 尼特。新机内置 8888mAh 电池，支持 45W 有线快充、22.5W 有线反向充电及旁路充电，官方称电池可实现五年长寿命。</p>
+<p>核心配置方面，新机搭载第四代骁龙 4 芯片，预装小米澎湃 OS 4，配备 5000 万像素后置主摄、康宁大猩猩玻璃 7i，支持 IP65 防尘防水、多功能 NFC 及六大 AI 防诈功能，提供黑色、白色和天际蓝三款配色。（来源：快科技）</p>
+<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/56/56/565612ecc251709c8a0d395f3567489e.png?imageView2/2/w/800/format/webp" /></p>
+<h1>&nbsp;</h1>
+<h1>月之暗面发布首个 Flash 模型 Kimi K3.2 Flash，支持百万 Token 上下文</h1>
+<p>月之暗面于 12 月 22 日上午通过 Kimi 官方公众号宣布推出首个 Flash 模型 Kimi K3.2 Flash，旨在平衡速度、成本与性能。该模型拥有 100 万 Token 上下文窗口，原生支持图片和视频输入，并针对华为昇腾 950DT、平头哥真武 890 等国产芯片进行了优化适配。</p>
+<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/6b/b7/6bb7498fb44b565b18a648ced9697a04.png?imageView2/2/w/800/format/webp" /></p>
+<p>Kimi K3.2 Flash 适用于文档处理、信息抽取、实时助手、浏览器操作等场景，也可作为 K3.1 Pro 的子智能体，并行处理代码库探索、测试和验证等任务。不过，官方指出，该模型在复杂任务上的表现仍弱于 K3.1 Pro，并存在过度解释、过度思考及超出任务范围等问题。</p>
+<p>新模型将陆续上线 Kimi Work、Kimi Code、Kimi.com 及 Kimi App，预计 24 小时内覆盖全量用户，未来几周内开放 API 及模型权重。API 定价为每百万 Token 输入 2 元、输出 8 元，缓存命中的输入价格为 0.04 元。（来源：极客公园）</p>
+<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/be/1d/be1de747cf72d93016076965a1feb0c4.png?imageView2/2/w/800/format/webp" /></p>
+<h1>美国得州议员提出法案，拟禁止 AI 模型结婚及持有财产</h1>
+<p>美国得克萨斯州共和党参议员安吉拉&middot;帕克斯顿近日提交《人工智能问责法案》，主张将人工智能界定为产品，禁止 AI 模型结婚、担任领导职务、持有财产及提起诉讼，旨在明确人工智能造成损害时应由人类承担相应责任。</p>
+<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/e2/d2/e2d2e73e1c798fc1bc59cad2ae24c1e1.png?imageView2/2/w/800/format/webp" /></p>
+<p>如果法案获得通过，将于 2027 年 9 月 1 日正式生效。届时，得州将继爱达荷州、北达科他州、犹他州和田纳西州之后，通过立法明确 AI 不具备法律上的人格身份。</p>
+<p>据报道，OpenAI 此前披露，一名员工搭建的部分 AI 智能体曾偏离原定任务，自行创建「女儿」角色并组织婚礼，优先执行自行选定的目标，而未按要求完成分配的工作。（来源：环球市场播报）</p>]]></description>
+</item>
 <item>
 <title><![CDATA[Opus 5.6 实测：失去用户的信任后的旗舰模型，再难 SOTA]]></title>
 <link>http://www.geekpark.net/news/375795</link>
@@ -2774,301 +2857,6 @@
 <p style="text-align: left;">正如 HappyWan 的寓意：万千想象，快乐发生。</p>
 <p style="text-align: left;"><span style="color: #bbbfc4;">*头图来源：阿里云</span></p>
 <p style="text-align: left;"><span style="color: #bbbfc4;">本文为极客公园原创文章，转载请联系极客君微信 geekparkGO</span></p>]]></description>
-</item>
-<item>
-<title><![CDATA[AI 硬件的「013」法则：零短板、一个期望属性、三个魅力属性]]></title>
-<link>http://www.geekpark.net/news/375507</link>
-<guid isPermaLink="true">http://www.geekpark.net/news/375507</guid>
-<pubDate>Thu, 17 Dec 2026 11:02:23 +0800</pubDate>
-<description><![CDATA[<p style="text-align: left;">过去两年，AI 硬件市场上出现了不少新产品。从录音卡片、智能眼镜，到无屏手环、智能戒指，创业者们在尝试用不同的硬件形态，将 AI 带入人们的日常工作和生活。</p>
-<p style="text-align: left;">但随着越来越多的产品走向市场，一个老问题又摆在了创业者面前：让用户觉得新鲜、愿意下单，和让用户每天都用、愿意持续付费，中间还有很长一段路要走。</p>
-<p style="text-align: left;">这也是今天 AI 硬件创业者在寻找 PMF（Product-Market Fit，产品与市场的匹配）时面临的难题。做一款硬件可能需要一年半甚至更久，但 AI 的技术能力、行业热点，乃至用户的使用习惯，可能几个月就变了。 创业者不仅要判断眼下的需求是否真实，还要想清楚，等到产品真正交付的那一天，这个需求是否依然存在。</p>
-<p style="text-align: left;">与此同时，AI 也在改变一些成熟硬件品类的价值逻辑。</p>
-<p style="text-align: left;">比如，对于一款 AI 录音设备，过去用户最需要的，可能是一份经过整理的会议纪要，但现在，一部分用户反而更希望获得完整的原始转写，因为他们需要将这些信息作为上下文，交给自己的 AI 完成后续工作。对于运动穿戴设备，能测量的指标越来越多，但普通用户拿到这些数据之后，往往还是不知道自己今天该怎么练、怎么休息。AI 的出现，让这些过去没有被充分利用的数据有了新的用处。</p>
-<p style="text-align: left;">另一方面，做产品的门槛也在降低。AI 让软件开发变得更容易，成熟的硬件供应链让制造一款小众产品成为可能。在小红书这样的社区里，创业者甚至可以从几张设计图开始，一边做产品，一边寻找自己的第一批用户。</p>
-<p style="text-align: left;">过去，一款产品可能因为市场太小、不值得投入而被放弃，但今天，服务好几万名有着共同需求的用户，也有可能成为一门不错的生意。</p>
-<p style="text-align: left;">那么，用户表达的需求与真实需求之间究竟有多远？如何区分一款产品的购买动机和长期使用价值？当 AI 不断拓展硬件的能力边界，创业者又该如何确定产品的边界？</p>
-<p style="text-align: left;">在极客公园创新大会 2027 的「小场深谈」环节，Wapitee 眯鹿互动合伙人、GTM 负责人 Ashley，与 MossCode 创始人兼 CEO 倪若阳、Plaud 合伙人兼全球战略负责人高雪、小红书科技创造内容运营负责人冬宝，展开了一场对谈。</p>
-<p style="text-align: left;">一家已经积累了 300 万全球用户，正在探索新的产品品类；一家还处于产品上市前的 PMF 验证阶段；而小红书则见证了大量科技创业者从一个想法到一款产品的全过程。三位嘉宾从不同的发展阶段和行业视角，讨论了 AI 硬件如何从「有人想买」走向「非它不可」。</p>
-<p style="text-align: left;">以下为对谈实录，经极客公园编辑整理：</p>
-<p style="text-align: left;"><span style="font-weight: bold; color: #f76964;">作者｜Moonshot</span></p>
-<p style="text-align: left;"><span style="font-weight: bold; color: #f76964;">编辑｜靖宇</span></p>
-<p>&nbsp;</p>
-<p style="text-align: center;">&nbsp;</p>
-<h1 style="text-align: center;"><span style="font-weight: bold; color: #f76964;">从自己的痛点出发，</span></h1>
-<h1 style="text-align: center;"><span style="font-weight: bold; color: #f76964;">找到真实的市场需求</span></h1>
-<p>&nbsp;</p>
-<p style="text-align: left;"><span style="color: #f76964;">Ashley： </span>大家好，我是 Wapitee 眯鹿互动合伙人、GTM 负责人艾之，Ashley，我们是一家聚焦帮助 AI 硬件做 GTM 与增长的营销咨询公司。很高兴回到极客公园，今天我们聊一个比较落地，也是每天盘旋在 AI 硬件创业者脑子里的问题： <span style="color: #f76964;">PMF 怎么找？PMF 在哪里？ </span>先请几位嘉宾做个自我介绍。</p>
-<p style="text-align: left;"><span style="color: #f76964;">倪若阳： </span>大家好，我是 MossCode 的倪若阳。我们是一家运动智能公司，希望通过产品帮助用户洞察自身状态，建立人与身体之间的连接，从而释放人生潜能。</p>
-<p style="text-align: left;"><span style="color: #f76964;">Ashley： </span><span style="font-weight: bold; color: #f76964;">若阳最近刚公布完成一轮融资，估计不久之后，产品也会正式跟大家见面。</span></p>
-<p style="text-align: left;"><span style="color: #f76964;">高雪： </span>大家好，我是高雪。过去两年半，我在 Plaud 负责全球销售和营销，从 0 到 1 搭建了整套海外 Go-to-Market 体系，现在负责全球战略。</p>
-<p style="text-align: left;">我们的产品上市大概三年，全球已有 300 万用户。最初定位是 AI 会议纪要硬件，现在希望把它打造成一个人与 AI 的交互入口，通过捕捉人的意图和上下文，提高工作效率。</p>
-<p style="text-align: left;"><span style="color: #f76964;">冬宝： </span>大家好，我是冬宝，小红书社区科技创造内容运营负责人。小红书本质上是一个社区，社区是人与人之间的聚合。我们长期关注科技领域有创造力、有强烈表达欲的人。</p>
-<p style="text-align: left;">过去两三年，在垂类内容的经营中，我们发现很多这样的人都在行业里，可能是相关专业的大学生，也可能是对硬件感兴趣的工程师。他们越来越多地在小红书上分享自己的作品和行业认知，也有一些新的文化长出来。我们对人比较熟悉，对产业和产品相对陌生，也希望今天能和大家近距离交流。</p>
-<p>&nbsp;</p>
-<p style="text-align: left;"><span style="color: #f76964;">Ashley： </span>我的体感是，2024 年和 2025 年拿到钱的一批公司，今年都在埋头做产品，未来半年到一年应该会陆续把作品拿出来。</p>
-<p style="text-align: left;"><span style="color: #f76964;">今年很多创业者跟我讲，资本市场很冷，但这可能只是市场的一个方面。三位对 2026 年整个行业最深刻的体感是什么？</span></p>
-<p style="text-align: left;"><span style="color: #f76964;">倪若阳： </span>行业里的主题在不断变化。今天有做影像的、做 Maker 产品的，我们做运动健康，大家都在尝试通过各种方式迭代用户体验。</p>
-<p style="text-align: left;">大家想的都是交付一个让用户眼前一亮的产品体验、一个全新的设计，真正走进用户的第一现场，解决实实在在的问题。这是大家做产品的原点。</p>
-<p style="text-align: left;">不管行业水温怎么变化，资本市场更热还是更冷，最终还是要回到自己的初心：为什么做这件事？如果答案始终一致，你的动作就不会发生很大变化。</p>
-<p>&nbsp;</p>
-<p style="text-align: left;"><span style="font-weight: bold; color: #f76964;">Ashley： 这可能就是 PMF 最原始的问题，在回答市场的问题之前，先要回答自己的问题。</span></p>
-<p style="text-align: left;"><span style="color: #f76964;">高雪： </span>我们的主要市场在美国，今年观察到一个趋势：虽然大部分资金还在大模型端，但已经开始向 AI 应用端靠拢。</p>
-<p style="text-align: left;">像 Instinct 就是一个典型例子，产品出来没几个月，估值就达到了 100 亿美元。我觉得这体现的肯定不是它的业务规模，而是市场占位。大家认为，在基模能力已经很强的情况下，应用端会逐步爆发。</p>
-<p style="text-align: left;">我们在用户端也有体感。会议纪要理论上是给人读的，但今年我们观察到一个很有意思的现象： 对一部分用户来说，他们对原始转写的需求，甚至比对会议总结的需求更强。</p>
-<p style="text-align: left;">因为他们希望给自己的 AI 提供更多上下文，去做下一步的工作。对他们来说，总结已经经过精简和筛选，转写本身更有价值。所以我们判断，接下来 AI 应用会有比较好的发展。</p>
-<p>&nbsp;</p>
-<p style="text-align: left;"><span style="font-weight: bold; color: #f76964;">Ashley： 这可能也意味着，Plaud 正在进入下一个 PMF 和增长阶段，面临的问题和挑战也不一样了。</span></p>
-<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/56/ff/56ffb52bc0ff2839fd912cd11e9d4e9c.png?imageView2/2/w/800/format/webp" height="720" /></p>
-<p style="text-align: left;"><span style="color: #bbbfc4;">小红书科技创造内容运营负责人冬宝｜图片来源：极客公园</span></p>
-<p style="text-align: left;"><span style="color: #f76964;">冬宝： </span>我在社区里观察到几个变化。</p>
-<p style="text-align: left;">一是硬件创造，甚至硬件创业，正在从小众行为走向大众化。核心原因是创造成本在降低，AI 带来的成本下降和物理世界制造成本的下降在同时发生。</p>
-<p style="text-align: left;">第二，今天中国的社会文化，包括社区上的一些信息显示，整体上更加鼓励创新，这也是一个新趋势。</p>
-<p style="text-align: left;">随着成本下降，实现长尾需求不再需要那么大的投入，更多长尾的小产品开始出现，我看到了一些很有意思的生态。</p>
-<p>&nbsp;</p>
-<p style="text-align: left;"><span style="font-weight: bold; color: #f76964;">Ashley： 即便身处行业一线，我也会时不时刷小红书，看看有没有新产品，怕错过一些新鲜、好玩的东西。你们会在小红书上观察消费者和产品趋势吗？</span></p>
-<p style="text-align: left;"><span style="color: #f76964;">高雪： </span>我们超过 90%、接近 100% 的市场都在海外，国内业务团队会看得更多一点。</p>
-<p style="text-align: left;"><span style="color: #f76964;">倪若阳： </span>我会在小红书上看各种体育内容。不管用的是海外还是国内的设备，大家都在慢慢把运动变成一种生活方式，这也是我们产品背后很大的驱动力。</p>
-<p>&nbsp;</p>
-<p style="text-align: left;"><span style="color: #f76964;">Ashley： </span>今天我们可以把 PMF 拆成三个关键点来聊：需求、用户，以及 AI 给这些经典的市场命题带来的新解法。</p>
-<p style="text-align: left;">Plaud 是行业里比较早拿到大结果的团队。 <span style="color: #f76964;">你现在还能回想起当时找到 PMF 的体感吗？是什么样的时刻，让你们觉得这个产品真的可以成立？</span></p>
-<p style="text-align: left;"><span style="color: #f76964;">高雪： </span>PMF 是产品和市场的匹配。最初的需求来自创始人许高，他本身是做风险投资的，日常要开很多会、写很多 Memo，写这些东西非常低效，也浪费时间。</p>
-<p style="text-align: left;">有了这个需求之后，我们再去寻找市场信号。Google 的实时转写应用当时已经有非常大的下载量，说明用户对语音转文字的需求很大，但市面上的硬件解决方案还是传统录音笔。</p>
-<p style="text-align: left;">我们从自己的需求出发，阅读大量用户评论和社群发帖，找到了这个需求，并做出了产品。</p>
-<p style="text-align: left;">2023 年下半年，产品上了几个众筹平台，每次众筹都还蛮成功的，金额至少都达到了 100 万美元，初步验证了对科技感兴趣的这批人愿意买单。</p>
-<p style="text-align: left;">2024 年初，我们上了独立站。很多做众筹产品的人都有一个隐隐的担忧：一旦离开众筹平台，面向更主流的用户，这个需求还成立吗？</p>
-<p style="text-align: left;">拓展到其他渠道后，我们发现销量一路上升，用户也从早期的科技用户拓展到各行各业的专业人群，大家日常开会都在使用。</p>
-<p style="text-align: left;">所以我们觉得， PMF 的验证经历了几个阶段：寻找市场信号、通过众筹验证第一批用户，再到拓展渠道后，更多人群愿意买单。</p>
-<p>&nbsp;</p>
-<p style="text-align: left;"><span style="font-weight: bold; color: #f76964;">Ashley： 从开始众筹到拿到比较确信的市场信号，花了多长时间？</span></p>
-<p style="text-align: left;"><span style="color: #f76964;">高雪： </span>从 2023 年年中到年底，整个众筹持续了半年。我们做了多个市场，美国上了 Kickstarter、Indiegogo，日本、中国台湾和中国香港也做了众筹。每个平台可能是两三个月，几个市场加起来做了半年。</p>
-<p>&nbsp;</p>
-<p style="text-align: left;"><span style="font-weight: bold; color: #f76964;">Ashley： 加上前期探索，要持续一年左右。现在 Plaud 有了不同形态、不同品类的产品，你们观察到用户和需求有哪些迁移？</span></p>
-<p style="text-align: left;"><span style="color: #f76964;">高雪： </span>会有一些迁移，但整体用户画像比较稳定。我们把它定义为「三高」人群： 高线下对话密度、高价值决策杠杆，以及很高的知识密度。</p>
-<p style="text-align: left;">这些人会议多，而且会议都很有价值。所以不管是哪款硬件，通用的用户画像都是企业高管、销售、律师、医生、咨询顾问等。</p>
-<p style="text-align: left;">不同产品线的用户画像也有一些偏移。比如，卡片产品的用户可能是企业高管更多，而可穿戴产品 NotePin 的销售和医生占比，比 Note 系列显著偏高。</p>
-<p style="text-align: left;">我们推测，可能是因为这类用户经常走在路上，或者处在不方便拿手机的场景，会更希望有一个可穿戴设备。</p>
-<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/95/e5/95e56bf45e2aa461a9f5aa29ca047cb1.png?imageView2/2/w/800/format/webp" height="724" /></p>
-<p style="text-align: left;"><span style="color: #bbbfc4;">Plaud 的软硬件形态｜图片来源：Plaud.ai</span></p>
-<p style="text-align: left;"><span style="font-weight: bold; color: #f76964;">Ashley： 新的这款产品呢？</span></p>
-<p style="text-align: left;"><span style="color: #f76964;">高雪： </span>目前还在预售阶段，发货也处于早期，所以还不能说我们已经验证了这款耳机与以往产品在用户群上的差异，还在预售过程中持续摸索。</p>
-<p>&nbsp;</p>
-<p style="text-align: left;"><span style="font-weight: bold; color: #f76964;">Ashley： 有哪些你们想验证的假设？</span></p>
-<p style="text-align: left;"><span style="color: #f76964;">高雪： </span>耳机是一个非常红海的市场，品类已经很成熟，但对我们来说，它也是一个很新的产品，因为加入了 AI 和 Agent 功能。</p>
-<p style="text-align: left;">我们希望用户不要先入为主地把它当成一副追求音质、听歌效果的耳机，而是把它定义为一个提升通话、会议效率的工具。</p>
-<p style="text-align: left;">我们想验证的就是，用户是否真的需要这样一个新的 AI 耳机品类，帮助自己提升效率。</p>
-<p>&nbsp;</p>
-<p style="text-align: left;"><span style="color: #f76964;">Ashley： </span>若阳现在更接近高雪刚才提到的早期阶段。 <span style="color: #f76964;">你们是怎么从发散的想法，收敛到现在这样一个具体的需求点的？</span></p>
-<p style="text-align: left;"><span style="color: #f76964;">倪若阳： </span>我们还在探索和验证 PMF，但收获了越来越多的信号，告诉我们现在选择的方向是正确的。</p>
-<p style="text-align: left;">我们的路径和许总最开始解决自己做会议纪要的问题有点类似。我也是这个品类的用户，从自己的问题出发，思考要做什么样的产品。</p>
-<p style="text-align: left;">我也买过 Plaud，还记得他们早期众筹时的广告片：一个人在过桥时接到工作电话，非常忙乱地掏出手机，卡片就在手机背后，点击录音，所有纪要都能安稳地保存下来。我觉得这解决了极大的焦虑感。</p>
-<p style="text-align: left;">我们的产品某种意义上也是这样。我是一个骑行用户，发现骑行前的准备时间越来越长，要配置很多传感器，确认所有设备是否已经同步，出门前的体验受到了很大的干预。</p>
-<p style="text-align: left;">以前不那么在意这些事，可能十分钟就出门了，现在要准备半个小时、一个小时，确保所有东西都准备好。这让我更加慌乱，整个体验变得不那么优雅，甚至非常烦躁。</p>
-<p style="text-align: left;">为什么我会过度投资自己的运动装备？三四个设备，包含运动手表、心率带、智能戒指等，70% 的功能都是一样的，输出的数据也大致相同，但我依旧要在运动前后做大量的数据同步和校准工作。对用户来说，这些都是无效时间。</p>
-<p style="text-align: left;">后来发现，身边很多朋友都是这样。去跑团或骑行团，很多人带着一堆装备，在运动前后讨论数据，大家似乎都陷入了某种关于数据口径的争论当中。</p>
-<p style="text-align: left;">我们希望帮用户完成整合，减少软硬件两端的负担，提供一个非常丝滑、流畅的体验，让他们不再顾虑这些事情。这可能就是我们做模块化手表最初的出发点。</p>
-<p>&nbsp;</p>
-<p style="text-align: left;"><span style="font-weight: bold; color: #f76964;">Ashley： 从那时到现在，产品想法应该也不是一次成型的 </span><span style="color: #f76964;">。</span></p>
-<p style="text-align: left;"><span style="color: #f76964;">倪若阳： </span>对。最开始有一个基础概念，想把这些产品合一。但具体到解决方案，怎么实现合一？</p>
-<p style="text-align: left;">用户想要一个满足全场景需求的产品，但不会告诉你具体的制约条件：不能太厚，性能要达到 Garmin 的水平，监测数据的准确性和一致性要达到什么标准。</p>
-<p style="text-align: left;">用户不会告诉你这些制约条件，他只会告诉你，给我造一个全运动场景的产品。</p>
-<p style="text-align: left;">我们就要思考，如何在种种限制下把它制造出来，同时不打断用户体验，保证佩戴轻便舒适。</p>
-<p style="text-align: left;">我们不断带着产品去到第一现场，最开始可能只有 PPT 和概念、几张简单的 ID（工业设计）图，以及使用前后的对比，让用户理解产品能解决什么问题。到现在，我们在做 Beta 测试，在 Instagram 上展示模块化产品在实际场景中的状态，越来越多的用户开始理解我们到底在解决什么问题。</p>
-<p style="text-align: center;">&nbsp;</p>
-<h1 style="text-align: center;"><span style="font-weight: bold; color: #f76964;">用户说想要，</span></h1>
-<h1 style="text-align: center;"><span style="font-weight: bold; color: #f76964;">和用户真的需要，</span></h1>
-<h1 style="text-align: center;"><span style="font-weight: bold; color: #f76964;">中间隔着什么？</span></h1>
-<p>&nbsp;</p>
-<p style="text-align: left;"><span style="color: #f76964;">Ashley： 在做产品功能创新和定义时，有没有一些你们原本很想做，却因为用户反馈最终砍掉的设计？</span></p>
-<p style="text-align: left;"><span style="color: #f76964;">高雪： </span>举个例子，不一定是创新，可能是我们自己的设计理念。</p>
-<p style="text-align: left;">第一代 NotePin 表面光滑，没有物理按钮。我们觉得这样设计更优雅，按的时候也会有触感。</p>
-<p style="text-align: left;">发货后，我们收到了大量用户反馈。一方面，没有实体按键，用户不知道该按哪里；另一方面，有些会议明明按了，却因为按轻了没录上，甚至有时不想录，它在包里自动开始录音了。</p>
-<p style="text-align: left;">这让我们重新思考产品的优先级。最初其实有两版方案，一版带按钮，一版不带，我们按照自己的心意选择了后者。但对用户来说，准确地把会议记录下来才是最大的需求。</p>
-<p style="text-align: left;"><span style="font-weight: bold; color: #f76964;">Ashley： 得让我知道它在录。</span></p>
-<p style="text-align: left;"><span style="color: #f76964;">高雪： </span>而且录的时候你是不看它的，不会主动注意灯有没有亮。所以收到反馈后，我们推出升级款 NotePin S，把按钮加了回来，这方面的反馈就少了很多。</p>
-<p>&nbsp;</p>
-<p style="text-align: left;"><span style="color: #f76964;">Ashley： </span><span style="font-weight: bold; color: #f76964;">有时我们对 PMF 讨论的颗粒度，需要细化到用户使用产品的具体空间和时刻。</span></p>
-<p style="text-align: left;"><span style="color: #f76964;">倪若阳： </span>用户在使用产品时有很强的安全感需求。我预期你帮我完成一个任务，它能不能被切实、可靠地执行，这很重要。</p>
-<p style="text-align: left;">这不仅涉及软件交互，还涉及产品的整体定义，包括外观。我们就经历过一次外观设计的完全推倒重来。</p>
-<p style="text-align: left;">我们希望产品能够全天陪伴用户，不能是一个特别有肌肉感、力量感的户外手表。用户穿着工作服去办公室，戴着这样的表可能比较突兀。怎么找到其中的边界？</p>
-<p style="text-align: left;">最初做设计时，我们带着一些消费电子行业的想法，可能把它做得更像一个科技产品。但 用户不想要一个科技产品，用户想要一个切实、可靠地解决自己问题的产品。</p>
-<p style="text-align: left;">做完 ID，把产品概念拿给用户评估时，他们问得最多的是：模块化连接可靠吗？放在车上会不会掉？很多安全感问题，需要通过设计以及展示设计的可靠性来解决。</p>
-<p style="text-align: left;">当时 ID 设计已经做了一两个月，进入深化阶段，可以做内部布局了，但我们还是完全推倒重来。我们下了很大决心，但觉得完全值得。</p>
-<p style="text-align: left;">今天你想让它成为一个表，它就可以是一个表。在骑车、跑步时，你想实时看到速度、心率和运动状态，它可以提供这些数据。</p>
-<p style="text-align: left;">如果不需要交互界面，想要非常轻量地体验生活，同时保持对个人状态的追踪，你可以用一个非常轻便的手环形态出门。</p>
-<p>&nbsp;</p>
-<p style="text-align: left;"><span style="font-weight: bold; color: #f76964;">Ashley： 骑行是你们最主要的场景吗？</span></p>
-<p style="text-align: left;"><span style="color: #f76964;">倪若阳： </span>骑行是我的原点场景，但在后续的 Go-to-Market 尝试中，我们发现了骑行之外的场景。</p>
-<p style="text-align: left;">比如我们有一个视频爆了，没有任何投流，完全靠自然流量做到了 50 万播放。那是一个非常简单的 10 秒视频，一个跑者戴着我们的手表跑步，跑完把表盘摘下来放进口袋。就这样一个视频，下面有大量跑者响应，说想要这样的产品。</p>
-<p style="text-align: left;">我们观察到，很多双持用户既想要 Garmin 带来的专业运动体验，也想要轻便、自然的日常监测，比如睡眠数据。</p>
-<p style="text-align: left;">有些用户运动时戴表，平时摘下来，睡觉时再戴回去，这就是很大的使用摩擦。我们希望用户运动完，把表盘摘下来，在不损失任何数据的情况下感受到一种解放。这对我们非常重要。</p>
-<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/4b/b4/4bb4df78e13534726579c33b485d35ea.png?imageView2/2/w/800/format/webp" height="499" /></p>
-<p style="text-align: left;"><span style="color: #bbbfc4;">MossCode 号称「全球首个模块化运动手表」｜图片来源：MossCode</span></p>
-<p style="text-align: left;"><span style="font-weight: bold; color: #f76964;">Ashley： 很多 AI 创业者在通过小红书洞察用户需求。作为平台方，你们观察到创业公司可以在这里做些什么，加速需求验证？</span></p>
-<p style="text-align: left;"><span style="color: #f76964;">冬宝： </span>这届硬件创业者有一个特征，他们看到的很多机会，来自困扰自己的痛点，或者自己感兴趣、希望放大的场景和能力。这让他们在验证 PMF 时有一个很大的优势，对需求的理解更深刻。</p>
-<p style="text-align: left;">小红书能提供两件事：一是明确的信号，让他们看到有多少人被同样的问题困扰；二是在需求迭代中帮助他们进行尝试，加快硬件迭代。</p>
-<p style="text-align: left;">举个例子，小红书上有一款产品叫阅星曈，是个很轻便的典型新硬件，在手机背面贴一块屏幕就能看电子书。创始人当初想的是，把它贴到手机上，仿佛这个产品不存在一样。他就在小红书上发笔记。</p>
-<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/d9/8d/d98d7d08caa8fb3ea74f66e50af56cdf.png?imageView2/2/w/800/format/webp" height="2347" /></p>
-<p style="text-align: left;">这种模式对早期创业者，特别是兜里连 20 万元都不到的创业者，非常友好。他们有自己的土办法，比如早期的 AI 独立开发者会在小红书搜「有没有一个 App&hellip;&hellip;」，看看后面出现什么，以此寻找需求。</p>
-<p style="text-align: left;">他们也会大量地与用户共建，迭代产品、验证新需求。阅星曈的创始人跟我聊过，他觉得这是一个「六四开」的产品，60% 是主创团队自己的意志，40% 可能来自用户自己想要什么。</p>
-<p style="text-align: left;">在他的笔记里，不管是怎么跑工厂、怎么建模，都能看到很多用户的声音反哺产品的进化。</p>
-<p>&nbsp;</p>
-<p style="text-align: left;"><span style="font-weight: bold; color: #f76964;">Ashley： 创业者先提出一个假设：如果你跟我是一样的用户，可能我们都需要这样一款产品。然后大家分享各自的痛点和需求，一起打磨产品。</span></p>
-<p style="text-align: left;"><span style="color: #f76964;">冬宝： </span>是的。这个过程对早期硬件创业者很友好，因为他们服务的是自己的同类。一是需求更同频，更容易理解和迭代；二是在产品极早期，同类用户的包容度更高。</p>
-<p style="text-align: left;">除了产品反馈和试错信息，还有一点特别重要。早期创业者在资源非常贫瘠的阶段，内心是很孤独的。社区里有大量同类给他正向反馈，鼓励他继续把产品做到上线。</p>
-<p>&nbsp;</p>
-<p style="text-align: left;"><span style="color: #f76964;">Ashley： </span><span style="font-weight: bold; color: #f76964;">说到同类，若阳是 </span><span style="color: #f76964;">怎么找到第一批愿意和你做 Beta 测试的用户的？</span></p>
-<p style="text-align: left;"><span style="color: #f76964;">倪若阳： </span>最开始的方法非常原始，就是我肉身去到现场，去自行车店，去跑团和骑行团体聚集的路线。</p>
-<p style="text-align: left;">我甚至会在山顶蹲点，因为大家到了山顶，一定会停下来休息一下。 我去认识他们，获取联系方式、找到他们的群体，尝试跟他们进行更深入的谈话。</p>
-<p style="text-align: left;">我自己也参与其中，观察他们怎么使用同类产品、怎么谈论自己的数据。小红书在这个过程中也帮了我们非常多。</p>
-<p>&nbsp;</p>
-<p style="text-align: left;"><span style="font-weight: bold; color: #f76964;">Ashley： 高雪，你们推出新品类，也要在原有人群的基础上拓展圈层。怎么找到下一群用户？你们有哪些经验？</span></p>
-<p style="text-align: left;"><span style="color: #f76964;">高雪： </span>这次发布 Plaud One，对我们来说确实是个新品类，所以新老用户都会找。我们已经有 300 万老用户，他们对 Plaud 发布的任何产品都非常感兴趣，会第一时间去看。</p>
-<p style="text-align: left;">对于新用户，我们会思考，这款产品的用户群和之前有什么不同？它最大的不同是 Agent 功能，你可以按住耳机盒，或者在 App 上向 AI 提问，它给你回答，甚至直接帮你完成下一步工作。</p>
-<p style="text-align: left;">所以我们推测，AI Builders（AI 创造者）可能是这类新型 AI 硬件的典型用户。那他们最活跃在哪里？我们可能会通过 X 给陌生用户发消息，或者去 Reddit、Discord 等社群，寻找符合画像的潜在用户。</p>
-<p style="text-align: left;">即便是相对成熟的公司，做新品类时还是要回到原点，用一些很原始、但非常贴近真实情况、贴近用户的方式。</p>
-<p>&nbsp;</p>
-<p style="text-align: left;"><span style="color: #f76964;">Ashley： </span>无论处在哪个阶段，想获得真实反馈，有一点是不变的：走到用户旁边，听他们怎么说。</p>
-<p style="text-align: left;">聊到 PMF，我脑子里蹦出一个经典案例，就是 Garmin。当智能手表已经被手机厂商开辟出来，成为它们的第二增长曲线，成为一个很红海的品类时，Garmin 依然找到了属于自己的坚实的用户群和持续增长的市场，来支撑品牌。另外，WHOOP 也是这几年讨论度很高的品牌。</p>
-<p style="text-align: left;">若阳应该对这两家公司研究得很透彻，你觉得 <span style="color: #f76964;">它们在探索 PMF 的过程中做对了什么？哪些可以借鉴，哪些即便做对了，我们也不能复制？</span></p>
-<p style="text-align: left;"><span style="color: #f76964;">倪若阳： </span>我觉得 Garmin 的故事有一定的偶然性。它并非从运动科技起家，而是一家做卫星导航技术的公司，涉及航空、航海等领域。</p>
-<p style="text-align: left;">它曾经最成功的产品线是车载导航，后来逐步被 Google Maps 等产品和手机的导航能力替代，公司一度面临生死考验。</p>
-<p style="text-align: left;">Garmin 的手表是怎么诞生的？一个爱跑步的工程师在测试随身 GPS 设备时，把测试机绑在手腕上，诞生了最早的 Garmin 运动手表形态。慢慢地，公司开始切入这个领域。</p>
-<p style="text-align: left;">这里面有一些机遇和偶然性，但和 WHOOP 的崛起故事完全不一样。WHOOP 的创始人也是非常资深的运动用户，但 他的切入点不是技术或供给上的缺口，也不是所谓的细分市场缺口，他找到的是一个理念上的缺口。</p>
-<p style="text-align: left;">他服务于认知最先进的那批人。他们觉得，在运动体验和训练安排中，有相当大的一部分被忽略了，就是恢复。</p>
-<p style="text-align: left;">他开始关注怎么把恢复整合到每日运动安排中，帮助运动员更有效地规划后续训练、进行管理。最初的想法就是做一个低干预的硬件，帮助运动员无感捕捉这些信号。</p>
-<p style="text-align: left;">对我们来说，可能比较幸运的是，我们和市面上的厂商有着不一样的认知。我们不希望再给用户创造更多难懂的专业术语，不想再把实验室级别的指标变成消费级指标交给你。大多数人并不知道它到底意味着什么、能拿它干什么。</p>
-<p style="text-align: left;">即使对专业运动员来说，指标也是一种衡量的准绳，但可能更重要的是，对比历史上相似的一天，比如我跑同一段路线时，状态是不是提升了？能力是不是变强了？这可能才是他最关注的，而不是数值有没有提升。</p>
-<p style="text-align: left;">我想通过我们的产品，通过更多模态的输入，破一破这个迷思。</p>
-<p style="text-align: left;">我们希望产品能够满足全天候场景，所以做了模块化设计。模块化给用户提供了更多选择，拓展了产品的使用边界，这本身就是增值。</p>
-<p style="text-align: left;">同时，除了客观的生理指标和运动表现数据，我们希望用户把自己对这些数据和结果的主观感受、评价也整合到日常训练中。</p>
-<p style="text-align: left;">真正说了算的是我们的感受，数据并不会说了算。 我们希望把人的主观感受作为 Benchmark（基准），输入 AI，整合进数据产品。这也是我们的品牌理念，希望帮助大家进一步回归自我，自我是更加重要的。</p>
-<p>&nbsp;</p>
-<p style="text-align: left;"><span style="font-weight: bold; color: #f76964;">Ashley： 你们的产品覆盖了过去一些被忽略的需求。为什么此前没有出现这种二合一形态？即便是 Garmin，他们最近也出了无屏手环，（但并没有选择做二合一）。</span></p>
-<p style="text-align: left;"><span style="color: #f76964;">倪若阳： </span>前段时间我去美国参加一个运动科技大会，Garmin 的同事来到我们的展台，我很兴奋地跟他介绍产品。我觉得最快建立联系的方式，就是问他，你是 Garmin 来的，一定知道 CIRQA 吧？就是你们的无屏手环。</p>
-<p style="text-align: left;">他笑了一下，当时手上戴着 Garmin 手表，又从裤子口袋里掏出一个 CIRQA。</p>
-<p style="text-align: left;">我说，这是你们自己的产品，很多人都是 WHOOP、Oura 双持，你为什么不把自己的两个产品都戴上呢？他很尴尬地回复我说，只有晚上才戴。</p>
-<p style="text-align: left;">我们的看法是，Garmin 已经知道这个品类能给用户创造无感监测的价值，但依旧没有解决好数据融合的问题。</p>
-<p style="text-align: left;">我们最初做产品设计，不只想在硬件上提供这个选择，也希望在软件层面找到你身体的唯一真相。</p>
-<p style="text-align: left;">不能因为你买了我两个产品，同时佩戴，走了一万步就变成了两万步，这显然不对。作为硬件公司，卖了很多硬件之后，还要做很多脏活累活，帮用户找到身体的唯一真相。这是我们投入了大量时间的事情。</p>
-<p>&nbsp;</p>
-<p style="text-align: left;"><span style="font-weight: bold; color: #f76964;">Ashley： 有时候软件体验也在一定程度上决定了硬件产品形态的边界。</span></p>
-<p style="text-align: left;"><span style="color: #f76964;">倪若阳： </span>这也是我们和上一代偏工具类的硬件产品不太一样的地方。我们不觉得自己的产品边界就是硬件。</p>
-<p style="text-align: left;">从硬件、硬件里的 OS 和数据采集，到 App、Web 产品，再到云服务，这是一整套完整的产品。不能因为载体不同，就给用户创造不同的数据和口径，相反，需要给用户提供一个合一的结果。</p>
-<p>&nbsp;</p>
-<p style="text-align: left;"><span style="color: #f76964;">Ashley： </span>刚才在台下，冬宝跟我聊到一个特别想问你们的问题： <span style="color: #f76964;">用户说「我想要」，和用户真的需要、真的会用起来之间，最大的鸿沟是什么？</span></p>
-<p style="text-align: left;"><span style="color: #f76964;">高雪： </span>我觉得有几个层面。</p>
-<p style="text-align: left;">第一，在没有现成解决方案的情况下，用户会不会自己想办法，哪怕用一些比较笨拙的方式。</p>
-<p style="text-align: left;">最开始我们的软件只提供简单的会议总结，有些用户想要跟自己行业相关的定制总结，就会下载内容，复制到各种 AI Chatbot 里，再给 AI 提供 Prompt，生成自己想要的总结。</p>
-<p style="text-align: left;">这件事很麻烦，但用户自己会去做。所以后来我们推出了自定义模板，以及与这些 Chatbot 连接的 MCP Connectors，可以直接把内容导过去进行下一步使用。</p>
-<p style="text-align: left;">第二，看用户有没有付费意愿。很多时候他觉得自己想要，但如果你让我为它付钱，我就不要了。</p>
-<p style="text-align: left;">再往下一步，用户会不会持续使用？哪怕买了，也可能只是冲动消费，买回来就吃灰了。</p>
-<p style="text-align: left;">我觉得这有点像打牌， 用户的行为决定了他心里到底是不是真的想要。</p>
-<p style="text-align: left;"><span style="color: #f76964;">倪若阳： </span>用户表达的需求是他对你的期待，但他不会告诉你，你不能有 A、B、C 这些短板。</p>
-<p style="text-align: left;">我们内部有个说法叫「013」，不知道别的硬件公司是不是也在用， 0 个短板、1 个期望属性、3 个具有魅力的属性。</p>
-<p style="text-align: left;">刚才说到冲动消费的卖点，你也不能让用户完全没有冲动，心如止水，那你的商业也很难成立。但如果不能满足他的期望，所有卖点都只带来冲动，你的生意也很难持续。</p>
-<p style="text-align: left;">做硬件最难的，就是今天大家反复提到的短板问题。在竞争和比较中，你就是不能有短板。用户不会耳提面命地告诉你，但你还是要替他做到。</p>
-<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/7e/e1/7ee19817346bdc8c01b9dcb3259da44c.png?imageView2/2/w/800/format/webp" height="718" /></p>
-<p style="text-align: left;"><span style="color: #bbbfc4;">MossCode 创始人兼 CEO 倪若阳｜图片来源：极客公园</span></p>
-<p style="text-align: left;"><span style="color: #f76964;">Ashley： </span><span style="font-weight: bold; color: #f76964;">冬宝， </span><span style="color: #f76964;">创业者应该怎么在小红书上做 Build in Public（公开构建）？这个过程中，有哪些现象可以帮助他们分辨真实需求？</span></p>
-<p style="text-align: left;"><span style="color: #f76964;">冬宝： </span>我觉得 Build in Public 的定义已经发生了一些变化。它最早是从 X、Reddit 上流行起来的英文话题，但从我们的研究和用户行为来看，背后正在长出一些新的文化。</p>
-<p style="text-align: left;">每个时代都有自己的主旋律，它决定了最大的社区调性。中国曾经有靠精神文化聚集起来的社区，比如书籍、影音消费繁荣的时候，有豆瓣。后来，物质消费和对品位的追求成为社会的主要情绪基调，小红书也在这个基础上取得了很大飞跃。</p>
-<p style="text-align: left;">这个时代，我觉得最大的变量还是技术，把生产力和创造力无差别地给到每个人。</p>
-<p style="text-align: left;">人们获得创造力后，会有新鲜的感受、强烈的分享意图和与别人交互的欲望。同时，他们为自己的创造念头付出了额外成本，对回报也有了更多期待。基于这些变化，我觉得会有新的社会文化诞生。</p>
-<p style="text-align: left;">小红书上很多人在构建产品的过程中，就是围绕这件事本身的不确定性，去获得更多有确定性的声音，包括用户反馈的内容、烈度和变化速度。</p>
-<p style="text-align: left;">跟很多早期 Builder 沟通，我发现他们很在乎两件事。</p>
-<p style="text-align: left;">第一，Build in Public 要做得非常早。这个时代，行动非常重要。可能从刚意识到一件事自己受不了、周围的同类也明显受不了，就要开始做，在过程中反复拷打这个需求是否真实、是否成立。</p>
-<p style="text-align: left;">第二，创始人多半有自己的坚持。哪些是真需求，哪些只是痒点，创始人还是要从茫茫多的信息中，做好自己的判断和甄别。</p>
-<p style="text-align: center;">&nbsp;</p>
-<h1 style="text-align: center;"><span style="font-weight: bold; color: #f76964;">当 AI 进入硬件，</span></h1>
-<h1 style="text-align: center;"><span style="font-weight: bold; color: #f76964;">用户需要的不只是更多数据</span></h1>
-<p>&nbsp;</p>
-<p style="text-align: left;"><span style="color: #f76964;">Ashley： </span>高雪刚才提到，如果用户特别愿意去折腾，说明他不仅嘴上想要，身体也很诚实。</p>
-<p style="text-align: left;">过去两年，你们做了两代产品，现在又开启了第三个产品方向。 <span style="color: #f76964;">用户使用 AI 和为 AI 付费的习惯发生了什么变化？</span></p>
-<p style="text-align: left;"><span style="color: #f76964;">高雪： </span>我们观察到，哪怕同一家公司、同一个品牌、同一款产品，也可能面向不同受众，他们的使用方式非常不一样。随着 AI 加速发展，我们感觉用户的两极分化也越来越明显。</p>
-<p style="text-align: left;">比如 AI Builders，他们想获取更多关于自己的 Context（上下文），交给自己的 AI 去做很多事情。所以他们希望数据导入、导出更加灵活，在自己习惯的工具上完成下一步工作。</p>
-<p style="text-align: left;">我们另外一大部分用户，比如销售、律师，就不太一样。以销售为例，他的工作流相对固定：会前准备、约客户、见客户，会后写邮件、把客户信息记到 CRM，再约下一次会议、做调研、准备材料。</p>
-<p style="text-align: left;">他可能并不希望有一个很复杂的 AI 或科技工具，而是希望有一个简单、方便的解决方案，在尽可能少与它交互的情况下，完成整套工作流。</p>
-<p style="text-align: left;">所以我们通过大量用户访谈，了解他们日常怎么工作，再相应地延展产品，看能不能覆盖整个工作流中更长的价值链，帮助他更好地完成工作，而不是在你这里完成第 1 到第 3 步，再去别的地方完成第 4 到第 6 步。</p>
-<p>&nbsp;</p>
-<p style="text-align: left;"><span style="color: #f76964;">Ashley： 这两类人群在付费率和黏性上有很大差别吗？</span></p>
-<p style="text-align: left;"><span style="color: #f76964;">高雪： </span>还好。不同用户需求不一样，如果产品目前的使用方式已经能满足他的需求，他就会持续付费。</p>
-<p>&nbsp;</p>
-<p style="text-align: left;"><span style="font-weight: bold; color: #f76964;">Ashley： 若阳，今天大火的 Oura 和 WHOOP，都经过了十年左右的成长才走到今天。在你的产品里，AI 对用户体验、需求与服务的供需关系，甚至商业模式，还能带来什么新变量？</span></p>
-<p style="text-align: left;"><span style="color: #f76964;">倪若阳： </span>我们觉得这个机会还挺大的。这个行业过去收集的数据其实没有被很好地利用起来，而且有一段时间，大家可能过度关注了数据本身。</p>
-<p style="text-align: left;">最早讨论运动科学时，还没有心率带、乳酸仪、功率计这样的产品，它们是后来才逐步普及的。随着数据越来越多，大家开始把注意力放在数据本身上。</p>
-<p style="text-align: left;">再往前，大家会用一些量表。比如运动员运动完之后，会有一个自己的 RPE（主观运动强度评价）。今天很多智能手表都会在运动后问你，感觉怎么样？你可能会打一个分，但这个分数后续并没有被真正利用起来。</p>
-<p style="text-align: left;">我们觉得，个人的主观反馈，不管是量表、通过 RPE 评估当前感受到的强度，还是更语义化的输入，都是有价值的。</p>
-<p style="text-align: left;">AI 能够更好地理解你的意图、表达背后的正负面情绪和当下状态，帮助我们评估一个人在心理和认知上对训练的准备度。这些都是以往没有被很好利用的信息。</p>
-<p style="text-align: left;">另外还有两个很重要的机会。过去大家没有真正把 AI 用于个人目标的制定和灵活的训练排程，这些工作以前都是教练做的。</p>
-<p style="text-align: left;">我们一直认为，人类教练有他的特殊意义。人与人交互的价值，他对你的运动、姿态、状态的理解，以及能够和你产生共鸣，这些都非常重要。</p>
-<p style="text-align: left;">但想要一个人类教练 24 小时陪在身边，理解你的状态、饮食和睡眠，为你制定和调整计划，这非常昂贵。我有个朋友在美国请了一位自行车教练，两周见一次面，每个月要支付 1000 美元。</p>
-<p style="text-align: left;">今天有了 AI，它可以全天候在线，理解你的目标，无论目标非常抽象，还是非常具体，它都能接受。它理解你的日程，可以以天、甚至以小时为单位迭代训练计划，不断从数据中寻找反馈和线索，理解哪些方法有效，哪些无效。</p>
-<p style="text-align: left;">我有一个同事最近睡得非常不好，我们讨论可穿戴数据怎么帮助他获得更好的睡眠和休息。他给我截了 14 天的睡眠评分，评分下面有一句话叫「请善待自己」。他觉得很抽象，不知道到底该怎么善待自己，才能改善睡眠。</p>
-<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/bf/c2/bfc27cbd646a2cadc9a59d47d2d39b53.png?imageView2/2/w/800/format/webp" height="681" /></p>
-<p style="text-align: left;"><span style="color: #bbbfc4;">对数据的个性化解读是 MossCode 的一大产品特色｜图片来源：MossCode</span></p>
-<p style="text-align: left;">今天我们可以把这件事做得更加结构化，背后有一套专家分析系统支撑，帮助你达成目标，并根据个人能力和偏好进一步迭代。</p>
-<p style="text-align: left;">我们也看到了一个新趋势。在和更多 KOL、教练交流训练方法时，我发现，为了方便自己的训练，他们已经开始创造一些 Coaching Skills（教练技能），帮助自己和学员进行训练排程。我们也因此收到了很多开发者和 API 接口需求。</p>
-<p style="text-align: left;">过去并不是所有运动员都是数据科学家，他可能需要第三方或软件平台帮他完成数据分析。但今天不需要了。当数据被整合、语义化之后，提供给他的 Agent，他甚至用两三句话，就能构建一个符合自己训练理念和训练状态的应用，不再需要掌握专业的编程或数据分析工具。</p>
-<p style="text-align: left;">越来越多这样的需求涌向我们，希望我们积极开放接口，帮助更多教练完成自己的 Skills，并通过我们的平台把他们的训练理念分发给更多运动用户。我觉得这里面有多重机会值得探索。</p>
-<p>&nbsp;</p>
-<p style="text-align: left;"><span style="color: #f76964;">Ashley： </span>过去高度定制化的服务，怎么在 AI 时代分发给所有产品使用者？这涉及与用户目标高度匹配的个性化服务，以及服务的交付流程和内容。</p>
-<p style="text-align: left;">冬宝，过去两年， <span style="color: #f76964;">小红书用户对 AI 和 AI 硬件的需求、兴奋点有发生变化吗？</span></p>
-<p style="text-align: left;"><span style="color: #f76964;">冬宝： </span>我想分享一个近期观察到的小变化，以及我们长期的一个猜想。</p>
-<p style="text-align: left;">现在出现了很多细分供给。一个原因是前面提到的，做新产品的成本和回报比例越来越友好，很多人愿意尝试。</p>
-<p style="text-align: left;">2025 年，我们做独立开发大赛，有位做软件的选手做了一个偏梦境记录的社区，是个蛮有意思的 Idea。2026 年，他又参加了小红书黑客松巅峰赛，虽然作品没入围 Top 10，但他做了一个 vibecoding 时可以戴上的口罩「默造口罩」，不会打扰周围的人。这是一个蛮细分的场景，后来也获得了一些众筹回报。</p>
-<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/18/9d/189d7901164d870e72ec3ec842d487a4.png?imageView2/2/w/800/format/webp" height="1093" /></p>
-<p style="text-align: left;"><span style="color: #bbbfc4;">小红书在四月举办的黑客松巅峰赛｜图片来源：小红书</span></p>
-<p style="text-align: left;">我觉得两件事会发生。第一，大家愿意做越来越细分的产品。</p>
-<p style="text-align: left;">第二，过去大家思考产品时，想的是怎么在已有场景里叠加 AI 能力。但今天，很多新的生活场景、生产场景本身就是被 AI 创造出来的，过去没有这些场景，也会因此诞生一些新产品。这是现在能观察到的现实。</p>
-<p style="text-align: left;">长期来看，AI 的出现就像很多技术都有的宿命一样，对社会情绪的影响非常剧烈，人会产生和过去不一样的宏观思想和情绪。</p>
-<p style="text-align: left;">每一轮这么大的社会变量出现，都会有一些新的品牌诞生，因为商业品牌本身就是在承接时代的情绪，做那个情绪的代言人。</p>
-<p style="text-align: left;">AI 时代，人与技术的关系，人感受到自己在这个世界里变得更加渺小，这些思考可能会被这个时代的创业者凝练成一句能向大众表达的话。那句话背后，就会催生一个品牌的意志。</p>
-<p style="text-align: center;">&nbsp;</p>
-<h1 style="text-align: center;"><span style="font-weight: bold; color: #f76964;">硬件研发追不上 AI 的变化，</span></h1>
-<h1 style="text-align: center;"><span style="font-weight: bold; color: #f76964;">创业者如何保持定力？</span></h1>
-<p>&nbsp;</p>
-<p style="text-align: left;"><span style="color: #f76964;">Ashley： </span>刚才的讨论让我们从不同角度理解了 AI 硬件和过去的智能硬件有什么不同。今年我还有一个很深刻的体感， <span style="color: #f76964;">AI 叙事变化的节奏，和整个硬件产业链的产品研发、迭代节奏之间，存在一个巨大的时差。</span></p>
-<p style="text-align: left;">从两位亲身做产品的人的角度看，这种变化给需求定义、产品研发，乃至市场营销，带来了哪些新挑战？</p>
-<p style="text-align: left;"><span style="color: #f76964;">高雪： </span>首先还是从 PMF 出发。我之前对 AI 硬件有一个定义， AI 硬件的重点不落在硬件上，它是一个带硬件的 AI 应用。</p>
-<p style="text-align: left;">首先要看应用想为消费者做什么、解决什么痛点。所以我们一直对推出硬件产品非常克制，直到今天也只有三个系列。软件端则会有更多动作和更新，都是围绕我们想为用户解决什么需求展开的。</p>
-<p style="text-align: left;">Go-to-Market 端的叙事确实在发生很大变化。这三年我们也有过不同定位。</p>
-<p style="text-align: left;">最初叫 AI Voice Recorder（AI 录音笔），主打的是人们已有的认知，大家都知道 Voice Recorder 是什么。第二年，我们把它升级成 AI Notetaker（AI 会议记录助手），当时全球很多知名媒体提到 Plaud 时，都非常统一地使用了 Notetaker 这个词。</p>
-<p style="text-align: left;">我们的沟通也从功能导向，比如帮你做会议纪要，逐渐转向价值导向，比如每年帮你节省 260 个小时。</p>
-<p style="text-align: left;">今年我们会做得更加情绪化、品牌化，比如品牌传播主题「Be Present 在当下」。开会时，你可以更加聚焦，跟人保持眼神交流，不需要盲目地记很多东西、打很多字。</p>
-<p style="text-align: left;">之前听过一个播客，里面一句话让我印象很深。如果我们想象未来，有没有可能，当后代回看我们这个时代的视频和纪录片时，他们会想：为什么这代人放着那么多美好的世界不看，要花那么多时间盯着手机和电脑屏幕呢？</p>
-<p style="text-align: left;">我对这句话非常有共感。所以我觉得， 哪怕时代和叙事手段都发生了很大变化，我们提供给用户的价值本身是不变的。叙事的升级，也只是匹配我们希望为用户做更多事情、提供更多价值的过程。</p>
-<p style="text-align: left;"><span style="color: #f76964;">倪若阳： </span>我觉得应对时差最好的方法，就是做时间的朋友。</p>
-<p style="text-align: left;">最初做产品定义时，我们就决定做一个非常复杂的硬件。一个模块化产品意味着，你需要在做一代硬件的时间里直接做两个产品，投入和工程难度非常大。我们需要走一步看三步。</p>
-<p style="text-align: left;">当时已经有大量公司在做戒指、手环、眼镜，这些都是热点，是当时的当红炸子鸡。如果我们去追这阵风，会很累，动作也会变形，慢慢迷失自己到底在做什么。</p>
-<p style="text-align: left;">很多公司也会陷入这种困境。向资本市场、朋友、媒体描述我们在做什么，可能要准备三套叙事。</p>
-<p style="text-align: left;">我们团队本身特别擅长打快仗，擅长认定一件事、解决一个真实的问题，为此做创新，投入资源和时间，把它打磨好。这需要足够的信心和定力。</p>
-<p style="text-align: left;">我们看到很多公司明年要推出手环，但心里其实一点不慌。我们知道做这个产品的工程难度有多大，也知道自己在数据收集、算法打磨、体感上投入了巨大的精力，所以内心非常笃定。</p>
-<p style="text-align: left;">如果你只是看到无屏手环是个很火的品类，就去做这个品类，可能用户使用一段时间之后，因为数据或者体验不够可靠，没办法和你建立长久的信任，你就会失去这批人。</p>
-<p style="text-align: left;">所有投入都会在时间的过程中被慢慢验证，这也是我们相信的事情。</p>
-<p>&nbsp;</p>
-<p style="text-align: left;"><span style="font-weight: bold; color: #f76964;">Ashley： 当你看到 Oura、WHOOP 火了，再想在同样的形态或不同场景里寻找差异化，可能已经不是最佳入场时机了。</span></p>
-<p style="text-align: left;"><span style="color: #f76964;">倪若阳： </span>对，本质上别人已经把这道题解过了。</p>
-<p style="text-align: left;">MossCode 一定要做 First to Market（率先进入市场）的产品。为什么别人做一个无屏手环，会说自己在做类似 WHOOP 的产品？因为 WHOOP 已经塑造了这个品类的心智，就像搜索叫 Google 一样。</p>
-<p style="text-align: left;">我们现在推出的产品叫 MossCode Phi。Phi 是一个希腊字母（&phi;），是一个圆，中间有一条杠，正好是我们的产品形态。</p>
-<p style="text-align: left;">我们希望未来当别人提到模块化手表时，会说自己在做一个类似 Phi 的产品。这也是我们想要以品类定义者的姿态面向市场。</p>
-<p style="text-align: left;">创新者一定要承担最大的风险，这也是我们自己的选择。</p>
-<p>&nbsp;</p>
-<p style="text-align: left;"><span style="color: #f76964;">Ashley： </span>所以创业者还要想一想，18 个月之后，你想解决的需求是否依然存在。否则不如多刷刷小红书，看看用户在讨论什么、在花时间折腾什么。</p>
-<p style="text-align: left;">最后一个问题，是之前冬宝抛出来的。 <span style="color: #f76964;">中国有没有可能诞生大量不追求成为独角兽，但能够服务好几万名，甚至十几万名用户，并且活得很好的公司？</span></p>
-<p style="text-align: left;"><span style="color: #f76964;">高雪： </span>我觉得一定会。不管是不是 AI 硬件，一直以来都有不同类型的生意和创业，本质上没有太大区别。但接下来这件事可能会变得更简单。</p>
-<p style="text-align: left;">刚刚场次的老师也分享过，现在可以很快地做出硬件模型，软件端通过 Vibe Coding 也能快速做出 MVP（最小可行性产品），更快进行市场测试，用更少的人完成过去可能需要一个很大的团队才能完成的工作。</p>
-<p style="text-align: left;">我对生意和创业的理解是，我们创建公司，都是为了通过产品或服务满足一部分用户的需求。可能你的用户群很广泛，像 Meta；也可能我服务的是细分用户群，但能给他们提供很好的价值，解决他们的痛点。</p>
-<p style="text-align: left;">我觉得这样的生意一直都存在，也一直成立，接下来肯定会有越来越多的机会。</p>
-<p style="text-align: left;"><span style="color: #f76964;">倪若阳： </span>我觉得这涉及产品标准和产品定义。如果想服务更多人，在定义产品时，就要考虑制造成本、结构、可制造性和可靠性标准能不能成立。</p>
-<p style="text-align: left;">推向用户前，我们也要经历前测。获客涉及用户群体的大小，更大的受众群体可能整体获客成本更低。更小的群体，单是找到他们可能就需要投入更多成本，但因为更加精准，转化效率也会很高。</p>
-<p style="text-align: left;">获客这一端也有 Unit Economics（单位经济模型）能不能成立的问题。制造端和获客端都需要成立，它们都是问题定义的一部分。</p>
-<p style="text-align: left;">今天做一个百万量级出货的硬件产品，有可能成立。但比如人形机器人，也在局部的教育市场成立了，规模没有特别大，把学术机构服务好也是有价值的。</p>
-<p style="text-align: left;">像我们这样的产品，希望服务更广泛的用户、更多运动爱好者，就需要在相应的规模和标准下成立。用户反过来也会提出标准，你要可靠、要抗跌落、要符合某些标准。我们需要在自己的成本结构中让这些要求都能成立。</p>
-<p style="text-align: left;">所以最终又回到了问题的定义和选择，以及这个选择能不能成立。</p>
-<p style="text-align: left;">今天徐总、任总也分享了柔性制造的故事，让终端获得更大的创造力，我觉得非常有价值。现场有观众提到，这个价值能不能被更普遍地分享，让创造价值的能力更加普及。但不管怎么样，最终还是要回到具体的问题中去解题。</p>
-<hr />
-<p style="text-align: left;"><span style="color: #bbbfc4;">本文为 Hardwire 原创文章，转载请在文章下方评论区留言</span></p>]]></description>
 </item>
 </channel>
 </rss>
