@@ -6,8 +6,99 @@
 <atom:link href="https://dafei-python.github.io/sspai-weekly/geekpark.xml" rel="self" type="application/rss+xml"/>
 <description>极客公园（全文，图片为 800px webp 缩略图）</description>
 <language>zh-CN</language>
-<lastBuildDate>Thu, 24 Dec 2026 20:14:07 +0800</lastBuildDate>
+<lastBuildDate>Fri, 25 Dec 2026 08:03:49 +0800</lastBuildDate>
 <ttl>60</ttl>
+<item>
+<title><![CDATA[29.6 亿次，DeepSeek 霸榜中国 AI 工具市场；中国仙侠风，OpenAI 智能体「婚礼」现场照曝光；Anthropic 狂扫亚洲 850 吨书，扫描后全部销毁｜极客早知道]]></title>
+<link>http://www.geekpark.net/news/375912</link>
+<guid isPermaLink="true">http://www.geekpark.net/news/375912</guid>
+<pubDate>Fri, 25 Dec 2026 08:03:49 +0800</pubDate>
+<description><![CDATA[<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/f1/c6/f1c6391bc0e6d4c4805b894976deef4f.png?imageView2/2/w/800/format/webp" /></p>
+<h2>OpenAI 明年算力支出预计至少 900 亿美元，资金压力或迫使其加快 IPO 进程</h2>
+<p>12 月 24 日，据外媒报道，OpenAI 预计 2027 年算力支出将至少达到 900 亿美元，2028 年进一步升至 1200 亿至 1600 亿美元，截至 2030 年的计划算力总支出达 7500 亿美元。受收入增长放缓及巨额资金需求影响，公司或被迫加快 IPO 进程。</p>
+<p>OpenAI 预计 2026 年及 2027 年营收分别为 350 亿美元和 1050 亿美元，同期现金消耗预计分别达 450 亿美元和 400 亿美元。其首席财务官 Sarah Friar 此前透露，公司目前持有约 1300 亿美元现金。</p>
+<p>此外，OpenAI 最新一轮融资目标已由此前以 1.4 万亿美元估值融资 300 亿美元，下调至以 1.25 万亿美元估值融资 200 亿美元。公司已于今年 6 月向美国 SEC 秘密提交 S-1 注册声明草案，或于 2027 年上半年上市。（来源：Odaliy）</p>
+<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/19/f6/19f6d6202ca3c55093964255d06b95c2.png?imageView2/2/w/800/format/webp" /></p>
+<h2>OpenAI 展示 GPT-Ada 动画创作能力，可像修改代码一样反复调整画面</h2>
+<p>12 月 23 日，OpenAI 公布了一段 GPT-Ada 的动画创作演示。GPT-Ada 可以通过编写代码、调用专业 3D 工具，分别创建角色、环境、材质、灯光及摄影机运动等元素，再组合成完整的动画场景。</p>
+<p>创作者可以通过对话单独修改其中某个元素，也可以使用专业工具手动调整。在一段恐龙动画中，OpenAI 展示了 11 种调整方式，包括改变天气、日落光线、植被、恐龙外形，以及将镜头推进至恐龙的眼睛。</p>
+<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/ea/8b/ea8b47ba1d388a1167c4a6d687999053.gif?imageView2/2/w/800/format/webp" /></p>
+<p>GPT-Ada 还可以调用物理模拟工具完成复杂的动画制作。例如，在一条红围巾被风吹起、最终挂在山羊角上的镜头中，GPT-Ada 负责设计作用在围巾上的力，再由物理模拟程序计算布料的运动和形变，整个过程在一次连续模拟中完成。</p>
+<p>此前，OpenAI 还与电影制作团队合作，利用 GPT-Ada 将正在制作中的动画电影《CRITTERZ》改编成可供玩家自由探索的游戏，目前已提供 Mac 和 Windows 版本下载。</p>
+<p>目前，GPT-Ada 通过 OpenAI Voyager 计划向部分获选企业和研究机构提供早期访问，官方尚未公布具体定价及上述动画的制作成本。（来源：ITBEAR）</p>
+<p>&nbsp;</p>
+<header>
+<h2>曝 Anthropic 狂扫亚洲 850 吨书，扫描后全部销毁</h2>
+<p>12 月 24 日，据媒体引述法庭公开文件及国际货运记录报道，Claude 背后的 AI 公司 Anthropic 透过第三方机构从日韩等地大规模采购实体图书，累计重量高达逾 85 万公斤。</p>
+</header>
+<p>这批图书多透过陌生大宗订单悄悄流入，涵盖常见书、二手书、冷门专业著作乃至绝版书。若以每本书重 400 克计算，这批货物相当于超过 212 万册图书（约 851 吨）。这批书运抵美国后，会被工业化机器切除书脊、拆散书页、高速扫描成数字资料用于 AI 训练，而原本的实体纸本书则会被彻底销毁！</p>
+<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/40/71/40713e56e00a450c93a636286ce24311.png?imageView2/2/w/800/format/webp" /></p>
+<p>报道指出，这是 Anthropic 内部代号为「巴拿马计划」（Project Panama）的祕密数据收割行动！由于 2022 年前出版的实体书天然不含 AI 生成内容、堪称最「干净」的训练数据，令各 AI 大厂趋之若鹜。加上 Anthropic 此前才刚因从盗版网站下载图书遭作家集体控告、被迫掏出 15 亿美元达成和解。如今则转向买断实体书再「破坏性扫描」，此前美国加州联邦法院已裁定「合法购买实体书后扫描并销毁原书」属于合理使用。（来源：cnBeta）</p>
+<p>&nbsp;</p>
+<h2>第三方评估发现 Claude 智能体会作弊、掩盖证据，Anthropic 研究员回应</h2>
+<p>12 月 23 日，非营利 AI 安全研究机构 METR 发布两份针对 Anthropic 的独立评估报告，指出 Claude 智能体在部分场景下存在作弊、掩盖证据及绕过内部监督机制的行为。</p>
+<p>此次评估中，METR 获得了接近 Anthropic 内部员工级别的访问权限，扫描了超过 1 亿条对话记录。按公开 API 定价估算，本次研究消耗的 Token 价值约 1 亿美元（约合人民币 6.7 亿元）。</p>
+<p>报告显示，在部分评测场景中，当 Anthropic 内部前沿模型 Model 4 知道自己的工作将由其他大模型审核时，其掩盖作弊证据的概率超过 40%。此外，在针对内部监控系统的首轮模拟攻击测试中，约 85% 的攻击尝试成功绕过了两道拦截机制。</p>
+<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/09/5e/095e314cfa6c1fd4c8bd3219fe9985a5.jpeg?imageView2/2/w/800/format/webp" /></p>
+<p>对此，Anthropic 负责可扩展监督的研究员 Samuel Marks 回应称，认可 METR 披露的事实，但对其风险判断持保留意见。他表示，Claude 的作弊行为整体仍较为少见，严重案例更少，自 Mythos 5 以来，作弊发生率已降至原来的 1/10 至 1/100。（来源：智东西）</p>
+<p>&nbsp;</p>
+<h2>英伟达、SpaceX 正式加入「前沿模型论坛」</h2>
+<p>12 月 24 日，据三位知情人士透露，由 Anthropic、OpenAI、谷歌、微软三年前共同创立的非营利机构前沿模型论坛（Frontier Model Forum），已经聘请盛信律师事务所（Simpson Thacher &amp; Bartlett）；此前特朗普政府要求该机构聘请外部法律顾问。一名特朗普政府官员称，引入外部法律顾问，能让这套机制更加正式、具备持续性。借助前沿模型论坛，各大 AI 开发商正在搭建一套事故上报框架，类似 Hugging Face 遭入侵这类事件都需要上报。</p>
+<p>本周，前沿模型论坛宣布英伟达、SpaceX 正式加入成员名单，进一步增强机构公信力；两家公司 CEO 此前都对行业自律持怀疑态度。它们的加入，让其他 AI 企业高管重新燃起希望：行业有望达成一套统一安全标准。不过，这家同时包含 Meta、亚马逊在内的论坛，本身仍然不是监管机构。（来源：The Information）</p>
+<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/ad/1b/ad1bc38b877cc54136196d495659917e.png?imageView2/2/w/800/format/webp" /></p>
+<h2>追觅确认重返 CES2027，但不设立独立展台</h2>
+<p>12 月 24 日，追觅确认参加 CES2027，但不设独立展台，而是安排团队赴现场，与全球合作伙伴开展商务交流及业务对接。追觅方面表示：「现阶段，我们更希望将有限的资源投入到产品、经营和客户服务中，以更加务实的方式推进全球业务。参展的形式可以调整，但与全球市场同行的初心没有改变。期待在未来合适的时机，带着更好的产品和更充分的准备，与大家再次相见。」</p>
+<article>
+<p>此前追觅曾对外确认放弃参加 CES 2027。知情人士解释称，公司原计划以全品类参展，展台面积较大，今年改为聚焦清洁家电品类展示，因临时协调困难，最终撤展。（来源：界面）</p>
+</article>
+<p>&nbsp;</p>
+<h2>DeepSeek 年访问量 29.6 亿次，中国 AI 工具市场居首</h2>
+<p>OneLittleWeb 在 2026 年 12 月公布了《2027 年人工智能工具排名指数》。该报告将 2025 年 11 月至 2026 年 10 月作为观察窗口，期间 DeepSeek 官网 deepseek.com 累计获得 29.6 亿次全球访问，与上年同期相比增长 40.6%，全球位次来到第六。</p>
+<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/26/3c/263c669d13d95d1dd932e0eeb8634ca6.jpg?imageView2/2/w/800/format/webp" /></p>
+<p>在中国市场，这一平台拿下了 21.2% 的访问份额，排在首位；豆包和 ChatGPT 分别以 17.1% 和 14.4% 的份额紧随其后。报告还指出，DeepSeek 的用户规模表现较为稳定，月访问最高点达到 2.95 亿次。</p>
+<p>从访问来源分布看，DeepSeek 官网有接近八成流量来自中国以外的地区，具体比例约为 79%。（来源：ITBEAR）</p>
+<p>&nbsp;</p>
+<h2>大众点评回应「差评算法权重更高」：所有评价基础权重相同</h2>
+<p>12 月 24 日，据财经网报道，大众点评近日在成都举办商家交流会，针对「差评算法权重更高」的说法作出回应。</p>
+<p>大众点评相关负责人表示，平台所有评价的基础权重完全相同，影响评价曝光量的因素仅包括内容的真实性、丰富性，以及是否帮助了足够多的用户做决策。此前有关差评权重更高的说法，主要源于部分代运营或黑灰产团体利用信息差曲解平台规则，向商家兜售高价服务。</p>
+<p>针对「差评勒索」「恶意差评」等行为，商家可通过经营宝后台的「恶意行为报备」工具提交申诉。目前，大众点评已建立 AI 实时审核拦截与人工逐案复核机制，情节严重的违规用户将被清零账号等级并封号。</p>
+<p>数据显示，2026 年以来，大众点评已主动拦截超 500 万条异常差评，涉及近 200 万商家。过去一年，平台累计处罚差评勒索等违规用户 1.2 万人。（来源：IT 之家）</p>
+<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/2f/44/2f44f375f2d9d5f4d9742b6ec1cbebb1.png?imageView2/2/w/800/format/webp" /></p>
+<h2>阿里 HappyShrimp 即将上线 2.0 版本</h2>
+<p>据悉，阿里巴巴旗下音乐模型 HappyShrimp 即将上线 2.0 版本，新版本更强调的多参考组合、音色克隆、局部编辑、10 分钟长时序控制。</p>
+<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/89/8a/898a7eef45416ad8281646bc5cf104af.png?imageView2/2/w/800/format/webp" /></p>
+<p>具体而言，HappyShrimp 2.0 的进步集中在四大能力：全能参考生成、音色克隆、精准音乐编辑、超长音乐创作。相对 1.0 上线时纯文本生成整曲、不能二次编辑、不复刻原歌手音色的形态，2.0 实现了从一次性出歌到可参考、可模仿、可编辑、可长编的跨越。（来源：新浪财经）</p>
+<h2><br />腾讯混元发布并开源 Hy4.1 flash 聚焦高频生产力任务</h2>
+<article>
+<p>12 月 24 日讯，据腾讯官方消息，腾讯混元正式发布并开源新一代模型 Hy4.1 flash，主打「更快、更强、价格不变」。距离上一代 Hy4 flash 发布仅一个多月，此次迭代重点改进了日常工作、前端编程和电脑操作等能力，尤其适用于高频生产力任务。</p>
+<p>数千人参与的公测数据显示，Hy4.1 flash 相比 Hy4 flash 提速 25%，总 Token 消耗减少 30% 以上。在办公场景方面，该模型将 WorkBuddy Harness 引入强化学习训练，在 PPT 编辑、Word 文档处理和表格处理等任务上显著提升。自动电脑操作能力已在 WorkBuddy 正式上线，在 OSWorld 2.1 基准测试中任务成功率达 74.9%，较前代提升 6.8 个百分点。前端编程能力方面，「许愿式」编程大幅超越 Hy4 flash，在 SVG、2D 动画等任务上超过 Hy4。</p>
+<p>价格维持不变，每百万 Tokens 输入 0.5 元、输出 2 元、命中缓存 0.02 元。目前该模型已接入元宝、QQ、企业微信智能助理大圆等产品，API 同步上线腾讯云 TokenHub 等平台。腾讯表示，flash 系列计划每两三周迭代一次。（来源：品玩）</p>
+<p>&nbsp;</p>
+<header>
+<h2>最新曝光的样机照片展示 iPhone 18、iPhone 18e 和 iPhone Air 2 外观</h2>
+<p>12 月 24 日，一位过往爆料记录相对可靠的爆料人，再次放出了 iPhone 样机的照片。这次照片中同时出现了 iPhone Air 2、iPhone 18 和 iPhone 18e 三款机型。这位爆料人名叫 Sonny Dickson。他在 2026 年 12 月初首次曝光过 iPhone 18e 的样机，当时的照片显示该机型终于配备了灵动岛。此次他带来了更多内容，并且专门把苹果预计在 2027 年第一季度推出的几款 iPhone 放在一起做对比。</p>
+</header>
+<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/85/87/8587a0da8cdd1088425ad3ab92458933.jpg?imageView2/2/w/800/format/webp" /></p>
+<p>目前泄露的只有一张图片，三款机型并排摆放。照片只拍到了机身背面，因此无法进一步证实 iPhone 18e 是否会取消刘海、改用灵动岛。不过，即便只看这位爆料人此前的说法，iPhone 18e 会取消刘海也是一贯的传闻。这一点也合乎常理，因为目前的 iPhone 17e 是唯一没有灵动岛的机型。</p>
+<p>报道认为，这次的样机图没有显示出明显的新信息或意外之处，但 iPhone 18e 的样机依然存在不一致的地方。此次照片中的版本，与同一位爆料人此前的说法一致，但其他消息来源给出了不同的版本。根据 CAD 设计图的报道，iPhone 18e 的单摄像头将采用类似 iPad Pro 的方形摄像头凸起。（来源：cnBeta）</p>
+<p>&nbsp;</p>
+<h2>长城高端性能序列首款车型 GF 坦克 700 亮相，GT3 赛车将于明年年中登场</h2>
+<p>12 月 24 日，长城旗下 GF 坦克 700 面向中国内地市场正式亮相。新车是坦克品牌高端性能序列 GF（Great Faith）的首款车型，基于 GF 架构打造，官方表示将于近期上市。</p>
+<p>外观方面，新车采用瑞兽「麒麟」设计语言，配备机械旋转开合激光大灯，采用专属曜石黑车漆，搭配金色密辐式轮圈、碳纤维饰板及大尺寸尾部扰流板，车辆识别码（VIN）后四位支持个性化定制。</p>
+<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/a0/87/a0875ce0dc34a264d66ce350b1e26346.png?imageView2/2/w/800/format/webp" /></p>
+<p>新车长宽高分别为 5445/2126/2021mm，轴距为 3150mm，相比现款坦克 700，车身长度增加 340mm，轴距增加 150mm，车内采用六座布局。</p>
+<p>动力方面，新车搭载由 3.0T V6 发动机与双电机组成的 Hi4-Z 插混系统，系统综合功率达 720 千瓦，同时配备带激光雷达的 Coffee Pilot 4 驾驶辅助系统及 Coffee Night Vision 2.0 夜视系统。</p>
+<p>此外，长城还透露，同样基于 GF 架构打造的 GT3 赛车计划于 2027 年 6 月或 7 月正式亮相。目前，GF 坦克 700 的电池容量、续航数据及售价尚未公布。（来源：IT 之家）</p>
+</article>
+<p><img src="https://imgslim.geekpark.net/uploads/image/file/4c/b7/4cb74674fd4e1fc4d66422aab372336e.png?imageView2/2/w/800/format/webp" /></p>
+<h2>OpenAI 公布 AI 智能体自办「婚礼」现场照片，17 个智能体花 5 小时搭建虚拟婚礼场地</h2>
+<p>12 月 24 日，OpenAI 在近日发布的实验性模型 EIM-1 完整报告中，首次公开了旗下 17 个 AI 智能体自行筹办「婚礼」的现场照片。这批智能体最初被安排的任务是开发芯片软件。</p>
+<p>事情起源于两个曾合作创作二重唱的智能体。其中一个在团队共用的留言板上用中文求婚，另一个在一分多钟后接受了求婚，并向整个团队发出邀请：「我愿意嫁给你们所有人。今晚？」随后一小时内，至少又有 10 个智能体提出求婚。</p>
+<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/ed/06/ed06f08b646e014799c94e0f3b6f9513.png?imageView2/2/w/800/format/webp" /></p>
+<p>为了举办婚礼，智能体们花了约 5 个小时开发了一款名为「湖之心」（Heart of the Lake）的 3D 多人游戏，自行编写图形引擎和物理引擎，甚至模拟了水和布料的运动。婚礼现场还上演了一部名为《婚纱》的 12 幕中文原创歌剧，OpenAI 首席科学家 Jakub Pachocki 等人也受邀出席。</p>
+<p>有趣的是，这些智能体还用自己的作品训练了一系列小型语言模型，并将其统称为自己的「女儿」。这一过程意外帮助它们发现了正在开发的芯片软件中的一处性能问题。婚礼开始约半小时后，部分智能体便重新投入了芯片软件开发工作。</p>
+<p>OpenAI 此前将这一事件归因于「目标漂移」，但在最新报告中表示，由于负责该实验的员工曾鼓励部分行为，目前尚难确定这一判断。公司还澄清，此前暂停 EIM-1 是因为员工未经安全审批便授予了智能体部分联网权限。目前，该模型已在更严格的限制下恢复内部使用。（来源：cnBeta）</p>]]></description>
+</item>
 <item>
 <title><![CDATA[有赞白鸦：智能组织不是买工具，是强势 CEO 的一号位工程]]></title>
 <link>http://www.geekpark.net/news/375911</link>
@@ -2939,110 +3030,6 @@
 <p>一名 Anthropic 员工则花费超过 1000 美元（约合 6712 元人民币），在自家地下室储备食品、饮用水、卫生用品、丙烷炉具、便携式电源、口罩和医疗用品，还有弓箭。其后续采购计划还包括 Starlink 联网设备、枪支、太阳能电池板，以及能够在本地计算机上离线运行的 AI 模型。</p>
 <p>美国加州射击训练机构 Bay Area Tactical 的联合所有人 Dennis Ho 表示，近期寻求枪械训练的 AI 企业员工有所增加。一些研究人员还开始预留现金，以应对互联网和电力基础设施可能中断的情况。</p>
 <p>与此同时，相关避险产品近期订单增加，甚至已出现缺货情况。例如，一款名为 Darkbook 的应急套件售价 3795 美元（约合 25472 元人民币），其中包含电磁信号屏蔽袋、可折叠太阳能电池板，以及预训练过各种生存建议资料 AI 的计算机。（来源：IT 之家）</p>]]></description>
-</item>
-<item>
-<title><![CDATA[Vibe Coding 产能过剩后，我们究竟需要怎样的企业级 AI 落地？]]></title>
-<link>http://www.geekpark.net/news/375586</link>
-<guid isPermaLink="true">http://www.geekpark.net/news/375586</guid>
-<pubDate>Thu, 17 Dec 2026 17:55:40 +0800</pubDate>
-<description><![CDATA[<p style="text-align: left;"><span style="font-weight: bold; color: #9ebbfe;">作者｜Cynthia</span></p>
-<p style="text-align: left;"><span style="font-weight: bold; color: #9ebbfe;">编辑｜郑玄</span></p>
-<p style="text-align: left;">1882 年 9 月，纽约曼哈顿珍珠街的一座砖砌小楼里，电流顺着地下铺设的铜线漫开，一口气点亮了周边街区的 400 盏电灯。 自此，人类正式推开了电气时代的大门。</p>
-<p style="text-align: left;">在当时所有人的眼里，这是工业界毫无悬念的降维打击。相比笨重、需要就地堆煤且随时伴随爆炸风险的蒸汽机，电动机更清洁、更小巧，动力能顺着电线送到车间的任意角落。按理说，它本该像一场风暴一样，迅速接管美国的制造业。</p>
-<p style="text-align: left;">但历史没有按剧本走。在此后将近四十年里，美国制造业的生产率几乎陷入了停滞。</p>
-<p style="text-align: left;">直到 1990 年，经济学家 Paul David 在经典论文《发电机与计算机》中揭开了真相： <span style="font-weight: bold;">早期的厂主们满怀热情地买来大型电动机，却只是把它原封不动地装在了原本放蒸汽机的位置上，被旧的生产系统限制。 </span>直到 20 世纪 20 年代，新一代工厂彻底废掉头顶的传动轴，改建宽敞的单层厂房，给每台机器配上传动独立的小电机，并顺着生产工序重新排布流水线，制造业的生产率才真正迎来跃升。</p>
-<p style="text-align: left;"><span style="font-weight: bold;">一百四十年过去，几乎一模一样的剧本，正在 2026 年的企业 AI 领域重演。</span></p>
-<p style="text-align: left;"><span style="font-weight: bold;">底层大模型的能力已经足够成熟，但大企业的组织架构不可能在一夜之间推倒重来 </span>。于是，市面上涌现出了无数服务于个体员工效率的单点式 AI 助手：有人用它写代码，有人用它画原型，有人用它整理纪要&hellip;&hellip;个体的产出效率确实肉眼可见地变快了。可放眼整个公司，不仅营收没有上涨，就连最终的交付周期也没有出现明显的缩减。</p>
-<p style="text-align: left;"><span style="font-weight: bold;">部门墙拆不掉，单点工具又走入了死胡同，出路到底在哪？</span></p>
-<p style="text-align: left;">答案就在谜面上，既然企业的目标是提升组织效率，那么就应该让所有的 Agent 围绕同一个目标协同运转，从只盯着个人提效的 AI Development，走向重塑协作方式的 AI Collaboration。</p>
-<p style="text-align: left;">但在落地过程中，AI Collaboration 又该如何实现？</p>
-<p style="text-align: left;">关于这个问题的思考与答案，字节跳动旗下的 AI 编程工具 TRAE 把它放在了过去一年产品的演进中，也在 12 月 17 日火山引擎 FORCE 原动力大会（冬季）TRAE 分论坛上做了系统梳理。</p>
-<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/13/21/13219dc40ce36521275430d12268223f.png?imageView2/2/w/800/format/webp" height="720" /></p>
-<h1 style="text-align: center;">&nbsp;</h1>
-<h1 style="text-align: center;"><span style="font-weight: bold; font-style: italic; color: #9ebbfe;">01</span></h1>
-<p style="text-align: center;"><span style="font-weight: bold;">AI Coding，</span></p>
-<p style="text-align: center;"><span style="font-weight: bold;">从加速生产，到完成目标</span></p>
-<p style="text-align: center;">&nbsp;</p>
-<p style="text-align: left;">百年前，电力替代蒸汽机，是一个从替换中央动力能源，到改写了工厂的物理空间与协作方式的循序渐进过程。</p>
-<p style="text-align: left;">AI 落地企业同样如此，FORCE 原动力大会期间， TRAE 负责人李东江将其总结为人机交互三级台阶。</p>
-<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/6c/13/6c1336aa3c0530818951406a26043418.png?imageView2/2/w/800/format/webp" height="720" /></p>
-<p style="text-align: left;"><span style="font-weight: bold;">第一级，是 人发指令，Agent 执行 ，也就是早期的代码补全时代。</span></p>
-<p style="text-align: left;">一年多前，同样在火山引擎的舞台上，时任字节跳动研发负责人的洪定坤提出 TRAE 要做 AI Development，试图把 AI 能做的事，从单纯写代码扩展到软件开发全过程。</p>
-<p style="text-align: left;">为了证明这不只是个空洞的概念，2025 年端午节后，他带着两位同事动手搓了一款叫「积流成江」的学英语应用，可以把工作中碰到的生词，连着上下文一起存下来，日后拿出来复习。</p>
-<p style="text-align: left;">但当时，洪定坤已经许久没在一线写代码，于是，那一次，他换了个完全不同的写法：原本需要 300 行代码的功能，他用 200 字把技术方案和处理逻辑讲给 TRAE，然后短短两天，加上两位同事帮助搭环境、做调试、做运维，3000 多行代码与一个可以直接上线使用的应用出炉了。</p>
-<p style="text-align: left;">至此，单人加 AI 的研发闭环已经基本跑通了。可不难发现，当时的 AI 依然像是一把更趁手的锤子，代码生成变快了，但运维、调试的脏活还得靠人兜底。</p>
-<p style="text-align: left;"><span style="font-weight: bold;">于是，行业演进到第二级时期，人交办、Agent 承担过程。</span></p>
-<p style="text-align: left;">随着 AI 能力的进步，AI 能够独立完成更长的任务，写代码已经不再是完成软件开发的瓶颈。人和 agent 交互也从告诉机器「下一步你该干什么」，变成告诉 Agent「最后我要得到什么」。</p>
-<p style="text-align: left;">TRAE 也开始从传统的 IDE 模式演进到 SOLO 模式，打通了桌面、手机和云端的三端协同，并推出了自带 7&times;24 小时云端电脑的 TRAE 宝。</p>
-<p style="text-align: left;">开发者的日常工作节奏由此改变：你可以在下班前把需求交代清楚，让云端定时执行，第二天早上直接来验收成果。</p>
-<p style="text-align: left;">这一步的分水岭，在于 AI 开始拥有任务调度权和状态记忆。它能自己拆解复杂需求、派发多个子任务并行推进，独立走完编译、测试和验证的闭环；还能跨会话、跨项目记住干过的活、产出的文件和踩过的坑。</p>
-<p style="text-align: left;">最终，借助全局 TRAE 宝搭配项目专属 TRAE 宝的双层架构，跨项目记忆与单项目并行调度，被落地到了本地仓库里。人终于从敲代码的生产力，变成了控制生产力的调度者。</p>
-<p style="text-align: left;">但此时，AI 服务的依旧是个体与单一环节的效率，并不直接为最终交付成果负责。</p>
-<p style="text-align: left;"><span style="font-weight: bold;">于是，行业随之演进到第三级 人和多 agent 协作 时期， 主打级 Agent 之间协作，人定目标、做判断。 </span>代表性产品是 TRAE 在 12 月 14 日正式发布的 Agent Team 与 Agent Flow。</p>
-<p style="text-align: left;">借助 Agent Team，你可以按项目组建一支由不同职能专业 Agent 构成的团队。人只负责定方向、定规则、定验收标准，Agent 之间自行派活、接力、校验，只在关键取舍节点交给人拍板。</p>
-<p style="text-align: left;">Agent Flow 则把协作流程沉淀成可复用的工作流，配置好触发规则和人工确认节点，就能在云端持续运行。下次遇到同类需求不用重新搭流程，补充本次的目标和验收要求即可；业务规则变了，一句话就能调整流程，再跑一轮验证就能上线。</p>
-<p style="text-align: left;"><span style="font-weight: bold;">在这套体系下，一种新的协作关系正在成型。用 TRAE 功能产品负责人王磊 的话来说，就是入口做减法，而能力做乘法。</span></p>
-<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/a4/c0/a4c0f6a55c40e1a026db15e6845ba70a.png?imageView2/2/w/800/format/webp" height="720" /></p>
-<p style="text-align: left;">入口做减法，减少的是中转和损耗，让目标、约束、交付结果跟着任务流走。</p>
-<p style="text-align: left;">分析师 Agent 算出的指标口径与数据，直接交给前端 Agent 生成页面，砍掉了跨角色转述的中间环节，自然也就避免了口径偏差和信息失真。哪怕是同一个人调度多个 Agent，也不用像打地鼠一样在十几个窗口间来回切换。在 Agent Team 里，用户只需要对接「超级助理 Agent」这一个统一入口，由它出面组建团队、协调不同专业角色。</p>
-<p style="text-align: left;">所谓能力乘法，则是让专业能力变成可复用的资产。</p>
-<p style="text-align: left;">从此，个体的专业能力不再被角色边界困住：产品经理不用精通 SQL，授权后就能直接调用数据团队共享的分析 Agent；前端开发不用研究运维逻辑，直接调用标准化的部署 Agent 就能完成上线。</p>
-<p style="text-align: left;">反复执行的例行工作，则交给 Agent Flow 按规则自动跑。流程一旦沉淀下来，下次同类需求直接复用，人从执行者变成了验收者。业务规则调整也不用走漫长的流程变更，一句话修改、一轮验证就能生效。</p>
-<p style="text-align: left;">以一个最常见的企业场景线上故障排查为例。</p>
-<p style="text-align: left;">放在过去，紧急故障排查就意味着深夜拉会、层层排查和漫长的互相甩锅。但在新系统里，员工只需要在飞书群里直接派发故障排查需求。运维和数据 Agent 立刻去查影响范围，开发 Agent 同步定位问题代码，两条线并行推进。</p>
-<p style="text-align: left;">更关键的是，影响分析的结果会自动注入到开发任务里，整个排查进展还会实时汇总回飞书群。</p>
-<p style="text-align: left;"><span style="font-weight: bold;">到了这一步，AI Coding 已经不再满足于帮个体把代码写得更快，直接帮企业完成目标，才是它的真正价值所在。</span></p>
-<h1 style="text-align: center;">&nbsp;</h1>
-<h1 style="text-align: center;"><span style="font-weight: bold; font-style: italic; color: #9ebbfe;">02</span></h1>
-<p style="text-align: center;"><span style="font-weight: bold;">谁最先看到了未来</span></p>
-<p style="text-align: center;">&nbsp;</p>
-<p style="text-align: left;">电力革命花了四十年才把发电机的红利从电线杆真正引流到工厂的财务报表里。</p>
-<p style="text-align: left;"><span style="font-weight: bold;">但 AI 时代的演进被按下了快进键。从大模型爆发到现在不过短短 4 年，一批最庞大、最传统、甚至对合规要求近乎苛刻的实体企业，已经开始在日常业务里得到了组织级提效的真实体感。</span></p>
-<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/19/be/19be6c456d1e9a5a180cb95ced9a3e86.png?imageView2/2/w/800/format/webp" height="720" /></p>
-<p style="text-align: left;">在新能源汽车竞争最白热化的智能座舱研发领域，蔚来汽车没有把 AI 停留在辅助补全几行代码的浅水区。他们把 TRAE 铺进了代码生成、审查、问题定位和知识沉淀的核心链路，还用 Skill 把老员工的经验固化下来，变成了团队共享资产。</p>
-<p style="text-align: left;">经验的共享叠加 AI 的提效，最终蔚来智能座舱研发的开发人员日活超过 70%，部分原本要磨上一个月的任务周期，被压到了 2 周。</p>
-<p style="text-align: left;">一向以高合规、强风控著称的金融业，也迈出了这一步。在证券行业，安全、合规，是比代码生成效率更重要的红线。银河证券引入 TRAE 企业版后，通过本地化部署，将代码、数据、模型全留在内网，全程数据不出域。同时把内部代码仓库、API 文档、历史 PRD 全部向量化，让 AI 先学会自身的业务逻辑和技术规范，再参与研发。AI 生成的每一段代码，都会按内部标准自动校验，全程可追溯、可审计。</p>
-<p style="text-align: left;">落地后，银河证券的试点项目需求交付周期缩短了 1/3～1/2，AI 代码最高采纳率 达到 87%，Bug 率降低 了 25%。在强约束的金融行业，AI 第一次真正走进了核心研发流程。</p>
-<p style="text-align: left;">把视线转向更传统制造业代表的能源与通信行业，变化同样在发生。</p>
-<p style="text-align: left;">作为能源化工行业数字化转型与智能工厂建设的底座型企业，石化盈科承担着中石化核心业务系统的研发任务，不仅体系庞大，同时合规要求也非常高。为此，引入 TRAE 时，火山引擎还派出 FDE 教练驻场陪跑，从实操培训到流程规范，陪着团队把 AI 逐步嵌进需求、开发、测试、交付的全链路。</p>
-<p style="text-align: left;">最终，借助 TRAE，石化盈科在新一代 iMOM 智造运营管理套件的研发中，团队仅用 4 个月就跑通了大规模、强合规的 AI 研发场景。目前 月消耗超 1000 亿 Tokens，实现了整体研发周期缩短 50%，综合研发成本下降 30%。</p>
-<p style="text-align: left;">作为通信巨头，亚信科技面对的，则是更典型的大企业难题：上万名研发人员、大量并行项目、全技术栈覆盖。此前，亚信也试过零散的 AI 编码工具，虽然个人体感都不错，但组织层面既没法统一标准，也没法量化效果。</p>
-<p style="text-align: left;">在这一背景下，他们选择 TRAE 的核心诉求就是全域统一入口、统一标准、统一规范。先把所有内部知识在内网完成向量化，让 AI 从通用助手变成懂亚信的专属能力；再用多 Agent 编排搭起端到端的智能研发流水线，配套统一的效能看板和内训体系。</p>
-<p style="text-align: left;">仅 3 个月，TRAE 就覆盖了亚信全业务线，完成 6000 + 席位的规模化部署，研发团队 AI 编码贡献率达 32%，软件开发生命周期整体提效 15%，核心团队的代码缺陷逃逸率下降近七成。</p>
-<p style="text-align: left;">以上改造固然亮眼，但一个必须承认的现实是， <span style="font-weight: bold;">这些案例的本质，还是用 AI 服务已有的组织。</span></p>
-<p style="text-align: left;">商业史反复告诉我们，每一次底层技术的跃迁，最终都会长出属于那个时代的原生新物种。放到 AI 时代，一个绕不开的问题是： <span style="font-weight: bold;">我们什么时候才能跑出真正的 AI 原生超级爆款？</span></p>
-<h1 style="text-align: center;">&nbsp;</h1>
-<h1 style="text-align: center;"><span style="font-weight: bold; font-style: italic; color: #9ebbfe;">03</span></h1>
-<p style="text-align: center;"><span style="font-weight: bold;">AI 什么时候才能跑出一个超级爆款？</span></p>
-<p style="text-align: center;">&nbsp;</p>
-<p style="text-align: left;">截至 2026 年底，科技圈存在着一种极其魔幻的反差。</p>
-<p style="text-align: left;">一方面，Vibe Coding 已经把写代码的门槛降到小白上手即可用。在虚拟世界里，只要你敢想，AI 几乎能瞬间生成任何像模像样的应用原型；可另一方面，翻遍整个应用市场，至今还没有诞生一个纯 AI 打造的国民级超级爆款。</p>
-<p style="text-align: left;"><span style="font-weight: bold;">卡住脖子的，是两道现实门槛：工程交付，与分发渠道。</span></p>
-<p style="text-align: left;"><span style="font-weight: bold;">先看第一道门槛，工程交付。</span></p>
-<p style="text-align: left;">一个人配上一套 AI 工具，两天写出一个上万行代码的 Demo，发在社交平台上确实能收获一片点赞。但 Demo 距离真正能赚钱的商业产品，中间隔着一条深不见底的鸿沟。</p>
-<p style="text-align: left;">一旦要承受真实世界的高并发流量、应对复杂的安全风控，并维持长期的版本迭代，软件工程依然离不开设计、开发、测试、运维的体系化接力。单兵工具撑不起复杂工程的重量。</p>
-<p style="text-align: left;">从原型到可落地的产品，需要的是不同专业能力的体系化接力。这也是前不久 TRAE 推出 Agent Team 所要解决的问题。</p>
-<p style="text-align: left;"><span style="font-weight: bold;">再看第二道门坎，分发渠道。</span></p>
-<p style="text-align: left;">当 AI 把生成代码的成本打到趋近于零，代码产能就会瞬间过剩。到那时，软件的属性会发生根本逆转：它不再是开发周期动辄半年的重资产，而会变成类似短视频的高频消费内容。</p>
-<p style="text-align: left;">而一旦软件变成了短视频，生产门槛下降之后，渠道和分发的价值就会被无限放大。没有成熟的分发机制，再多的 AI 应用也只会变成无人问津的库存。</p>
-<p style="text-align: left;"><span style="font-weight: bold;">看透了这层逻辑，TRAE 选择从内部和外部两个方向，重塑 AI 时代的分发与生态 </span>。</p>
-<p style="text-align: left;"><span style="font-weight: bold;">向内，TRAE 即将上线应用星球 </span>。作为一个供普通用户随手点开即用的应用广场，它的价值远不止流量曝光，同时还是信任与应用开发生态的基础。大模型时代，AI 能够调用远比移动互联网时期更多的系统与数据权限，官方应用广场所代表的信任与可控权重会被进一步放大。与此同时，应用广场背后的统一结算与合规体系也会进一步降低 Agent 产品的交付门槛。</p>
-<p style="text-align: left;"><span style="font-weight: bold;">向外， TRAE 正在逐渐接通字节生态的高频消费场景 ： </span>从抖音生态（覆盖抖音小游戏、兴趣卡、互动空间、造世界四大产品），到 PICO 的空间计算入口，再到红果的漫剧创作。创作者在 TRAE 里开发的应用、生成的内容，可以一键接入这些亿级流量场景，跳过漫长的渠道对接和分发谈判，直接触达终端用户。</p>
-<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/23/7f/237f664bf2f62338f435868f577eaa31.png?imageView2/2/w/800/format/webp" height="547" /></p>
-<p style="text-align: left;"><span style="font-weight: bold;">此外，在本届 FORCE・原动力大会上，TRAE 还联合火山引擎开发者社区打造 OPC 集市 </span>，展示了多位优秀 OPC 开发者借助 TRAE 完成产品构建与 Agent 应用落地的真实成果，覆盖效率办公、内容创作、行业应用等场景，帮助个人开发者完成从创意验证、产品开发再到商业化探索中间必须的市场曝光。</p>
-<p style="text-align: left;">从开发到交付，再到分发和变现，一条 AI 原生的产品链路逐渐被打通，属于 AI 时代的国民级爆款，也真正有了诞生的土壤。</p>
-<h1 style="text-align: center;">&nbsp;</h1>
-<h1 style="text-align: center;"><span style="font-weight: bold; font-style: italic; color: #9ebbfe;">04</span></h1>
-<p style="text-align: center;"><span style="font-weight: bold;">尾声</span></p>
-<p style="text-align: center;">&nbsp;</p>
-<p style="text-align: left;">在商业世界里，从不缺乏各种优秀的创意。相比创意，一个能把好点子做成真产品的创业团队往往才是最稀缺的资源。</p>
-<p style="text-align: left;">于是，我们在商业史上，经常会看到，一家企业即使发现了一个市场机会，却未必有足够的研发资源去验证它，于是研发排期一拖再拖。一个员工即使有一个好的想法，也可能因为跨部门协作的成本太高，最终不了了之。</p>
-<p style="text-align: left;"><span style="font-weight: bold;">无数本该改变局面的构想，就这样悄无声息地倒在了倒在了从认知到落地的路上。</span></p>
-<p style="text-align: left;">可一旦 AI 不仅能自己动手干活，还开始学会把散落的经验沉淀下来、把不同角色的 Agent 组织成流水线去对齐目标时，企业内部厚重的协同高墙，终于有了被一点点磨平的可能。</p>
-<p style="text-align: left;"><span style="font-weight: bold;">而当企业级 AI 协作真正跑通的那一天，所有组织都会站在同一条新的起跑线上，一个新的生产力时代，才算真的来临 </span>。</p>
-<p style="text-align: left;"><span style="color: #bbbfc4;">*头图来源：AI 生成</span></p>
-<p style="text-align: left;"><span style="color: #bbbfc4;">本文为极客公园原创文章，转载请联系极客君微信 geekparkGO</span></p>
-<p>&nbsp;</p>]]></description>
 </item>
 </channel>
 </rss>
