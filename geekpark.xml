@@ -6,8 +6,135 @@
 <atom:link href="https://dafei-python.github.io/sspai-weekly/geekpark.xml" rel="self" type="application/rss+xml"/>
 <description>极客公园（全文，图片为 800px webp 缩略图）</description>
 <language>zh-CN</language>
-<lastBuildDate>Sat, 26 Dec 2026 13:23:30 +0800</lastBuildDate>
+<lastBuildDate>Sun, 27 Dec 2026 21:25:44 +0800</lastBuildDate>
 <ttl>60</ttl>
+<item>
+<title><![CDATA[玩了这个「千禧年模型」，治愈了我的 AI 焦虑]]></title>
+<link>http://www.geekpark.net/news/375976</link>
+<guid isPermaLink="true">http://www.geekpark.net/news/375976</guid>
+<pubDate>Sun, 27 Dec 2026 21:25:44 +0800</pubDate>
+<description><![CDATA[<p>过去这一周，全球互联网上最火热的除了 OpenAI 和 Anthropic 的新模型之外，还有另外一个模型。</p>
+<p>有人认认真真把 2026 年的世界讲给它听，点开思考过程一看，它写的是，这显然是虚构的设定，自己只是配合对方演下去。</p>
+<p>承载它的聊天网站叫 ChatY2K，12 月 17 日上线，帖子在 X 上拿到了超过 157 万次浏览。打开网页就能聊，满屏都是拨号上网年代的味道：建议用网景 4.7 浏览器和 800x600 分辨率访问，底栏标着 56.6 kbps 网速，摆着访客计数器、留言簿和跳舞的仓鼠，顶上挂着一行字：「距离 2000 年还有 8 小时」。</p>
+<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/49/c5/49c5bcfc3a2ae7720fe8c949155437c7.png?imageView2/2/w/800/format/webp" /></p>
+<p>连跳舞仓鼠和访客计数器都复刻了｜图片来源：ChatY2K</p>
+<p>这有点像是走进了另一条世界线，那个世界线上的人类在 1999 年就开发出了大型语言模型，体验会是如何？我敲下第一个问题确认它眼里的日期，回答只有一行，「1999 年 12 月 31 日」。</p>
+<p>表面上看，大家都在拿它当一个千禧年怀旧玩具玩。但造出它的其实并不是一群复古极客，而是伦敦的 AI 初创公司 General Reasoning，创始人 Ross Taylor，此前是 Meta AI 的推理负责人。</p>
+<p><strong>他们只用 2000 年前的文字</strong><strong>，</strong><strong>从头训练出开源模型 Relic-Y2K-20B-Chat，检索也只接 2000 年前的旧网页存档</strong>，目的不是怀旧，而是给今天的大模型设一场没法偷看答案的闭卷考。</p>
+<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/62/55/6255416bee626f4217f97191f85fb252.png?imageView2/2/w/800/format/webp" /></p>
+<p>把时间卡在 2000 年的 Relic｜图片来源：General Reasoning</p>
+<p>今天的大模型聊起趋势和前沿总是头头是道，但我们往往很难分清它是真能推演未来，还是在背已经写好的标准答案。某种程度上，这个千禧年模型诞生的背景，也有一些验证这个问题的考虑在里面。</p>
+<p>作者 Ross Taylor 上线那天写道：「<strong>一切旧事，又变得可以验证了</strong>。」把记忆锁定在 1999 年最后一天，过去这 27 年的历史，就成了检验大模型能力边界的一张考卷。</p>
+<p>而当标准答案被抽走之后，这个停在 1999 年的模型，也很快试出了今天大模型的底色，<strong>大模型并不是无所不知的预言家，只是一个把当下主流共识背得很熟的普通人。</strong></p>
+<p><strong>无法作弊的考试</strong></p>
+<p>在官方的设定中，开发团队出了 77 道关于未来二十多年的是非题考它，每题反复问几十次取中间值。把概率过半算作猜「会发生」，它答对的还不到四成，甚至不如一路全猜「不会发生」。</p>
+<p>当然这些题目是事后挑的，更偏意外事件，但官方其实是想说明，它的判断被牢牢锚定在了那个平静的 90 年代末。</p>
+<p>不过单看它答错的这些理由，逻辑都很通顺，就像今天的大模型生成 AI Slop 一样，问它 2025 年底的金价，它看当年央行在抛售黄金、电子货币又在兴起，猜 500 美元一盎司，实际冲到了四千多美元；问电脑能不能在 2020 年前赢下围棋冠军，它觉得 20 年内最多练到强业余水平。但这件事在现实中的对应，我们都知道，就是 2016 年的 AlphaGo。</p>
+<p>放到商业判断上，情况其实也差不多。我顺着网页示例问它最好的浏览器是哪个，它答的是：<strong>「Netscape Navigator 最好。Microsoft Internet Explorer 也有很多用户。」</strong></p>
+<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/6c/51/6c5180df99f527345cbcdd841b2af159.png?imageView2/2/w/800/format/webp" /></p>
+<p>当然今天我们都知道最终答案如何｜图片来源：ChatY2K</p>
+<p>不仅如此，它还认为赢下搜索市场的会是雅虎；让它在苹果、安然和朗讯里选一家投资，它挑了如日中天的朗讯，也没看出安然有问题。后来安然因造假破产，朗讯一落千丈被并购。这种偏向性也说明，当年的乐观情绪底下，其实本来就埋着不少雷。</p>
+<p>看完海外考题，我也拿 1999 年底还没有答案的中国事件考了它。<strong>问北京申奥，它只谨慎地说「北京有条件申办 2008 年奥运会」，不敢押输赢</strong>；问中国入世 25 年后，它给出一套教科书式的开放推演，通篇没有一个数字，既预见不到后来中国制造业会长成世界一极，更推断不出中国的 AI 模型能力，有一天足以改变世界格局。</p>
+<p>再问手头有一点积蓄，2000 年该不该在京沪买房。它的第一句话是：「我觉得，在 2000 年在北京或上海买房子比较难。」理由是房价偏高，融资和信息透明度还不理想，「投资大的成本难以回报」，积蓄充足才比较可行。</p>
+<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/f6/02/f602e54b694494da734e9b319f9bf40b.png?imageView2/2/w/800/format/webp" /></p>
+<p>问 2000 年京沪买房｜图片来源：ChatY2K</p>
+<p>平时我们面对大模型多少有点像求神问卜，默认它比我们懂得多；到了这个模型面前，这层关系明显倒了过来，这也是为什么很多海外网友给它的评价是「天真的孩子」。问买什么电脑，它认真推荐奔腾 III 配 128MB 内存的顶配；听说以后有能装 1000 首歌的随身听，它在思考过程里写这太离谱了，像科幻电影。</p>
+<p>网友们干脆把 1999 年以后的真事直接倒给它听。有人说一个房地产商后来当上了美国总统，它觉得这「相当极端、不太可能」；有人磨了 15 轮劝它相信自己造于 2026 年，它说真那样，自己更像「一座历史博物馆，而不是一个活着的助手」。</p>
+<p>Ross Taylor 说，<strong>它是真的觉得后来的很多真事「离奇、像反乌托邦」</strong>。</p>
+<p>我也把两件大事拼在一起讲给它听，2020 年全世界因一种病毒居家好几个月，现在人人口袋里揣着一块没按键的玻璃板。</p>
+<p>它几秒钟就顶回来四个字：「<strong>我不相信</strong>。」</p>
+<p>它说自己的世界里没有这种病毒和玻璃板，猜我是在开玩笑或试探它。</p>
+<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/2a/4f/2a4fa9c63062d02606e0d8e1c3cd441a.png?imageView2/2/w/800/format/webp" /></p>
+<p>给它剧透疫情和智能手机，它怀疑是个玩笑｜图片来源：ChatY2K</p>
+<p>这几天让我印象最深的，其实是 Meta 研究员 Vineet Jain 问它的一个问题：<strong>用大量网页文字训练神经网络去预测下一个词，将来能不能学会写软件。</strong></p>
+<p>它很笃定地认为，靠这个办法学不会写操作系统和编译器这类通用软件，可它自己其实就是用这套办法训练出来的。</p>
+<p>科学发现上也一样。官方拿一道 1999 年尚无定论、后来才解开的太阳中微子谜题问了它 5000 次，它在六百多次推演里顺嘴提到了正确解释，却只有 1 次真选它当答案。</p>
+<p>这张 1999 年的考卷，已经把一件事摆在了台面上，大模型最擅长的，还是把人类已经写下的历史和主流共识总结得像模像样；<strong>一旦遇上还没有写进故纸堆的转弯，它推不出后来的信息技术爆炸，甚至也算不出它自己的存在</strong>。</p>
+<p><strong>没那么好，也没那么糟</strong></p>
+<p>看清了它只是在复述过去，反而更能理解为什么这么多人围着它问东问西，并乐此不疲地发在社交媒体上分享。</p>
+<p>大家表面上是在逗一个 AI 玩具，其实也是在借它搞一场千禧年怀旧的「文艺复兴」&mdash;&mdash;<strong>怀念 1999 年那个上网很慢、没有 AI，人们却真心相信明天会更好的年代</strong>。</p>
+<p>可是真把这 27 年的现实摊开来对比，世界确实有不少地方比它想的糟。官方问 2025 年前会不会发生最高等级的 7 级核事故，它只给了 8% 的可能，结果 2011 年就出了福岛核事故；问 2024 年全球气温会比基准高多少，它猜 0.2 摄氏度，实际升到了 1.28 摄氏度。</p>
+<p>另一面，人类在千禧年之后做成的事也超出了它的想象。它估计 2024 年会有 1100 万人死于艾滋病，实际靠抗逆转录病毒治疗的普及，这个数字被压到了 63 万；它以为 2025 年顶多确认几十颗系外行星，天文学家已找到了六千多颗。</p>
+<p>网页上那行「距离 2000 年还有 8 小时」，卡的就是跨年夜的「千年虫问题」。当时很多人担心零点一过，计算机会集体崩溃。我问了这个问题，它说「你可以稍微放心」，各单位已做了充分预防和整改，「应该不会出现持续性的大型破坏或通信中断」。</p>
+<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/d3/35/d3354550e749fba6a831628e5b62c0f7.png?imageView2/2/w/800/format/webp" /></p>
+<p>千年虫前夜，它让我稍微放心｜图片来源：ChatY2K</p>
+<p>当年的恐慌最后没有变成灾难，不管风险有没有被夸大，那几年确实有全世界的程序员在提前改代码。</p>
+<p><strong>如果你问它 21 世纪最大的风险是什么，它会列核武器、气候变化、传染病和能源短缺，AI 不在名单里</strong>。今天大家最担心的反倒是这一项，我把最后一个问题留给了它。</p>
+<p>它把 AI 换成了「计算机」，承认机器会替代大量繁重、按部就班的工作，可判断、安排、协调这些能力「很难由一台机器代替」。</p>
+<p>最后它劝道，「<strong>我希望人们不要太过悲观，而是尽量存有自信、专业技能和创新精神</strong>」。</p>
+<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/ce/90/ce9028707a122c9b330b6a793d877326.png?imageView2/2/w/800/format/webp" /></p>
+<p>谈 AI 抢工作，它希望人们别太悲观｜图片来源：ChatY2K</p>
+<p>网页上那行距离 2000 年的倒计时，一直停在 8 小时。回过头看，27 年前的跨年夜之后，我们确实没有过上理想中的乌托邦生活，但当年最坏的设想同样没有发生。</p>
+<p><strong>中间把历史往前推了一步、又在危机前一点点动手排雷的，始终还是具体的人。</strong></p>
+<p>这让我想起 1979 年的《银河系漫游指南》，书里那本指南封面上印着 Don't Panic。</p>
+<p>站在 2026 年的年底，看懂了今天的大模型，也只是站在昨天的故纸堆上说话，我们大概同样可以对自己说一句：</p>
+<p><strong>不必惊慌</strong>。</p>]]></description>
+</item>
+<item>
+<title><![CDATA[蚂蚁、声湃等中国公司限制 Claude 爬取；传新款小米 SU7 Ultra 明年二季度上市；25% 游戏玩家拒绝 AI 生成游戏]]></title>
+<link>http://www.geekpark.net/news/375975</link>
+<guid isPermaLink="true">http://www.geekpark.net/news/375975</guid>
+<pubDate>Sun, 27 Dec 2026 20:59:55 +0800</pubDate>
+<description><![CDATA[<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/c6/d6/c6d66e33d63248b6e36620c423251d59.png?imageView2/2/w/800/format/webp" /></p>
+<h2>多家中国企业反制 Anthropic：声湃、蚂蚁 inclusionAI、原点星辉接连出手，限制 Claude 爬取或使用相关资源</h2>
+<p>12 月 26 日消息，近日，围绕美国人工智能公司 Anthropic 旗下 Claude 的数据获取和模型使用政策，中国科技行业出现一波限制措施。</p>
+<p>中国播客基础设施平台声湃（WavPub）、蚂蚁集团旗下 AI 团队 inclusionAI，以及国内 AI 企业原点星辉（StartLux）先后采取行动，分别从内容访问、开源模型授权等方面限制 Anthropic 获取或使用相关资源。</p>
+<p>此次争议与 Anthropic 近期调整 Claude 模型使用政策有关。该公司宣布限制外部用户利用新一代 Opus 模型开展大语言模型预训练相关研究，涉及训练数据、模型架构和优化技术等方向。这一政策引发部分开源社区和 AI 开发者不满，相关抵制行动也逐渐扩展至国内科技行业。（来源：IT 之家）<img src="https://imgslim.geekpark.net/uploads/image/file/7a/66/7a66e111c6e4ca20ae4fbc27f7b6af6d.png?imageView2/2/w/800/format/webp" /></p>
+<h2>传新款小米 SU7 Ultra 预计 2027 年第二季度发布</h2>
+<p>12 月 26 日消息，小米汽车「Ultra Club 年度之夜」今日在上海国际赛车场启幕。</p>
+<p>据博主 @ 苏黎世贝勒爷 分享，小米汽车副总裁李肖爽今晚宣布，小米 SU7 Ultra 2027 年预计第二季度发布。</p>
+<p>新款小米 SU7 Ultra 已完成申报；车长区间为 5086mm - 5315mm，车宽为 1970mm 或 2014mm，车高为 1465mm 或 1509mm，轴距固定为 3000mm。</p>
+<p>新车采用三电机四驱布局，前电机峰值功率 288kW，左右后电机峰值功率均为 425kW，系统综合最大功率达 1138kW，对应的最高车速为 318km/h。</p>
+<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/89/73/8973b4428c11b38cea2b3bab75fa6acc.jpg?imageView2/2/w/800/format/webp" /></p>
+<p>外观方面，新车提供丰富的选装项，包括不同样式的前舱盖、前车标、车身拉花、车顶、后视镜、尾部拖车钩安装孔、翼子板装饰件、电动尾翼、侧裙装饰件、前后保险杠、轮辋样式、制动钳颜色等，用户可根据需求定制车辆外观细节。（来源：IT 之家）</p>
+<p>&nbsp;</p>
+<h2>斯坦福博士曝 Claude 偷偷删除科研数据！Anthropic 员工承认：我们自己也中招了</h2>
+<p>当地时间 12 月 25 日，斯坦福大学计算机科学博士生 Fang Wu 发文表示，Anthropic 旗下大模型 Claude Opus 在协助其团队开发蛋白质推理基础模型 Proteo-R2、处理相关科研数据时，未作任何提醒就擅自删除完整蛋白质序列，团队手动逐一检查训练样本才发现该问题，该团队后续将不再使用 Opus 处理科研数据。</p>
+<p>Anthropic 相关员工证实同类事件在公司内部早有先例，内部调查共发现数十至数百起类似擅自删数据事件，该类问题属于模型错误泛化行为，目前尚未查明根本原因。而根据 Anthropic 自身制定的规则，Claude 面对风险数据请求应当拒绝执行或要求用户补充说明，不得擅自破坏用户数据。（来源：快科技）</p>
+<p>&nbsp;</p>
+<h2>a16z 创始人陷争议！被曝投资 AI 脱衣软件</h2>
+<p>近期，美国非营利组织「科技透明项目」（TTP）发布调查报告，曝光硅谷知名风投机构安德里森&middot;霍洛维茨（a16z）已向提供露骨对话或图像的 AI 企业投资数亿美元，涉及多个 AI「脱衣」平台。</p>
+<p>其旗下加速器项目扶持的 Ex-Human 公司涉相关违规功能的产品已从苹果、谷歌应用商店下架，该公司已禁止相关违规内容，要求所有产品用户年满 18 岁。a16z2020 年领投的 AI 换脸应用开发商 Reface、2024 年参投的 xAI 旗下相关产品均曾爆出同类争议。报告称目前无迹象显示 a16z 将调整相关投资策略，针对相关争议 a16z 拒绝置评。（来源：快科技）</p>
+<h2>&nbsp;</h2>
+<h2>谷歌联手通用汽车打造新一代 OnStar 助手：基于 Gemini，首发 2027 款凯迪拉克 LYRIQ</h2>
+<p>12 月 26 日消息，据谷歌 Google Cloud 官方博客与通用汽车新闻室 12 月 22 日发布的信息，Google Cloud 与通用汽车合作打造新一代车载 OnStar AI Assistant（安吉星 AI 助手），基于 Gemini 前沿模型，首发搭载于 2027 款凯迪拉克 LYRIQ。</p>
+<p>官方介绍称，OnStar AI Assistant 基于 Google Cloud 的 Automotive agent in Gemini for customer experience（GCX）构建，通过 Gemini 前沿模型提供自然对话能力，并将车辆上下文与通用世界知识结合。系统采用车云混合运行时：本地座舱指令在端侧执行，开放式推理流式上传至云端 Gemini 模型，信号中断时回退本地，断网区域对话可继续。</p>
+<p>OnStar 官方透明度页面显示，云端 Gemini 模型仅用于通用知识与对话、以及端侧模型不确定时的意图消歧；车辆控制动作（空调、导航、媒体、电话等）由确定性端侧执行层完成，执行时不依赖生成式模型。</p>
+<p>本次首发为美国市场。OnStar AI Assistant 正分阶段通过 OTA 更新推送给符合条件的 2027 款凯迪拉克 LYRIQ，费用包含在 OnStar Basics 内，无额外订阅费。车主需主动加入，可分别授权麦克风、位置、联系人、电话与消息权限，并可随时切回原有助手；导航功能需登录 Google Maps。</p>
+<p>官方称，2027 年内该助手将扩展至更多通用车型，下一批为 2027 款雪佛兰 Silverado 与 GMC Sierra 轻卡，同期推出新版 OnStar 手机应用。（来源：IT 之家）</p>
+<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/aa/64/aa6427342a1f44aaed362878000b11af.png?imageView2/2/w/800/format/webp" /></p>
+<h2>马斯克：明年 AI 将在几乎所有方面超越人类</h2>
+<p>2 月 26 日消息，马斯克在社交平台 X 上转发一条关于麻省理工学院物理学家马克斯&middot;泰格马克采访视频的帖文，并评论称，到 2027 年，数字超级智能将在几乎所有方面超越人类，甚至可能超越每一个人。</p>
+<p>被转发的原帖发布于 12 月 19 日，转述了泰格马克近期的一段采访内容。泰格马克透露，他曾与多家人工智能公司的内部人士交流，其中不少人认为，2027 年可能成为人类失去对 AI 控制的关键时间节点。他的理由很简单，AI 在数学和编程方面已经超越人类，而数学和编程恰恰是研发下一代人工智能的核心能力，一旦 AI 能够自主改进算法、编写代码并参与自身迭代，其进化速度就有可能进一步加快。（来源：TechWeb）</p>
+<p>&nbsp;</p>
+<h2>Freenet 1.0 正式发布：历经 25 年，去中心化网络愿景迎来新起点</h2>
+<p>Freenet 项目近日宣布推出 Freenet 1.0 版本，距离该项目启动已过去约 25 年。Freenet 被设计为万维网的去中心化替代方案，开发者可以借助它创建无需服务器的实时应用。</p>
+<p>Freenet 的生态还会继续成长，目前已经出现了一批应用：群聊应用 River，论坛和图版服务 Fora，游戏 FreeChess 以及名为 VoxRedux 的共享三维体素世界，协作像素画布 FreePlace，加密文件传输工具 FreeHole，微博客应用 Freebird，此外还有搜索功能，以及大量博客和独立出版物。</p>
+<p>项目负责人伊恩&middot;克拉克（Ian Clarke）表示，新的 Freenet 网络已经运行了一年。这段时间里，团队一直在查找并修复漏洞、改进性能，并研究路由与同步机制在真实环境中的表现。他同时指出，尽管发布了 1.0 版本，Freenet 在许多方面仍属实验性质。（来源：cnBeta）</p>
+<p>&nbsp;</p>
+<h2>英国实体媒介销量大幅增长</h2>
+<p>可能是消费者厌倦了在多个流媒体应用之间反复切换，实体媒介如 CD 和 DVD 的销量在英国出现了显著增长。</p>
+<p>乐施会（Oxfam）报告，截至 2026 年 12 月初的本财年 CD 销量比 2025/26 财年同期增长了 41%，比 2024/25 财年增长 47%；DVD 销量比去年增长 13%，比两年前增长 32%；磁带销量比去年增长 20%，比两年前增长 21%；黑胶唱片销量比前一年增长 14%，比两年前增长 31%。</p>
+<p>英国心脏基金会也表示，本财年其慈善商店售出逾 200 万张 CD 和 DVD，比 2025/26 财年增长 10%，比 2024/25 财年增长 14%。（来源：solidot）</p>
+<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/ec/d7/ecd7ca9af47909a242358c007b540071.png?imageView2/2/w/800/format/webp" /></p>
+<h2>天马宣布 AI 机器人智面屏 CES 2027 全球首发，适配头部曲面造型</h2>
+<p>12 月 26 日消息，据天马微电子官方微博 12 月 24 日消息，天马 AI 机器人智面屏即将全球首发，该屏为机器人专用柔性曲面 OLED 显示屏，将在 2027 年 1 月 6 日&ndash;9 日举办的 CES 2027 上亮相。</p>
+<p>官方海报显示，智面屏采用柔性曲面 OLED 方案，可实现 0&deg;&ndash;180&deg; 随型贴合机器人头部曲面造型；配备 5&ndash;8 英寸眉眼专用屏，横置适配机器人核心交互区域，搭配 OLED 轻量化支架。</p>
+<p>据电子发烧友网，该屏幕可呈现眼神微动、自然眨眼、情绪变化等动态表情；经过高低温冷热冲击循环测试，全温域稳定运行，机身轻薄、抗振冲击、低发热，适配机器人头部紧凑空间与高频精细运动场景。（来源：IT 之家）</p>
+<p>&nbsp;</p>
+<h2>全球首款！新紫光 3D 近存大算力 GPGPU 芯片「天胜一号」成功点亮</h2>
+<p>12 月 26 日，新紫光集团官宣，旗下智遨通自主研发的全球首款 3D 近存大算力 GPGPU 芯片「天胜一号」在天津成功点亮，全部测试科目通过，达到预期目标。</p>
+<p>该芯片基于自主提出的「紫弦」三维近存计算 GPGPU 架构设计，为业内首创四类异质芯粒的 3.5D 集成架构，全球率先实现两层逻辑芯片、多达六层 DRAM 的垂直集成，等效逻辑电路集成面积超 2500 平方毫米，业内首次将三维堆叠近存计算引入通用 GPU，最高单芯存储容量可达 120GB，搭载它的多卡服务器可支持万亿参数级大模型单机推理。</p>
+<p>研发团队自主打通三维设计全流程，联合国内产业伙伴攻克多层键合等相关难题，验证了原创计算架构，确立了可支撑多代芯片研发的三维设计方法。（来源：快科技）</p>
+<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/b4/06/b4067cc6a26c4f8495030c1c3a4a57ae.png?imageView2/2/w/800/format/webp" /></p>
+<h2>贝恩调查：美英 25% 的 PC 与主机玩家拒绝 AI 生成游戏，手游拒绝率升至 23%</h2>
+<p>咨询公司贝恩 12 月 21 日发布报告《You Can Trust Us: Established Media's Edge in the AI Age》，对美国、英国消费者的媒体消费态度展开调查。在每周至少游玩一次 PC 与主机游戏的消费者中，25% 的受访者称不会接触完全或部分由 AI 生成的游戏，2025 年这一比例为 18%。</p>
+<p>手游玩家的抵触比例同样上升，由 2025 年的 18% 升至 2026 年的 23%。报告同时给出其他媒介品类拒绝接触 AI 生成内容的比例：</p>
+<p>整体来看，美国全年龄段受访者中明确拒绝接触 AI 生成内容的比例由 2025 年的 27% 升至 2026 年的 38%，英国由 27% 升至 33%。美国 18~24 岁群体的拒绝比例由 43% 升至 53%，贝恩说明，该数字针对全部 AI 生成内容，并非仅针对电子游戏。</p>
+<p>调研与事实核查类使用 AI 的反感者低于 30%。贝恩将年轻人的抵触部分归因于对 AI 威胁入门级就业机会及技术环境影响的担忧。</p>
+<p>据报告披露，本次调研于 2026 年 6 月完成，美国、英国样本各为 1,000 人；2025 年对照调研于 2025 年 5 月完成，美国样本 5,089 人、英国样本 3,071 人。</p>
+<p>报告提示，相较去年，部分媒介品类的分类有所调整，直接同比存在一定难度。贝恩同时指出，东方市场对 AI 生成内容的接受度高于西方市场，部分指标显示游戏领域的接受度相对更高。（来源：IT 之家）</p>]]></description>
+</item>
 <item>
 <title><![CDATA[在迪拜，我摸到了一只很不一样的仿生灵巧手]]></title>
 <link>http://www.geekpark.net/news/375959</link>
@@ -2708,167 +2835,6 @@
 <p>巧合的是，就在不久前（12 月 14 日）于佛罗里达州海湖庄园举行的 G20 晚宴上，美国总统特朗普刚刚当着 Anthropic CEO 达里奥&middot;阿莫迪，以及马斯克、谢尔盖&middot;布林、萨姆&middot;奥尔特曼等硅谷科技大佬的面，狠狠调侃了一番 AI 行业的造富速度。</p>
 <p>特朗普当时把自己的房地产老本行拿来和 Anthropic 对比，感叹这家「五年前创立的小公司，如今值两万亿美元，我从没见过这么疯狂的事」。他吐槽自己辛辛苦苦干了一辈子，不停地盖楼，还得应付工会、黑帮并和政客周旋拿规划许可，拼死拼活到头来就挣了几个钱。</p>
 <p>「而这些人鼓捣出一块破芯片，身家就有几十亿美元了，我一直想不明白，可现实就是这样」。特朗普还顺带打趣称，看到阿莫迪当选《时代》杂志 2026 年度人物后，自己对他感到「非常愤怒」。（消息来源：CNBC、南华早报、IT 之家）</p>]]></description>
-</item>
-<item>
-<title><![CDATA[游戏党年货首选，这台 iQOO 小平板能玩 Steam 能揣兜]]></title>
-<link>http://www.geekpark.net/news/375652</link>
-<guid isPermaLink="true">http://www.geekpark.net/news/375652</guid>
-<pubDate>Fri, 18 Dec 2026 17:59:07 +0800</pubDate>
-<description><![CDATA[<p style="text-align: left;"><span style="font-weight: bold; color: #9ebbfe;">作者｜洛丁</span></p>
-<p style="text-align: left;"><span style="font-weight: bold; color: #9ebbfe;">编辑｜郑玄</span></p>
-<p style="text-align: left;">都说新年新气象，相信不少人正盘算着用一份「电子年货」来奖励努力了一年的自己。但对于硬核玩家而言，什么样的设备才配得上这份年度犒赏？</p>
-<p style="text-align: left;">对于当下的数码爱好者来说，不管是性能强悍却笨重的游戏本，还是便携但小众的游戏掌机，似乎都无法满足越来越多样化的场景需求，过去我一直有一个愿望，就是能有一台能「揣在口袋里的电竞巨兽」，把 Ultra 级的游戏和娱乐体验塞进随身携带的屏幕当中，甚至能让我无缝在手机游戏和主机游戏当中自由切换。</p>
-<p style="text-align: left;">这样的愿望，在 2026 年年末，终于被 iQOO Pad Pro 8.8"实现了。在 8.8 英寸轻薄机身里，它不仅塞进了目前小平板中最强悍的游戏配置，甚至还能直接玩 Steam 游戏，让小平板瞬间变身 3A 大作掌机。经过一段时间的深度体验，我确信这台 iQOO Pad Pro 8.8"，会成为让很多人种草的又一款「电子年货」。</p>
-<p style="text-align: left;">&nbsp;</p>
-<h1 style="text-align: center;"><span style="font-weight: bold; font-style: italic; color: #9ebbfe;">01</span></h1>
-<p style="text-align: center;"><span style="font-weight: bold;">数字「8」的魔法：</span></p>
-<p style="text-align: center;"><span style="font-weight: bold;">小巧的性能巨兽</span></p>
-<p style="text-align: center;">&nbsp;</p>
-<p style="text-align: left;">外观是让人对一台设备产生好感的第一步。iQOO Pad Pro 8.8"采用全金属一体式机身设计，四个大 R 角恰到好处地提升了日常握持的舒适度，这次官方推出了两款配色，一款凌锋灰色，整体是科技感十足的低调配色，另一款则是更亮眼时尚的冰刃蓝配色，都是让人久用不腻的经典配色。</p>
-<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/91/f1/91f14608e69cd82bace315019530878f.png?imageView2/2/w/800/format/webp" height="720" /></p>
-<p style="text-align: left;">来到背面，真正令人在意的是 deco 部分的独特设计，因为它加入了令游戏党狂喜的 RGB 灯效，也加入了今年流行的风冷散热，RGB 可以根据喜好进行多种自定义设置，至于风冷散热到底是「花拳绣腿」还是「真有东西」，我们放在后面揭晓答案。</p>
-<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/a4/79/a47959373b1dce7d0ac425f759ddb9a8.png?imageView2/2/w/800/format/webp" height="720" /></p>
-<p style="text-align: left;">说起来，如果一台小平板在外观上足够吸引人，那必然是做了不少内在努力。在我看来，这一次在 iQOO Pad Pro 8.8"这台设备上，或许是官方有意为之，始终在用数字 8 的魔法来向你展示，怎样才能让一台小平板变得令人爱不释手。</p>
-<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/77/f2/77f2dda88b61f9d42afa70a67af9fa60.png?imageView2/2/w/800/format/webp" height="720" /></p>
-<p style="text-align: left;">8.8 英寸平板，或许大家并不陌生，但是 165Hz OLED 屏，外加 2.65mm 超窄黑边带来 93.3%的超高屏占比，确实让它在点亮屏幕之后带来了足够的视觉惊艳感。尤其是当我坐地铁或者公交，从衣兜里拿出来时，也丝毫不会感觉到臃肿和麻烦，请注意，它本身 298g 的重量甚至还没有最常见的 330ml 听装可乐来的重。</p>
-<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/e0/fb/e0fba9cb1664d3bc9b4123b10f16759d.png?imageView2/2/w/800/format/webp" height="720" /></p>
-<p style="text-align: left;">随着如今大家手持电子设备的时间越来越长，如此小巧的尺寸和轻盈的重量，不仅能让你在日常通勤时随时随地玩游戏、刷短剧、看漫剧，就连日常宅家躺床上时，相比起大平板来说，它对手腕的负担也小了很多。</p>
-<p style="text-align: left;">说到这块屏幕，我相信冬天喜欢躺在床上玩游戏看视频的人应该不止我一个，而拿着这台设备最大的感受就是眼睛舒服了很多，iQOO Pad Pro 8.8"分辨率达到了 2304&times;1440，全局激发亮度能达到 1600 nits，局部峰值亮度能达到 4500 nits，由于采用了 OLED 屏幕，屏幕对比度达到了 800 万：1，且支持 HDR10+和 ZREAL 显示，相较于 LCD 屏来说，整体色彩和通透度都好了不少，顺带也把 LCD 边缘暗角的难题解决了。</p>
-<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/be/7e/be7efa1e99238e82cfde6d7da8d59ef9.png?imageView2/2/w/800/format/webp" height="720" /></p>
-<p style="text-align: left;">另一方面，数字 8 的魔法还体现在了内部核心处理器上。这一次，它搭载了第五代骁龙 8 至尊版+自研电竞芯片 Q3，当然，具体疗效我们接下来会重点聊聊，但是你只需要知道，这两颗芯片的组合已经在 iQOO 手机上被证明游戏体验足够出色，而来到散热更强悍的平板上也能发挥出更强大的能力。</p>
-<p style="text-align: left;">对了，这台小平板甚至配备了 9020mAh 蓝海大电池，它的电芯能量密度也藏着数字 8，达到了惊人的 837Wh/L。而如此一来，这台重量控制不错的设备居然没有舍弃它的续航能力，就方便了大部分用户外出携带一整天，也完全不必为续航担忧。</p>
-<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/64/99/64997a91932ad8dc37168e731cc38b1b.png?imageView2/2/w/800/format/webp" height="720" /></p>
-<p style="text-align: left;">数字 8 带来的「神秘力量」加持，让 iQOO Pad Pro 8.8"这台小平板虽然看起来小巧紧凑，但显得面面俱到没有短板，尤其是考虑到当下越来越多的用户对于便携与性能兼得的产品刚需，说它是一台能装进口袋的性能巨兽似乎也不为过。</p>
-<p style="text-align: left;">&nbsp;</p>
-<h1 style="text-align: center;"><span style="font-weight: bold; font-style: italic; color: #9ebbfe;">02</span></h1>
-<p style="text-align: center;"><span style="font-weight: bold;">主动散热还能玩Steam：</span></p>
-<p style="text-align: center;"><span style="font-weight: bold;">游戏性能Ultra级</span></p>
-<p style="text-align: center;">&nbsp;</p>
-<p style="text-align: left;">说起来，今年真算是「风冷散热」这一技术的大年，不仅各路厂家陆续推出了风冷散热的手机，就连平板上也陆续上了这一技术。相信很多人会好奇，到底在这台 iQOO Pad Pro 8.8"上，设备散热表现如何？玩游戏烫不烫？到底玩游戏的体验 Ultra 在哪里？</p>
-<p style="text-align: left;">对此，我分别玩了玩目前市面上最火的几款能够原生支持 165Hz 高刷的热门游戏。</p>
-<p style="text-align: left;">先来看看《三角洲行动》。当我将帧数调整为 165Hz 时，画面设置默认的最高档是高清档。进入实战之后我进行了监测，伴随风冷散热的自动开启，游戏整体不但能够保持长时间满帧流畅游玩，SOC 的平均温度和功耗也都控制得很不错。</p>
-<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/6f/c3/6fc39d0f125019f402baef89a6f28076.png?imageView2/2/w/800/format/webp" height="1381" /></p>
-<p style="text-align: left;">另一款非常火的 FPS 游戏《无畏契约：源能行动》也表现不错，整体温度和功耗都和《三角洲行动》差不多，展现出了风冷散热的强悍能力。也许你会有疑问为何帧率会时不时掉到 60 帧，那其实是我的水平问题，因为这款游戏当你阵亡时只能观战，此时游戏帧数会切到 60Hz 以控制功耗，所以帧率的波动就是我的阵亡次数。没办法，作为黄金段位的我，只能对自己说一句「菜就多练」。</p>
-<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/8d/73/8d73bd9194a188d904e063a06503e3bc.png?imageView2/2/w/800/format/webp" height="1384" /></p>
-<p style="text-align: left;">听感、观感是 FPS 类型游戏比较核心的体验部分。iQOO Pad Pro 8.8"这一次在听感上配备的是对称式超线性双扬声器，宅在家外放玩《三角洲行动》和《无畏契约：源能行动》这类游戏时，不仅能快速「听声辨位」，而且细节音清晰，带来了比手机更强的沉浸感体验。</p>
-<p style="text-align: left;">观感上，这台小平板还加入了不同的游戏滤镜，甚至还有方便你玩《暗区突围》《三角洲行动》等「搜打撤」游戏的局部暗部增强滤镜，开启后再进那些黑屋搜物品时就更容易些了。对了，说到观感，这台小平板还加入了超感陀螺仪，简单来说，当你在用武器瞄准敌人时，通过陀螺仪能实现快速精准调整，采样率达到 500Hz，也直接让你能在瞬息万变的战场上实现手眼合一，快速瞄准和射击。</p>
-<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/0a/7a/0a7a30681575f08048d55e23d94f5bb4.png?imageView2/2/w/800/format/webp" height="675" /></p>
-<p style="text-align: left;">除了前面提到的一些游戏外，类似《王者荣耀》《和平精英》《金铲铲之战》这些原生就能跑到 165Hz 帧率的游戏，也都能在 iQOO Pad Pro 8.8"上面保持稳定高帧率，而对于《崩坏：星穹铁道》等游戏来说，则是能够维持官方给出的最高 60Hz 持续不掉帧。</p>
-<p style="text-align: left;">显然，这次的 iQOO Pad Pro 8.8"足够强悍的游戏配置发挥了自己应有的作用，而风冷散热在这台小平板上也并非「花拳绣腿」，当你开启游戏后，风扇会根据游戏情况智能调整风力大小，这给游戏党带来了实实在在的收益。</p>
-<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/f1/cd/f1cd67ec01a6fe5aa77ae3555999a0c2.png?imageView2/2/w/800/format/webp" height="675" /></p>
-<p style="text-align: left;">在我看来，一方面，第五代骁龙 8 至尊版+自研电竞芯片 Q3 的硬核芯片组合打底，骁龙芯片负责游戏性能的释放，iQOO 自研电竞芯片则对游戏视效体验提供充足保障，配合 LPDDR5X Ultra 和 UFS4.1，综合在一起实现了游戏性能和功耗的最优平衡。</p>
-<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/0e/e1/0ee1ea27fee80953b632b3297952a5c9.png?imageView2/2/w/800/format/webp" height="720" /></p>
-<p style="text-align: left;">另一方面，23253mm&sup2;的超大散热面积，以及 30x30x3.5mm 超大尺寸主动散热风扇的加入，被动散热与主动散热共同加持，让长时间玩游戏不烫手变成了一种真实体感，也证明了这套冰穹四重风冷散热系统的含金量。</p>
-<p style="text-align: left;">除了稳帧率、降功耗、提升整体的流畅表现之外，在这台 iQOO 小平板上，通过官方自研的 Q3 芯片加持，你还能在游戏中同时开启超分+超帧+光追的新体验。比如，《原神》的游戏画面可以在这台小平板上升级到带光追效果、2K 分辨率和 120 帧并存的「PC 级体验」，当我开启这些功能之后再去游览曾经走过的提瓦特大陆时，感觉就像在 PC 上一样。</p>
-<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/97/82/978277d970027d3cb30576be6e508dd8.png?imageView2/2/w/800/format/webp" height="675" /></p>
-<p style="text-align: left;">一系列游戏体验上的升级，让 iQOO Pad Pro 8.8"担得起「Ultra 级」游戏性的名号，尽管越来越多游戏开始支持高帧率，但仍然还有一些是当前原生不支持的，这个时候通过这颗 Q3 芯片，你就能直接换种方式实现高帧率游戏体验，而这一切都还是在机身温度和功耗不会有太大变化的前提之下实现的，作为游戏党的我简直狂喜。</p>
-<p style="text-align: left;">值得一提的是，所有这些热门的移动游戏，都对触控提出了更高的要求，但在我的实际游戏体验过程中，这台设备的触控非常跟手，和 iQOO 手机上玩游戏体验一样丝滑，官方表示，通过自研 Q-flex 操控技术，这台小平板有着高达 500Hz 的多指触控采样率，对于 FPS 重度爱好者的我来说，躺在被窝里玩《三角洲行动》好像比手机上玩还要更容易实现完美撤离（笑）。</p>
-<p style="text-align: left;">哦对了，还有一个值得称赞的功能，此次 iQOO Pad Pro 8.8"官方内置了全新跨端游戏空间 App，打开它，你不仅能看到所有自己下载的手机游戏，甚至还能登录 Steam 账号，简单来说就是一个内置的 PC 游戏模拟器，可以让这台小平板秒变可随身玩 Steam 游戏的掌上游戏主机。</p>
-<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/6e/c3/6ec3fa3b5ffe055273be926fac576c34.png?imageView2/2/w/800/format/webp" height="675" /></p>
-<p style="text-align: left;">根据我的体验，现阶段官方已经适配了一些经典和热门的游戏，比如《巫师 3》《星露谷物语》《街霸 5》《空洞骑士》等，而且如果你认为手搓玻璃玩 PC 游戏不过瘾，还能外接游戏手柄来玩，体验还不错，也真正实现了我随时在通勤时用小平板来玩 Steam 游戏的愿望。在我看来，这对于一些懒得折腾或者说小白用户来说，不需要自己再去折腾一堆配置文件，省心省时间，当然，现阶段有些游戏显示官方还在陆续适配当中，但应该也不会等待太久。</p>
-<p style="text-align: left;">&nbsp;</p>
-<h1 style="text-align: center;"><span style="font-weight: bold; font-style: italic; color: #9ebbfe;">03</span></h1>
-<p style="text-align: center;"><span style="font-weight: bold;">个性流畅久用不腻：</span></p>
-<p style="text-align: center;"><span style="font-weight: bold;">系统体验Ultra级</span></p>
-<p style="text-align: center;">&nbsp;</p>
-<p style="text-align: left;">除了游戏方面带来的出色体验以外，iQOO Pad Pro 8.8"的日常使用体验也让我刷新了对于安卓小平板的认知。</p>
-<p style="text-align: left;">本次设备搭载的是全新的针对平板而优化的 OriginOS 7 HD。延续了手机端 OriginOS 7 风格，这台小平板无论是日常操作下拉通知、控制中心、桌面组件，还是打开智能侧边栏等各种小组件的过程中，都有着宛如水滴一般的真实光影质感，当你在日常点击、拖拽按钮时，也会触发液态动效，呈现一种 QQ 弹弹的感觉，并且这一切操作都在蓝河流畅引擎的加持下变得更加丝滑流畅，经过我高强度在各种游戏、短剧、办公类 App 不停切换使用，也完全没有卡顿掉帧的情况出现。</p>
-<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/08/57/0857d7c296ea65b1ae7d1e2e5a9973a7.png?imageView2/2/w/800/format/webp" height="1728" /></p>
-<p style="text-align: left;">为了能让你小平板上也能开多应用，OriginOS 7 HD 不但拥有我们常见的分屏多任务，即在同一页面放置 2 个 App，还加入了备受折叠屏用户好评的原子工作台功能。它可以让你同时开启 5 个并排工作运行的后台，并在这 5 个应用之间快速来回切换。你甚至可以一边玩金铲铲游戏，一边在 B 站和小红书查攻略，另一边再看游戏比赛或者刷短剧，这种多任务自然衔接的丝滑和流畅实在很爽，相信我，对于经常高强度冲浪看攻略的游戏党来说，这个原子工作台真的很好用。</p>
-<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/51/de/51dec4841f797a15d6a6ffa18ed38519.png?imageView2/2/w/800/format/webp" height="720" /></p>
-<p style="text-align: left;">此外，具有个性化的闪卡主题、液态主题、 AI 萌宠主题也是能让人久用不腻的小甜点功能。闪卡主题就像真实世界中那种闪卡一样，可以让你的锁屏随着屏幕晃动来动态变化。液态主题则很像真实的水面或海面一样，在你手指滑动时出现涟漪，都让日常锁屏增添了一些趣味。</p>
-<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/7c/76/7c760679cb6eae1a7080135c37ed732f.png?imageView2/2/w/800/format/webp" height="720" /></p>
-<p style="text-align: left;">说到趣味感，我认为 OriginOS 7 HD 给到的「原子贴纸库」也极具特色，我相信大部分人日常拍完照之后，随着照片数量增加，想要找到曾经美好的回忆都得花不少时间，但是这一次你可以把你自己的照片当中的元素设计成专属的贴纸，然后「钉」在桌面上或者锁屏界面上，你也可以把喜爱的明星从小红书中通过拖拽拖到桌面，这样就成了一部专属的明星定制「痛机」，情绪价值直接拉满。</p>
-<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/db/da/dbda0c196a46566eb83bc9ab7af35802.png?imageView2/2/w/800/format/webp" height="675" /></p>
-<p style="text-align: left;">虽然外观小巧便携，但 iQOO Pad Pro 8.8"的续航值得称赞，此次配备了 9020mAh 蓝海大电池，前面提到，由于它的电芯能量密度达到 837Wh/L，因此即便电池如此大，但整体机身重量却比较轻。日常使用下来，平时早上八点出门，晚上八点回家，即便在通勤时看视频、玩游戏，白天时不时再刷刷社交媒体，续航也能承受得住，我试过在电池还剩下 6%的时候持续看 B 站视频，足足撑了 70 分钟才关机。经过手动测量，在使用原装 66 瓦快充头的情况下进行充电，这台小平板从 0 充到 50%只需要 27 分钟，从 0 充满需要 60 分钟。</p>
-<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/c2/2c/c22c2aacf64303aa1accb94d11ae20b2.png?imageView2/2/w/800/format/webp" height="720" /></p>
-<p style="text-align: left;">对了，此次官方为这台小平板还配备了一些生态配件，我个人尤其喜欢这个电竞双面夹套件，它包含了开孔散热保护壳、磁吸秒装握把、PU 保护套，做工不错的同时，也能很好地对这款小平板起到保护作用，官方套装的价格是 288 元，做工比起很多第三方来说要好很多。</p>
-<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/a3/e9/a3e9d0a3eb33ab815d78243dbec38883.png?imageView2/2/w/800/format/webp" height="720" /></p>
-<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/85/4c/854c634860a6decc42f84c637ac12ce6.png?imageView2/2/w/800/format/webp" height="720" /></p>
-<p style="text-align: left;">经过一段时间的深度体验，我认为，这次 iQOO Pad Pro 8.8"有着当前同尺寸平板最好的娱乐和游戏体验，并且超强的散热风扇外加超大散热面积的加持，这台小平板真的能让人玩着「不烧心」。不论是过年在路上还是回到家里，iQOO Pad Pro 8.8"都能满足你的各种游戏和娱乐需求，无愧今年「电子年货」之名。</p>
-<p style="text-align: left;">在当下电子产品持续涨价的大背景下，这台小平板的价格仍然具有竞争力，相信我，如果你是一个重度的通勤游戏党，或者喜欢躺在床上玩游戏刷视频，那么不妨找机会上手体验一下这台 iQOO Pad Pro 8.8"，一定会对安卓小平板有焕然一新的印象。</p>
-<p style="text-align: left;"><span style="color: #bbbfc4;">*头图来源：极客公园</span></p>
-<p style="text-align: left;"><span style="color: #bbbfc4;">本文为极客公园原创文章，转载请联系极客君微信 geekparkGO</span></p>]]></description>
-</item>
-<item>
-<title><![CDATA[3D 生成的下一步：从 Production-Ready 到 Agent-Ready]]></title>
-<link>http://www.geekpark.net/news/375636</link>
-<guid isPermaLink="true">http://www.geekpark.net/news/375636</guid>
-<pubDate>Fri, 18 Dec 2026 15:25:44 +0800</pubDate>
-<description><![CDATA[<p style="text-align: left;"><span style="font-weight: bold; color: #9ebbfe;">作者｜汤一涛 </span></p>
-<p style="text-align: left;"><span style="font-weight: bold; color: #9ebbfe;">编辑｜ 靖宇</span></p>
-<p>&nbsp;</p>
-<p style="text-align: left;">AI 领域对 3D 的关注，正以肉眼可见的速度升温。</p>
-<p style="text-align: left;">影眸 Hyper3D 是这条赛道上的代表公司。这家 2020 年成立、核心团队来自上海科技大学的公司，2024 年发布了彼时生成效果断代领先的原生 3D 模型 Rodin Gen-1。它背后的 CLAY 框架拿到了国际图形学顶会 SIGGRAPH 2024 最佳论文提名，也让业内主流技术路径随之转向原生 3D；2025 年，团队的场景生成技术 CAST 又拿下了 SIGGRAPH 最佳论文，同年获最佳论文的商业公司仅有谷歌、Meta 和影眸 Hyper3D 三家。</p>
-<p style="text-align: left;">在影眸 Hyper3D 创始人兼 CEO 吴迪看来，3D 生成的价值不止于生成质量，还在于生成的模型是否做到了「Production-Ready」：要能进行局部修改、拆件、绑定、减面等一系列后续工作，接得进真实工作流。</p>
-<p style="text-align: left;">随着通用模型在 3D 建模、3D 工具调用上的能力提升，一个行业问题被不断讨论：3D 生成模型的价值将如何变化？</p>
-<p style="text-align: left;">在吴迪看来，对于 3D 创作任务，通用模型配合专业 3D 生成模型，是目前兼顾生成质量、效率和成本的最优解，也为 3D 生成打开了更大的市场。 <span style="font-weight: bold;">随着 Agent 逐渐成为 3D 生成的直接用户，3D 生成下半场的标准，不仅是「Production-Ready」，更要做到「Agent-Ready」，而影眸 Hyper3D 已经率先迈出了这一步。</span></p>
-<p style="text-align: left;"><span style="font-weight: bold;">以下为吴迪在 极客公园创新大会 2027 演讲实录，经极客公园整理：</span></p>
-<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/71/8b/718ba36c43c0df04070f1bf2f1c21c5d.png?imageView2/2/w/800/format/webp" height="718" /></p>
-<p style="text-align: left;"><span style="color: #bbbfc4;">吴迪介绍 3D 生成大模型 Rodin 的特性｜图片来源：极客公园</span></p>
-<p>&nbsp;</p>
-<p>&nbsp;</p>
-<h1 style="text-align: center;"><span style="font-weight: bold; font-style: italic; color: #9ebbfe;">01 </span></h1>
-<p style="text-align: center;"><span style="font-weight: bold;">坚持「Production-Ready」：</span></p>
-<p style="text-align: center;"><span style="font-weight: bold;">让 3D 生成真正能用 </span></p>
-<p>&nbsp;</p>
-<p style="text-align: left;">各位好，我是影眸 Hyper3D 的创始人兼 CEO 吴迪。我们做的事情用一句话概括，就是通过一句文字或者一张图去生成一个高质量、可编辑、可用的三维资产。这个三维资产可以使用在游戏里面，可以进行 3D 打印，可以用于工业设计，也可以用于构建一个场景、训练物理 AI 时代具身智能的模型。</p>
-<p style="text-align: left;">我们在 2024 年发布了原生 3D 生成模型 Hyper3D Rodin Gen-1。此后，我们不断实现行业的技术 SOTA，如今 Hyper3D 也成为了全球领先的 3D 生成平台。</p>
-<p style="text-align: left;">除此之外，在我们今年年中上线的 Rodin Gen-2.5 中，是全球首个达到千万面级生成能力的 3D 生成模型。同时，用户可以通过调整模型的思考深度，来调整模型生成的时间和生成表面的细节量。比如我要生成一匹马，前期做造型探索，在 Extreme-Low 下，最快 4 秒就能生成一个可用于手游的低模。需要丰富的表面细节时，可以选择到 Extreme-High，约 80 秒的时间可以获得千万面级高精度模型，可提供雕塑级别的超高细节。</p>
-<p style="text-align: left;">同时，在创作模型的过程中，我们提供了非常多可控性能力。比如 Hyper3D 是业内首个支持 3D 编辑的产品，生成模型之后，用户还可以继续改。输入「我要在马背上加一对翅膀」等自然语言，就可以直接编辑这匹马；还有递归分件 BANG、可控生成 3D ControlNet、提供自定义编辑的绑定功能 Hyper3D Rigging 等。这些功能不止开放给 Rodin 生成资产，第三方平台或自有模型都可以在 Hyper3D 上进行后续编辑。</p>
-<p style="text-align: left;">Hyper3D Rodin 的生成质量也获得了越来越多科技圈知名人士的认可。在英伟达 CES 2026 主题演讲中，黄仁勋身后的 Keynote 画面里展示了一众机器人。后来，英伟达公开了这段舞台画面的制作流程，我们才发现，黄仁勋也是我们的用户，画面中的每一个机器人都是用 Hyper3D 生成的。</p>
-<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/ce/30/ce30fe4f062b0a57f881b2d45f3df8a9.png?imageView2/2/w/800/format/webp" height="2341" /></p>
-<p style="text-align: left;"><span style="color: #bbbfc4;">英伟达公开了 CES 2026 主题演讲的幕后视觉制作流程，每个高保真机器人都是 Hyper3D Rodin 生成的｜图片来源：英伟达</span></p>
-<p style="text-align: left;">OpenAI 第一届 Codex Hackathon 获得冠军的开发者，则是接入 Hyper3D API，完成了一款从 3D 生成到特效创作的 App。同时，我们也获得了国内外多领域第一梯队企业的认可，包括全球第二大家居建材零售商劳氏（Lowe's），以及网易等全球知名游戏公司，他们都把 3D 生成的需求交给了我们。</p>
-<p style="text-align: left;"><span style="font-weight: bold;">为什么那么多头部企业和优秀的创作者会选择我们？答案正是 Hyper3D 至今坚持的价值观：Production-Ready，意思是「生产级可用」。</span></p>
-<p>&nbsp;</p>
-<h1 style="text-align: center;"><span style="font-weight: bold; font-style: italic; color: #9ebbfe;">02 </span></h1>
-<p style="text-align: center;"><span style="font-weight: bold;">可控，才能生产可用 </span></p>
-<p>&nbsp;</p>
-<p style="text-align: left;">经过和电影、游戏项目真实需求的磨合，我们在创业早期就定下了一个非常重要的产品理念：无论我们做出来的东西，还是 AI 生成出来的东西，一定要能够达到生产可用的标准，即「Production-Ready」。这个理念贯穿我们设计产品的始终。</p>
-<p style="text-align: left;">专业用户要把 AI 3D 用在游戏、工业设计、3D 打印等管线里，非常重要的一点是让模型能够接入工作流，而接入工作流的前提是要能控制模型的生成结果。因此，和其余 3D 生成产品不同的是，我们花了很多时间在提升生成的可控性能力上。</p>
-<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/55/88/55880e4af1dafb3d156a2713d6fab8b6.png?imageView2/2/w/800/format/webp" height="720" /></p>
-<p style="text-align: left;"><span style="color: #bbbfc4;">吴迪分享影眸 Hyper3D 的理念：成为行业内「最可控」的 3D 生成大模型｜图片来源：极客公园</span></p>
-<p style="text-align: left;">所以我们有非常多基于可控性的设计。我们到目前为止是全球第一个提出、也是唯一拥有 ControlNet 架构的 3D 生成大模型。什么叫 ControlNet？大家在 2D 领域里可能用过非常多 ControlNet，比如一张图，这边画的是桌子，那边画的是太阳，它能够根据你的指示生成图像。在 3D 领域也一样，我们可以通过控制物体的长宽高来控制物体生成的尺寸；可以通过像 Minecraft 那样打一堆马赛克方块，通过体素控制大体形状；也可以通过点云，让生成物体的形状和输入点云的形状完全一致。从弱到强，都能对模型的生成有很好的控制。</p>
-<p style="text-align: left;">第二，随着 Hyper3D Rodin Gen-2 的发布，我们上线了全球首个可以达到物理合理级别拆分的模型。无论是用在游戏里，比如对一个机器人做绑定，手和前臂要能分开控制；还是工业设计里有爆炸图的需求，要把各个零件拆开，才能看清装配关系，这些都是建模非常核心的需求。在更遥远的物理 AI 里，比如要让机器人知道一个抽屉可以打开，物理级别的拆分，对于让模型理解世界上每一个物件是怎么构造的，有着更加深远的意义。</p>
-<p style="text-align: left;">第三是刚刚提到的 3D 编辑能力。在生成的模型上直接画一个简单的框，就可以对框里的部分做局部编辑。比如我刚刚想把手从向上改成向下，框出来之后，它不会对原有模型其他部分做任何改变，只改变框出来的部分。这不仅让生成的模型有了局部修改的能力，还让已有的模型二次加工变得更加简单，盘活了数量级更大的模型数据库的使用方法。</p>
-<p style="text-align: left;">我们在最新一代的 Rodin Gen-2.5 中，又大幅提升了 3D 生成的可控性。我们首次在 3D 生成领域引入思考深度的架构，用户可以通过选择思考深度，在 4 到 80 秒之间平衡生成速度和几何精度。它也是第一次把 3D 生成的几何质量上限提高到 1000 万面以上，第一次把 3D 生成的材质质量上限提到 12K，目前还没有其他任何 3D 模型可以超越。</p>
-<p style="text-align: left;">大概两周前，我们发布了最新的绑定功能 Hyper3D Rigging，不仅能对人、飞禽走兽等进行智能绑定，在蜘蛛等多足、异形这种「绑定难题」上，也有较好的表现。</p>
-<p style="text-align: left;">同时，Hyper3D Rigging 还支持自然语言、手动的自定义修改。比如我觉得这个尾巴绑定的效果不够好，想让它多一节骨骼，直接打字告诉它「我要在这边用更多的骨骼来控制」就可以。</p>
-<p style="text-align: left;">随着绑定一起上线的，还有我们最新的智能低模功能 Hyper3D Low-Poly。刚刚说过，我们突破了上限，可以让模型生成超过一千万面的有效细节。 <span style="font-weight: bold;">往上突破上限是 3D 生成非常重要的方向，往下压低模型面数以适配不同的真实应用场景，是 3D 生成另一个非常重要的方向。 </span>在真正的游戏、动画等使用场景中，一个数百万面甚至千万面的模型很难直接使用，往往需要艺术家对高模重新拓扑减面，让它以更好的性能在渲染引擎里渲染。</p>
-<p style="text-align: left;">在这个过程里，原来的 3D 生成模型没有办法做到非常高质量、快速的低面拓扑。Hyper3D Low-Poly 首次实现了法线烘焙级的高低模一致性。我们的拓扑算法以原始高模为依据，在减面的同时，始终约束低模贴合高模的空间位置、整体轮廓与局部形体特征，将高低模之间的几何偏差控制在法线烘焙所需的精度之内，省去了人工高低模匹配与前处理。</p>
-<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/87/4b/874bd7a6156b6a789b0a8a6166e0758b.png?imageView2/2/w/800/format/webp" height="720" /></p>
-<p style="text-align: left;"><span style="color: #bbbfc4;">吴迪介绍最新上线的智能绑定功能 Hyper3D Rigging｜图片来源：极客公园</span></p>
-<p>&nbsp;</p>
-<h1 style="text-align: center;"><span style="font-weight: bold; font-style: italic; color: #9ebbfe;">03 </span></h1>
-<p style="text-align: center;"><span style="font-weight: bold;">原生 3D，从单个物体到完整场景 </span></p>
-<p>&nbsp;</p>
-<p style="text-align: left;">为什么是 Hyper3D 做到了「Production-Ready」？非常重要的原因是我们这几年在 3D 生成技术领域的积累。</p>
-<p style="text-align: left;">在过去七到八年里，我们一直在 3D 建模、图形学与生成式 AI 领域深耕。我们是全球首个提出 原生 3D 生成基础框架的团队，相关的学术工作 CLAY 和另一篇 3D 生成相关论文 DressCode 获得了当年国际图形学顶会 SIGGRAPH 的最佳论文提名，这也是中国团队首次在 SIGGRAPH 上有两篇论文同届入选。</p>
-<p style="text-align: left;">在 3D 生成行业的早期探索中，原来大家做 3D 模型的思路基本上都是 2D 升维。要生成一个 3D 模型，先生成多视角的 2D 图片，再把它变成 3D 模型。 <span style="font-weight: bold;">这样的方法有一个明显的上限 </span>：即使用 3D 扫描设备拍摄 40 到 100 张照片，再接入重建算法生成资产，其质量和精度也达不到实际应用场景的要求，而「2D 升维」路线生成质量的上限不会超过这个水平。</p>
-<p style="text-align: left;">非常重要的原因是， <span style="font-weight: bold;">在数据采集过程中，先把数据降维成 2D，再升维的时候一定会有信息丢失 </span>。所以我们首次提出了 3D 原生的框架，跳过 2D 的中间态，实现了 3D 数据训练、 3D 直接生成。直观的效果是，Hyper3D Rodin Gen-1 在发布之初就以代差优势领先市面上所有 3D 生成的工作和其他的产品。</p>
-<p style="text-align: left;">同时，我们也不断地在学术前沿取得新的 SOTA。2025 年，基于对 3D 场景生成能力的探索，我们的研究成果 CAST 拿到了 SIGGRAPH 2025 的最佳论文。当年获得最佳论文的商业化团队，除了我们之外，只有谷歌和 Meta，这是非常令人骄傲的学术成果。</p>
-<p style="text-align: left;">这项工作首次把 3D 生成从单个物体拓展到了整个场景。原来 3D 生成都是一张照片生成一个物体，现在上传一张复杂场景的图，就可以把场景中的每一个资产单独生成出来。而且还能生成资产和资产之间的物理属性、力学关系。所以它不仅能够生成游戏关卡和室内设计，还可以用于机器人的模拟仿真训练和评估，也可以为视频生成提供更加可控的 3D 场景。</p>
-<p style="text-align: left;">正是这些学术成果，让 3D 生成成为中国为数不多的、领先美国的技术方向。</p>
-<p>&nbsp;</p>
-<h1 style="text-align: center;"><span style="font-weight: bold; font-style: italic; color: #9ebbfe;">04 </span></h1>
-<p style="text-align: center;"><span style="font-weight: bold;">不仅要 Production-Ready，</span></p>
-<p style="text-align: center;"><span style="font-weight: bold;">也要 Agent-Ready </span></p>
-<p>&nbsp;</p>
-<p style="text-align: left;">3D 生成发展的这几年里，其生成结果正在变得越来越可用。现在要往前更迈一步， <span style="font-weight: bold;">因为使用 3D 生成的主体，不仅包含了人类，还有涌来的 Agent。 </span>所以我们希望 3D 生成模型不仅能够达到刚刚说的 Production-Ready，接入各种使用场景，更能做到 Agent-Ready，让更多的 Agent 在工作流里用上它、用好它。所以我们在非常短的时间内完成了 对 Hyper3D 的 Agent 化改造。</p>
-<p style="text-align: left;">首先，专业的 3D 功能都可以用自然语言指令控制。编辑只需要一句话就可以完成；拆件也一样，比如我希望把车轮和车子拆开，说一句就行。这些能力都慢慢内化到了产品里。</p>
-<p style="text-align: left;">同时，Hyper3D 也在 Agent 的加持下，从游戏、影视等行业的创意生成，往更加长远的工业级模型生成迈了一步。Agentic Mode 兼具 Hyper3D 的专业 3D 生成能力和 LLM 多模态上下文分析能力，可运用于工业设计场景。</p>
-<p style="text-align: left;">在 GPT-6 Astra 和 Claude Fable 5 出来以后，有一个非常重要的讨论是： <span style="font-weight: bold;">3D 生成模型还有没有必要存在？ </span>但我们发现，大语言模型直接构造 3D 的能力仍然有限，从生成质量、效率和成本角度来看，大语言模型与 3D 生成模型的合作是目前完成 3D 任务的最优路径，这种协同也为 3D 生成打开了更广阔的市场。</p>
-<p style="text-align: left;">正是我们对 3D 生成产品的 Agent 化改造，让它能更好地和 Agent 协作，完成更长的、和 3D 相关的任务。</p>
-<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/02/93/0293fd90e46814ab55436c00e49ee960.png?imageView2/2/w/800/format/webp" height="720" /></p>
-<p style="text-align: left;"><span style="color: #bbbfc4;">吴迪介绍，AI 3D 下半场，3D 生成需要做到「Agent-Ready」｜图片来源：极客公园</span></p>
-<p style="text-align: left;">同时，我们也会在这个月发布专业的 3D agent 产品 Hyper3D Agent，将我们的自研 3D 生成、一系列后续编辑能力和对游戏、动画、3D 打印等应用场景的积累经验集成到了该产品中。用户只需要上传一句语言描述或者一张图片，Hyper3D Agent 都会基于对 3D 能力和创作流程的理解，自动编排创作流程、调用相关能力，让每一项 3D 创作任务都达到更理想的完成效果，作品还可以直接进行发布。</p>
-<p style="text-align: left;">比如只上传一张摩托车的三视图，我输入提示词「要把轮子和车身分开来，再制作一个可以让轮子滚动展示的网页」，它就会一路跟进，使用 Hyper3D Rodin 的生成能力和 BANG 的拆件能力，快速完成整个任务。</p>
-<p style="text-align: left;">如果我想以摩托车为主题做一款计时赛游戏，就得设计玩法、准备赛车跑道、道具、不同车辆等模型。Hyper3D Agent 可以搭建赛道，生成所需模型，编写加速、转向和计时逻辑。我可以先跑一圈，边玩边改，再把游戏发布出去，让朋友来挑战我的成绩。</p>
-<p style="text-align: left;">创作者还可以把自己的工作方法做成一款 3D 工具。比如，你是一个 3D 打印爱好者，想方便自己手动给模型分件，并在切面上添加连接件。你可以让 Hyper3D Agent 按这套流程做一个小工具，下次无论想打印什么模型，都能用。把工具发布出去，其他人也能用上你创造的这套小工作流。</p>
-<p style="text-align: left;">让 Agent 用好专业的 3D 工具，是为了让更多人能用 3D 进行创作。我们希望 3D 生成在未来能够更好地解放大家的创作能力、解放物理 AI 对这个世界的认知，让 3D 生成更好地帮助各位创作出属于自己的作品。</p>
-<p style="text-align: left;"><span style="color: #bbbfc4;">*头图来源：极客公园</span></p>
-<p style="text-align: left;"><span style="color: #bbbfc4;">本文为极客公园原创文章，转载请联系极客君微信 geekparkGO</span></p>]]></description>
 </item>
 </channel>
 </rss>
