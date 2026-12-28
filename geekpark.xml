@@ -6,8 +6,304 @@
 <atom:link href="https://dafei-python.github.io/sspai-weekly/geekpark.xml" rel="self" type="application/rss+xml"/>
 <description>极客公园（全文，图片为 800px webp 缩略图）</description>
 <language>zh-CN</language>
-<lastBuildDate>Mon, 28 Dec 2026 14:51:56 +0800</lastBuildDate>
+<lastBuildDate>Mon, 28 Dec 2026 18:43:24 +0800</lastBuildDate>
 <ttl>60</ttl>
+<item>
+<title><![CDATA[自变量，要给造机器人的同行卖「大脑」了]]></title>
+<link>http://www.geekpark.net/news/376052</link>
+<guid isPermaLink="true">http://www.geekpark.net/news/376052</guid>
+<pubDate>Mon, 28 Dec 2026 18:43:24 +0800</pubDate>
+<description><![CDATA[<div><section><section style="margin-top:0;margin-bottom:0;margin-left:8px;margin-right:8px"><img alt="" src="https://imgslim.geekpark.net/uploads/image/file/55/35/553529c67912f6a5d341ca4f2a0714b9.jpg?imageView2/2/w/800/format/webp" style="width:100%;max-width:100%;vertical-align:bottom;margin:0px;background-color:transparent"/></section><section style="margin:-0.6em 0 2em;padding:25px 0 18px;text-align:justify;line-height:1.8em;letter-spacing:0.3px;color:rgb(255, 255, 255);background-color:rgb(0, 0, 0);margin-left:8px;margin-right:8px;padding-left:18px;padding-right:18px"><span><span>具身智能，开始走大语言模型走过的路。</span></span></section><section style="margin:48px 0;padding:0;margin-left:8px;margin-right:8px"><p style="text-align:left;margin-left:8px;margin-right:8px;margin:0"><strong style="font-weight:bold;line-height:1.5;color:rgb(55, 84, 116);text-align:left"><span>作者｜Li Yuan</span></strong></p><p style="text-align:left;margin-left:8px;margin-right:8px;margin:0"><strong style="font-weight:bold;line-height:1.5;color:rgb(55, 84, 116);text-align:left"><span>编辑｜郑玄</span></strong></p></section><p style="line-height:1.75;margin:0 0 24px 0;margin-left:8px;margin-right:8px"><span><span>今天，如果一家创业公司想做一款 AI 应用，大概不会先去训练一个 GPT。它可以调用现成的大模型 API，把精力花在自己最擅长的产品和业务上。</span></span></p><p style="line-height:1.75;margin:0 0 24px 0;margin-left:8px;margin-right:8px"><span><span>但如果一家创业公司想做一款能够动手干活的机器人，情况就复杂得多。除了设计机械结构、选择电机和传感器，它可能还得组建一支算法团队，采集大量操作数据，训练模型，再反复上机调试。</span></span></p><p style="line-height:1.75;margin:0 0 24px 0;margin-left:8px;margin-right:8px"><span><span>过去两年，越来越多机器人公司开始意识到自己需要一颗聪明的「大脑」。但一个值得讨论的问题是，每家公司都需要自己造一颗吗？</span></span></p><p style="line-height:1.75;margin:0 0 24px 0;margin-left:8px;margin-right:8px"><span><span>今年以来，具身智能行业里，一个颇有意思的变化正在发生。</span></span></p><p style="line-height:1.75;margin:0 0 24px 0;margin-left:8px;margin-right:8px"><span><span>在海外，造了几十年机器人的波士顿动力，开始与 Google DeepMind 合作，探索将 Gemini Robotics 模型应用到 Atlas 身上。在国内，也陆续有具身智能公司尝试将自己的模型能力封装成 API，开放给其他开发者和机器人厂商使用。</span></span></p><p style="line-height:1.75;margin:0 0 24px 0;margin-left:8px;margin-right:8px"><span><span>曾经需要机器人公司投入大量资源自主研发的具身大模型，正在成为一项可以向外采购的能力。</span></span></p><p style="line-height:1.75;margin:0 0 24px 0;margin-left:8px;margin-right:8px"><span><span>12 月 28 日，自变量正式更新旗下服务平台「衍进」，以模型即服务（MaaS）的方式，向机器人厂商、系统集成商、行业客户和开发者开放具身大模型能力。</span></span></p><p style="line-height:1.75;margin:0 0 24px 0;margin-left:8px;margin-right:8px"><span><span>在国内众多具身智能公司中，自变量一直是预训练大模型和全栈自研路线的坚定拥护者，从具身大模型到机器人本体，从数据采集设备到训练、推理系统，它几乎把造一台智能机器人需要的各个环节都自己做了一遍。</span></span></p><p style="line-height:1.75;margin:0 0 24px 0;margin-left:8px;margin-right:8px"><span><span>如今，它开始把这些年积累下来的能力，打包提供给自己的同行。机器人厂商可以选择自变量的模型，适配自己的硬件，最终将这颗「大脑」装进自己的产品里，卖给自己的客户。</span></span></p><p style="line-height:1.75;margin:0 0 24px 0;margin-left:8px;margin-right:8px"><span><strong style="color:rgb(0, 0, 0);letter-spacing:0.5px;line-height:1.75"><span>一家过去什么都要自己做的机器人公司，正在尝试让更多机器人公司，不必什么都自己做。</span></strong></span></p><p style="line-height:1.75;margin:0 0 24px 0;margin-left:8px;margin-right:8px"><span><span>如果说过去几年，大模型 API 的普及催生了一大批 AI 应用公司，那么，当具身大模型也可以被直接采购和调用，机器人行业会不会迎来类似的变化？</span></span></p><section style="margin-top:54px;margin-bottom:0;padding-bottom:0;text-align:center"><section style="padding-bottom:0;text-align:center;margin:0;padding:0"><section style="width:auto;vertical-align:top;height:auto;margin-bottom:0;padding-bottom:0"><section><section style="line-height:1;letter-spacing:0px;color:rgb(45, 113, 214)"><p style="margin-left:8px;margin-right:8px"><span><em><strong><span>01</span></strong></em></span></p></section></section><section style="margin-top:-10px"><section style="width:44.9531px;height:10px;vertical-align:top;background-color:rgb(254, 226, 0);margin-left:8px;margin-right:8px"></section></section></section></section><p style="margin-bottom:54px;margin-top:0;color:rgba(0, 0, 0, 0.9);letter-spacing:0.578px;text-align:center;margin-left:8px;margin-right:8px;padding-top:0;padding-bottom:0"><span><strong style="letter-spacing:1px"><span style="color:rgba(0, 0, 0, 0.9)"><strong style="letter-spacing:0.578px;color:rgba(0, 0, 0, 0.9)"><span>给机器人选一颗现成的「大脑」</span></strong></span></strong></span></p></section><p style="line-height:1.75;margin:0 0 24px 0;margin-left:8px;margin-right:8px"><span><span>对于关注自变量的开发者来说，调用它的具身大模型，其实已经不是什么新鲜事了。</span></span></p><p style="line-height:1.75;margin:0 0 24px 0;margin-left:8px;margin-right:8px"><span><span>一个多月前，自变量就已经开放了自己的具身模型接口 WALL-API-1.0。但从调用一个模型，让眼前的机器人动起来，到把这个模型装进自己生产的几百台机器人里，交付给不同的客户，中间还有相当长的一段距离。</span></span></p><p style="line-height:1.75;margin:0 0 24px 0;margin-left:8px;margin-right:8px"><span><strong style="color:rgb(0, 0, 0);letter-spacing:0.5px;line-height:1.75"><span>这一次，自变量想做的，是把这段路也打通。</span></strong></span></p><p style="line-height:1.75;margin:0 0 24px 0;margin-left:8px;margin-right:8px"><span><span>此次更新的「衍进」平台推出了个人版和商用版两套 MaaS（Model as a Service，模型即服务）产品。前者面向个人开发者、高校科研团队和初创企业，后者则面向机器人本体厂商、系统集成商和行业客户。</span></span></p><section style="margin-left:8px;margin-right:8px;margin-top:0;margin-bottom:25px"><img alt="" src="https://imgslim.geekpark.net/uploads/image/file/98/1e/981eae5a83cce897df04f6dd497e6668.jpg?imageView2/2/w/800/format/webp" style="vertical-align:bottom;width:100%;background-color:transparent"/></section><p style="line-height:1.75;margin:0 0 24px 0;margin-left:8px;margin-right:8px"><span><span>具体能做些什么？我们不妨看看一款机器人产品是怎么被开发出来的。</span></span></p><p style="line-height:1.75;margin:0 0 24px 0;margin-left:8px;margin-right:8px"><span><span>假设一家做工业机械臂的公司，接到了物流企业的一项需求。传送带上的快递包裹，有些面单朝上，有些面单朝下。客户希望它开发一款机器人，把面单朝下的包裹翻过来，方便下一道工序的设备扫码。</span></span></p><p style="line-height:1.75;margin:0 0 24px 0;margin-left:8px;margin-right:8px"><span><span>这家公司已经有了成熟的机械臂产品，也熟悉物流客户的生产流程。现在，它想知道，自变量的具身大模型能不能帮它把这件事做成。</span></span></p><p style="line-height:1.75;margin:0 0 24px 0;margin-left:8px;margin-right:8px"><span><span>第一步，可以先拿一台样机试一试。</span></span></p><p style="line-height:1.75;margin:0 0 24px 0;margin-left:8px;margin-right:8px"><span><span>在自变量公开的开发文档里，极客公园发现，除了自家的量子系列机器人，自变量最新一代具身基础模型 WALL-OSS-1.0 支持的硬件名单里，已经出现了松灵的 PiPER、Franka 单臂机器人以及 YAM 双臂机器人。</span></span></p><p style="line-height:1.75;margin:0 0 24px 0;margin-left:8px;margin-right:8px"><span><span>对于已经支持的机型，开发团队无需在本地部署完整的模型。通过 API，将摄像头拍到的包裹画面、机械臂当前的状态以及需要执行的指令发送到云端，模型就能生成相应的动作指令，驱动机械臂尝试抓取、翻转包裹。</span></span></p><p style="line-height:1.75;margin:0 0 24px 0;margin-left:8px;margin-right:8px"><span><span>碰到更复杂的工作流程，开发者还可以借助自变量此前开源的机器人智能体框架 XR Harness，接入 GPT 等通用大模型，由它们负责理解需求、拆解任务，再调用具身模型完成具体操作。</span></span></p><p style="line-height:1.75;margin:0 0 24px 0;margin-left:8px;margin-right:8px"><span><span>第一轮测试下来，工程师或许会发现，机器人已经能够熟练地翻转纸箱，但碰到装着衣服的快递软袋，却总是在翻到一半的时候，让袋子从夹爪里滑出去。</span></span></p><p style="line-height:1.75;margin:0 0 24px 0;margin-left:8px;margin-right:8px"><span><span>接下来，就可以有针对性地对模型进行微调了。</span></span></p><p style="line-height:1.75;margin:0 0 24px 0;margin-left:8px;margin-right:8px"><span><span>工程师可以专门采集一批如何捏住软袋边缘、如何翻转的操作示范，上传到「衍进」MaaS 服务平台。平台支持开发者注册自己的机器人构型、上传数据集、发起训练任务，并随时查看训练进度。训练完成后，开发者可以选择新的模型版本进行部署，回到同一台机器人上，比较微调前后的表现。</span></span></p><p style="line-height:1.75;margin:0 0 24px 0;margin-left:8px;margin-right:8px"><span><strong style="color:rgb(0, 0, 0);letter-spacing:0.5px;line-height:1.75"><span>过去，开发一项新的机器人技能，团队可能得从采集数据开始。如今，它可以先看看模型已经学会了多少，再把时间花在剩下的难题上。</span></strong></span></p><p style="line-height:1.75;margin:0 0 24px 0;margin-left:8px;margin-right:8px"><span><span>到这一步，借助「衍进」MaaS 服务个人版提供的工具，一名开发者就可以自主完成。</span></span></p><p style="line-height:1.75;margin:0 0 24px 0;margin-left:8px;margin-right:8px"><span><span>而如果这家机械臂厂商觉得测试效果不错，打算正式推出一款分拣机器人，接下来还有一件更省事的事情——它可以直接把自变量的模型团队请进自己的研发项目里。</span></span></p><p style="line-height:1.75;margin:0 0 24px 0;margin-left:8px;margin-right:8px"><span><span>这也是此次自变量推出的商用版 MaaS 提供的一项重要服务。</span></span></p><p style="line-height:1.75;margin:0 0 24px 0;margin-left:8px;margin-right:8px"><span><span>厂商提供自己的机器人和开发接口，物流客户提出具体的作业要求，包括每小时要处理多少件包裹、翻面成功率要达到多少。至于选用哪个模型、需要补充哪些数据、怎样让模型在这台机器人上跑起来，则有自变量的团队参与解决。</span></span></p><p style="line-height:1.75;margin:0 0 24px 0;margin-left:8px;margin-right:8px"><span><span>甚至连算力怎么配置，厂商也有多种选择。可以把模型直接部署在机器人身上，也可以让工厂里的多台机器人共用现场的计算设备。如果客户不希望生产数据离开厂区，模型的训练和推理都可以在本地完成。</span></span></p><p style="line-height:1.75;margin:0 0 24px 0;margin-left:8px;margin-right:8px"><span><span>完成真机验证、达到客户的验收标准并获得相应的商业授权后，厂商就可以将模型部署在自己的分拣机器人上，随整机一起交付给客户。以后客户想再增加一道工序，还可以在原有的机器人上继续开发新的技能。</span></span></p><p style="line-height:1.75;margin:0 0 24px 0;margin-left:8px;margin-right:8px"><span><strong style="color:rgb(0, 0, 0);letter-spacing:0.5px;line-height:1.75"><span>从最初在云端调用一次模型，到最终拥有一款搭载具身大模型、可以对外销售的机器人产品，这家机械臂厂商全程都不需要自己从头训练一个具身大模型。</span></strong></span></p><p style="line-height:1.75;margin:0 0 24px 0;margin-left:8px;margin-right:8px"><span><span>而为了让同行省下这些功夫，自变量自己倒是花了不少功夫。</span></span></p><section style="margin-top:54px;margin-bottom:0;padding-bottom:0;text-align:center"><section style="padding-bottom:0;text-align:center;margin:0;padding:0"><section style="width:auto;vertical-align:top;height:auto;margin-bottom:0;padding-bottom:0"><section><section style="line-height:1;letter-spacing:0px;color:rgb(45, 113, 214)"><p style="margin-left:8px;margin-right:8px"><span><em><strong><span>02</span></strong></em></span></p></section></section><section style="margin-top:-10px"><section style="width:44.9531px;height:10px;vertical-align:top;background-color:rgb(254, 226, 0);margin-left:8px;margin-right:8px"></section></section></section></section><p style="margin:0px 8px 8px;color:rgba(0, 0, 0, 0.9);letter-spacing:0.578px;text-align:center;padding-top:0px;padding-bottom:0px"><span><strong style="letter-spacing:1px"><span style="color:rgba(0, 0, 0, 0.9)"><strong style="letter-spacing:0.578px;color:rgba(0, 0, 0, 0.9)"><span>自变量过去为自己解决的问题，</span></strong></span></strong></span></p><p style="margin-bottom:54px;margin-top:0;color:rgba(0, 0, 0, 0.9);letter-spacing:0.578px;text-align:center;margin-left:8px;margin-right:8px;padding-top:0;padding-bottom:0"><span><strong style="letter-spacing:1px"><span style="color:rgba(0, 0, 0, 0.9)"><strong style="letter-spacing:0.578px;color:rgba(0, 0, 0, 0.9)"><span>现在可以帮同行解决了</span></strong></span></strong></span></p></section><p style="line-height:1.75;margin:0 0 24px 0;margin-left:8px;margin-right:8px"><span><span>过去几年，自变量在具身智能行业里，算得上是一家什么都愿意自己动手做的公司。</span></span></p><p style="line-height:1.75;margin:0 0 24px 0;margin-left:8px;margin-right:8px"><span><span>从进入普通家庭做家务的量子 2 号，到在物流产线上分拣快递的双臂机器人，再到前不久发布、面向酒店和康养等场景的服务机器人椰仔，自变量自己发布的三款形态和用途各不相同的机器人，已经在背后共享同样的模型。</span></span></p><p style="line-height:1.75;margin:0 0 24px 0;margin-left:8px;margin-right:8px"><span><span>为了让同一个模型适应不同的身体，自变量过去几年在模型、数据和技术基础设施上做的投入，如今恰好成了它向同行提供服务的底气。</span></span></p><p style="line-height:1.75;margin:0 0 24px 0;margin-left:8px;margin-right:8px"><span><strong style="color:rgb(0, 0, 0);letter-spacing:0.5px;line-height:1.75"><span>首先，别的公司接入自变量的模型时，已经有相当多的本领可以直接拿来用了。</span></strong></span></p><p style="line-height:1.75;margin:0 0 24px 0;margin-left:8px;margin-right:8px"><span><span>自变量合伙人兼算法负责人甘如饴此前表示，2024 年初，团队自己教机器人叠衣服，可能要采集几千条数据。而在之前的具身智能黑客松上，选手调用 WALL-OSS-1.0 的操作 API，一句简单的提示就能让机器人把衣服叠得相当不错。在自变量公布的开放式真机评测中，面对 312 个不同任务，WALL-OSS-1.0 的零样本成功率已经达到 55.1%。</span></span></p><p style="line-height:1.75;margin:0 0 24px 0;margin-left:8px;margin-right:8px"><span><span>即便是对效率和稳定性要求更高的工业客户，也能从中获益。以物流分拣为例，据自变量公布的对照测试，未经预训练的策略需要超过 1000 小时的任务数据才能达到可用水平，而在 WALL-OSS-1.0 的基础上微调，只需要约 10 小时。</span></span></p><p style="line-height:1.75;margin:0 0 24px 0;margin-left:8px;margin-right:8px"><span><strong style="color:rgb(0, 0, 0);letter-spacing:0.5px;line-height:1.75"><span>其次，对于模型还不擅长的工作，自变量也已经摸索出了一套让机器人更快学会的办法。</span></strong></span></p><p style="line-height:1.75;margin:0px 8px 24px"><span><span>为了给自己的模型采集足够丰富的训练数据，自变量专门研发了 QUANXTA Zero 系列无本体数据采集设备。如今，借助其中的 QUANXTA Zero-G1，物流工人手持一对夹爪，就可以在工位上演示如何捏住软袋边缘、翻出面单，无需专门占用一台双臂机器人。</span></span></p><p style="line-height:1.75;margin:0 0 24px 0;margin-left:8px;margin-right:8px"><span><span>数据采回来之后，自研的动作分词器 X-Tokenizer 可以将不同设备记录的动作转换成统一的序列，供模型学习。模型训练完成后，真机评测框架 ManipArena 又能帮助工程师定位机器人究竟在哪一步出了问题。一个包裹没能成功翻面，是最初就没抓稳，还是翻转幅度不够，决定了下一轮需要补充什么样的数据。</span></span></p><section style="margin-left:8px;margin-right:8px;margin-top:0;margin-bottom:25px"><img alt="" src="https://imgslim.geekpark.net/uploads/image/file/67/34/6734ab592f1b69472219a78b39aded5a.jpg?imageView2/2/w/800/format/webp" style="vertical-align:bottom;width:100%;background-color:transparent"/></section><p style="line-height:1.75;margin:0 0 24px 0;margin-left:8px;margin-right:8px"><span><strong style="color:rgb(0, 0, 0);letter-spacing:0.5px;line-height:1.75"><span>最后，连机器人正式上岗之后的算力成本，自变量也提前替客户考虑过了。</span></strong></span></p><p style="line-height:1.75;margin:0 0 24px 0;margin-left:8px;margin-right:8px"><span><span>过去，为了让自家的机器人在生产线上跑得更快，自变量研发了一套专门面向机器人的推理系统 XInfer。通过协调多台机器人的计算请求，让它们可以共享算力资源。</span></span></p><p style="line-height:1.75;margin:0 0 24px 0;margin-left:8px;margin-right:8px"><span><span>根据自变量公布的技术报告，在一项面向真实生产部署场景的评测中，借助 XInfer，轻量化模型 WALL-OSS-1.0-Nano 可以在单张 Blackwell 架构的消费级 GPU 上，同时为 18 台机器人提供推理支持。对于一家准备部署几十台、上百台机器人的工厂来说，一张计算卡能多带几台机器人，最终都会体现在采购和运营成本上。</span></span></p><p style="line-height:1.75;margin:0 0 24px 0;margin-left:8px;margin-right:8px"><span><strong style="color:rgb(0, 0, 0);letter-spacing:0.5px;line-height:1.75"><span>模型越通用，客户需要重复训练的内容就越少。技术基础设施越完善，客户需要自己搭建的东西也就越少。</span></strong></span></p><p style="line-height:1.75;margin:0 0 24px 0;margin-left:8px;margin-right:8px"><span><span>这恰恰是自变量过去几年坚持全栈自研，带来的一项额外收获。</span></span></p><p style="line-height:1.75;margin:0 0 24px 0;margin-left:8px;margin-right:8px"><span><span>最初，为了解决自己造机器人时遇到的种种问题，自变量从数据采集设备、模型训练工具，一路做到了真机评测和推理部署。今天，这些问题同样摆在大量想给自己的产品装上具身大模型的机器人厂商面前。</span></span></p><p style="line-height:1.75;margin:0 0 24px 0;margin-left:8px;margin-right:8px"><span><span>而随着「衍进」的开放，自变量过去为自己造的这套工具，以及用这些工具训练出来的模型，都有了更大的用武之地。</span></span></p><section style="margin-top:54px;margin-bottom:0;padding-bottom:0;text-align:center"><section style="padding-bottom:0;text-align:center;margin:0;padding:0"><section style="width:auto;vertical-align:top;height:auto;margin-bottom:0;padding-bottom:0"><section><section style="line-height:1;letter-spacing:0px;color:rgb(45, 113, 214)"><p style="margin-left:8px;margin-right:8px"><span><em><strong><span>03</span></strong></em></span></p></section></section><section style="margin-top:-10px"><section style="width:44.9531px;height:10px;vertical-align:top;background-color:rgb(254, 226, 0);margin-left:8px;margin-right:8px"></section></section></section></section><p style="margin:0px 8px 8px;color:rgba(0, 0, 0, 0.9);letter-spacing:0.578px;text-align:center;padding-top:0px;padding-bottom:0px"><span><strong style="letter-spacing:1px"><span style="color:rgba(0, 0, 0, 0.9)"><strong style="letter-spacing:0.578px;color:rgba(0, 0, 0, 0.9)"><span>最通用的模型，</span></strong></span></strong></span></p><p style="margin-bottom:54px;margin-top:0;color:rgba(0, 0, 0, 0.9);letter-spacing:0.578px;text-align:center;margin-left:8px;margin-right:8px;padding-top:0;padding-bottom:0"><span><strong style="letter-spacing:1px"><span style="color:rgba(0, 0, 0, 0.9)"><strong style="letter-spacing:0.578px;color:rgba(0, 0, 0, 0.9)"><span>可能造出更多专用机器人</span></strong></span></strong></span></p></section><p style="line-height:1.75;margin:0 0 24px 0;margin-left:8px;margin-right:8px"><span><span>那么，今天给一台机器人采购一颗现成的「大脑」，究竟要花多少钱？</span></span></p><p style="line-height:1.75;margin:0 0 24px 0;margin-left:8px;margin-right:8px"><span><span>在自变量的官网上，具身智能已经有了一张明码标价的价目表。</span></span></p><p style="line-height:1.75;margin:0 0 24px 0;margin-left:8px;margin-right:8px"><span><span>以 WALL-OSS-1.0 为例，每百万输入 Token 收费 0.69 元，每百万输出 Token 收费 3.48 元。按照官方给出的计费示例，一次输入 20000 个 Token、输出 500 个 Token 的模型调用，花费约一分半钱。如果想用自己的数据对模型进行微调，每个训练步收费 2.31 元，跑上 1000 步，花费 2310 元。</span></span></p><p style="line-height:1.75;margin:0 0 24px 0;margin-left:8px;margin-right:8px"><span><span>在网络顺畅情况下，按单次串行连续调用计算，1 小时消耗费用约为 1.60 元（最终以实际调用结果为准）。以执行任务场景举例，如执行一次「把水果放到篮子里」消耗费用约为 0.0353 元（最终以实际调用结果为准）。</span></span></p><p style="line-height:1.75;margin:0 0 24px 0;margin-left:8px;margin-right:8px"><span><span>当然，这个价格还要根据实际情况发生变化，但这张价目表本身，就意味着机器人行业里，一件颇有意思的事情正在发生。</span></span></p><p style="line-height:1.75;margin:0 0 24px 0;margin-left:8px;margin-right:8px"><span><strong style="color:rgb(0, 0, 0);letter-spacing:0.5px;line-height:1.75"><span>过去，机器人厂商可以很容易地算出一条机械臂、一套夹爪、一颗芯片的采购成本。如今，机器人的智能也开始有了一个可以单独计算的价格。</span></strong></span></p><p style="line-height:1.75;margin:0 0 24px 0;margin-left:8px;margin-right:8px"><span><span>这对于中国机器人产业而言，尤其值得关注。</span></span></p><p style="line-height:1.75;margin:0 0 24px 0;margin-left:8px;margin-right:8px"><span><span>中国有大量深耕细分行业多年的自动化企业。它们知道服装厂里哪些工序还得靠工人手上的功夫，也知道物流仓库里哪些包裹最让现有的自动化设备头疼。它们手里有客户、有成熟的硬件研发团队，唯独未必有足够的资源，自己训练一个具身大模型。</span></span></p><p style="line-height:1.75;margin:0 0 24px 0;margin-left:8px;margin-right:8px"><span><span>当这些企业可以直接采购模型，甚至按照自己的业务需求进行微调，过去一些市场规模有限、很难支撑一支大模型团队长期投入的细分需求，也有机会被开发成独立的机器人产品。</span></span></p><p style="line-height:1.75;margin:0 0 24px 0;margin-left:8px;margin-right:8px"><span><span>而这种变化，甚至可能影响一台机器人最初是怎么被设计出来的。</span></span></p><p style="line-height:1.75;margin:0 0 24px 0;margin-left:8px;margin-right:8px"><span><span>还记得前面那件总是从夹爪里滑落的快递软袋吗？</span></span></p><p style="line-height:1.75;margin:0 0 24px 0;margin-left:8px;margin-right:8px"><span><span>如果在硬件定型之前，厂商就能拿着样机接入模型进行测试，工程师便有机会更早地弄清楚，究竟是相机的位置不合适，还是夹爪的摩擦力不够，又或者，只需要给模型补充一些操作示范，现有的硬件就足以胜任这项工作。</span></span></p><p style="line-height:1.75;margin:0 0 24px 0;margin-left:8px;margin-right:8px"><span><strong style="color:rgb(0, 0, 0);letter-spacing:0.5px;line-height:1.75"><span>未来，一家机器人公司在给新产品选电机、选传感器的时候，可能还得选一选模型。</span></strong></span></p><p style="line-height:1.75;margin:0 0 24px 0;margin-left:8px;margin-right:8px"><span><span>就在几天前，自变量发布新一代通用服务机器人椰仔时，极客公园曾经讨论过这家公司一个颇有意思的产品研发思路，从模型已经具备的能力出发，反过来定义一台机器人的硬件。</span></span></p><p style="line-height:1.75;margin:0 0 24px 0;margin-left:8px;margin-right:8px"><span><span>如今，自变量正在把这套研发方式开放给自己的同行。</span></span></p><p style="line-height:1.75;margin:0 0 24px 0;margin-left:8px;margin-right:8px"><span><span>回头看，这家公司最近一个多月的几次发布，也能看出一条越来越清晰的商业化路径。</span></span></p><p style="line-height:1.75;margin:0 0 24px 0;margin-left:8px;margin-right:8px"><span><span>11 月，自变量发布 WALL-OSS-1.0，开放模型 API，让开发者可以直接调用机器人已经掌握的操作本领。随后，通过一场具身智能黑客松，它向外界展示了开发者能够在这个模型上创造出多少新鲜的应用。</span></span></p><p style="line-height:1.75;margin:0 0 24px 0;margin-left:8px;margin-right:8px"><span><span>到了 12 月，自变量又接连发布了椰仔和「衍进」MaaS 服务。同一套围绕通用具身大模型建立起来的研发体系，开始支撑两门不同的生意。</span></span></p><p style="line-height:1.75;margin:0 0 24px 0;margin-left:8px;margin-right:8px"><span><span>一门是自己造机器人，把模型的能力变成一款款整机产品，直接服务行业客户。另一门则是帮助别人造机器人，通过模型授权、适配和后续的技能开发，参与更多机器人公司的产品迭代。</span></span></p><p style="line-height:1.75;margin:0 0 24px 0;margin-left:8px;margin-right:8px"><span><span>未来，即使有些行业，自变量从未专门为它研发过一款机器人，也有可能通过合作伙伴的产品进入其中。甚至很可能，在一家服装厂、一座仓库或者一间便利店里工作的机器人，外壳上印着不同公司的 Logo，里面负责指挥它们干活的，却是同一家公司的模型。</span></span></p><p style="line-height:1.75;margin:0 0 24px 0;margin-left:8px;margin-right:8px"><span><strong style="color:rgb(0, 0, 0);letter-spacing:0.5px;line-height:1.75"><span>从自己造出更多种机器人，到让更多公司造出好用的机器人。自变量正在争取一个新的产业位置——中国机器人产业的具身大模型供应商。</span></strong></span></p><section style="margin-top:32px;padding:12px 0;text-align:left;margin-left:8px;margin-right:8px"><p style="color:#888;margin:0 0 8px 0;text-align:left"><span>*头图来源：自变量</span></p><p style="text-align:left;color:#888;margin:0"><span>本文为极客公园原创文章，转载请联系极客君微信 geekparkGO</span></p></section><section style="margin:24px 0;color:rgba(0, 0, 0, 0.9);letter-spacing:1px;text-align:center"><section style="margin-top:10px;margin-bottom:-40px;color:rgba(0, 0, 0, 0.9);letter-spacing:1px;text-align:center"><section style="width:55px;height:55px;vertical-align:top;background-color:rgb(255, 242, 181)"><span><br/></span></section></section><section style="margin-bottom:20px;color:rgba(0, 0, 0, 0.9);text-align:justify;letter-spacing:1px"><section style="color:rgb(95, 156, 239);line-height:1;letter-spacing:2px"><section style="text-align:center;margin-left:8px;margin-right:8px"><strong><span style="color:rgb(95, 156, 239)"><span>极客一问</span></span></strong></section></section></section><section style="color:rgba(0, 0, 0, 0.9);letter-spacing:1px;text-align:center;margin-left:8px;margin-right:8px;line-height:1.75"><strong><span>给机器人厂商开放具身大模型，</span><span><br/></span><span>会带来哪些产业变化？</span></strong></section></section><section style="margin:24px 8px 16px;text-align:center"></section><section style="text-align:center;margin-left:8px;margin-right:8px"><a href="https://mp.weixin.qq.com/s?__biz=MTMwNDMwODQ0MQ==&amp;mid=2653116488&amp;idx=2&amp;sn=18938311eab6f6d73e1dbbab000047a0&amp;scene=21#wechat_redirect" rel="noreferrer" target="_blank"><span style="width:100%"><img alt="" src="https://imgslim.geekpark.net/uploads/image/file/80/c6/80c636554ed41059425cd9bb9a141ab4.png?imageView2/2/w/800/format/webp" style="width:100%;background-color:transparent"/></span></a></section><section style="margin:0 8px 16px"><img alt="" src="https://imgslim.geekpark.net/uploads/image/file/43/ab/43ab0ccf02586e77095a75312b0d7487.gif?imageView2/2/w/800/format/webp" style="width:100%;max-width:661px;height:auto;margin:0 auto;vertical-align:bottom;background-color:transparent;margin-bottom:0"/></section></section><p></p></div>]]></description>
+</item>
+<item>
+<title><![CDATA[Opus 5.6 和 GPT-6.3 发布后，为什么剪辑师也有了危机感？]]></title>
+<link>http://www.geekpark.net/news/376029</link>
+<guid isPermaLink="true">http://www.geekpark.net/news/376029</guid>
+<pubDate>Mon, 28 Dec 2026 16:08:10 +0800</pubDate>
+<description><![CDATA[<section data-mpa-template="t">
+<section data-pm-slice="3 5 []">
+<section><strong>作者｜Moonshot</strong><strong><br /></strong></section>
+<section><strong>编辑｜郑玄</strong></section>
+<section><strong>&nbsp;</strong></section>
+</section>
+</section>
+<p>今年 12 月，OpenAI 和 Anthropic 在发布新一代大语言模型时，不约而同地用视频制作展示了 AI 的编程能力。</p>
+<p>OpenAI 让 GPT-6.3 Astra 参与制作了自己的发布视频。界面动画用 Python 编写，三维模型在 Blender 里搭建，几乎整支视频都在同一个 Codex 对话里完成。Anthropic 则让 Claude Opus 5.6 从零编写了一套流体模拟器和光照渲染器，用来制作一支 20 秒的商业广告。</p>
+<p>过去两年，从 Sora 到 Seedance，AI 视频行业的技术竞争主要围绕视频生成模型展开。如今，大语言模型既能看懂视频，又能写代码、操作专业软件，已经可以直接参与影视后期制作。</p>
+<p>最近，Flova 推出了一款面向内容团队的桌面端专业 AI 剪辑工作台 Flova Koda，接入了刚刚发布的两大旗舰模型 6.3 Astra 和 Opus 5.6。这款产品我们测试下来，真的可以取代 AE 了。</p>
+<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/e6/31/e631e59053f78b13c62b9c3761fe11b6.png?imageView2/2/w/800/format/webp" /></p>
+<p>诞生于 1993 年的 Adobe After Effects（以下简称 AE），是影视后期行业制作动效和视觉合成的标准工具之一。从影视剧的片头、电视栏目的视觉包装，到商业广告里的产品动画，都能看到 AE 的身影。</p>
+<p>这款软件的学习门槛也相当高。据 Adobe 官方估算，仅达到 AE 中级专业认证所要求的熟练程度，通常就需要约 150 小时的学习和实操。</p>
+<p>如今，Flova Koda 可以让一个从未接触过 AE 的人，也能用自然语言完成专业的剪辑和后期动效制作。</p>
+<p>如果大模型的编程能力可以让创作者绕过专业软件的学习门槛，视频后期行业几十年来积累的技术壁垒，还剩下多少？</p>
+<section data-mpa-action-id="my5ox623c8s" data-pm-slice="0 0 []"></section>
+<section data-mpa-template="t" data-mpa-action-id="my5ox623w1p">
+<section data-mpa-template="t">
+<section>
+<section>
+<section>
+<section>
+<section>
+<p style="text-align: center;">&nbsp;</p>
+<p style="text-align: center;"><em><strong>01<br /></strong></em></p>
+</section>
+</section>
+<section>
+<section></section>
+</section>
+</section>
+</section>
+</section>
+<p style="text-align: center;"><strong>大模型学会写代码，</strong></p>
+<p style="text-align: center;"><strong>为什么会冲击 AE？<br /></strong></p>
+</section>
+</section>
+<p><strong>&nbsp;</strong></p>
+<p>Flova 是一个集成了 Seedance、可灵、Nano Banana 等主流图像和视频生成模型的 AI 视频创作平台。这次推出的 Flova Koda，又为 Flova 补上了专业剪辑和后期制作的能力。</p>
+<p>创作者可以把原片、脚本或者参考视频交给 Flova Koda，用自然语言提出制作需求。Agent 会根据素材内容制定剪辑方案，调用不同的模型和专业工具，在一条可编辑的多轨时间线上完成剪辑和包装。</p>
+<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/63/13/6313ebaebf16cb629a63ef4935a3bade.png?imageView2/2/w/800/format/webp" /></p>
+<p>自动生成字幕、抠像、降噪、变声，大家平时用得比较多的 AI 剪辑功能，Flova Koda 基本都有。</p>
+<p>我把一段剪好的横版视频拖进 Flova Koda，让它改成适合手机观看的竖版，自动识别语音、添加字幕，把值得强调的关键词做成花字，再调下音色。</p>
+<p>其中几项功能，在我常用的剪辑软件里还需要开通会员。Flova Koda 一次就全部处理好了，成片可以直接发布。</p>
+<p>但如果想给视频加上一些更复杂的动效，过去要么自己学 AE，要么就去特效网站找模板。</p>
+<p>Flova Koda 的灵感模块很像早年间的 Final Cut Pro 特效素材网站。片头、转场、字效都可以直接预览，看上哪种效果，告诉 Agent 想拿它做什么就行。</p>
+<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/92/f6/92f6ddce1f15ea56f4e519b3876f997c.png?imageView2/2/w/800/format/webp" /></p>
+<p><strong style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;">Flova Koda 灵感库 内的大量特效可以直接套用、修改｜图源：Flova Koda</strong></p>
+<p>比如，我选了一段图片展示动画，@ Flova Koda「把陈绮贞所有的专辑封面做成这个样式」。</p>
+<p>我没有上传任何图片。Flova Koda 先去查了陈绮贞发行过哪些专辑，根据专辑名称搜集封面，再识别原动画中需要替换的图片，将专辑封面逐一放到对应的位置上，配上专辑名称。</p>
+<section>
+<div id="page-content"><!--S 全屏播放 full_screen_mv-->
+<div id="js_mpvedio_wrapper_wxv_4844838703162392577">
+<div><iframe src="//player.bilibili.com/player.html?isOutside=true&amp;aid=117862828147600&amp;bvid=BV1711ZzoELk&amp;cid=44853887471&amp;p=1" frameborder="no" scrolling="no" allowfullscreen="allowfullscreen"></iframe></div>
+<div>
+<div>
+<div>
+<div data-key="wxv_4844838703162392577">
+<div data-v-bb69f724="">
+<div id="js_mpvedio_1798440837742_600786747103" data-v-34df5c9c="" data-v-bb69f724=""></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!--E 视频播放器--> <!-- S 视频社交--></div>
+<span id="js_mp_video_container_0" data-vw="609" data-vh="342.5625" data-w="1920" data-ratio="1.7777777777777777" data-cover="http%3A%2F%2Fmmbiz.qpic.cn%2Fmmbiz_jpg%2Fz6JAVpoB67Rq4EyIY0ic9NjkliaX7KUaQURWDDO41I5fknhajBV7iaAZzdViaU0pH3JynPSQBmDctGf2QyoAOGgYcpiaJgiarXnzkaehhfZOXK7RE%2F0%3Fwx_fmt%3Djpeg" data-vidtype="2" data-mpvid="wxv_4844838703162392577" data-src="https://mp.weixin.qq.com/mp/readtemplate?t=pages/video_player_tmpl&amp;auto=0&amp;vid=wxv_4844838703162392577"></span></section>
+<p>用陈绮贞的专辑封面制作的动效｜图源：作者自制</p>
+<p>模板是别人提前设计好的。如果我想要的效果没有现成的模板呢？Flova Koda 也可以从零开始做。</p>
+<p>我虚构了一档科技新闻栏目《极客周报》，每期用三四分钟介绍上周最值得关注的几条科技新闻。第一期的口播稿已经写好了，还缺一套栏目包装。</p>
+<p>我先向 Flova Koda 介绍了这档栏目的定位，并且找来了美剧《硅谷》的片头做参考。</p>
+<p>这段片头用一座微缩城市展现了硅谷科技公司的兴衰。我希望借鉴其中 2.5D 的俯视视角，加入更多科技媒体的元素，给《极客周报》设计一个 5 秒左右的开场。</p>
+<section>
+<div id="page-content"><!--S 全屏播放 full_screen_mv-->
+<div id="js_mpvedio_wrapper_wxv_4844839924794654724">
+<p style="text-align: center;"><iframe src="//player.bilibili.com/player.html?isOutside=true&amp;aid=117862878413137&amp;bvid=BV1dm1ZzsEdp&amp;cid=44854218729&amp;p=1" frameborder="no" scrolling="no" allowfullscreen="allowfullscreen"></iframe></p>
+<p><span style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;">参考《硅谷》后，Flova Koda 设计的片头｜图源：作者自制</span></p>
+</div>
+</div>
+</section>
+<p>在影视行业，创作者经常会拿着参考样片和动效师沟通，希望借鉴其中的视觉风格、镜头运动或者某个转场特效。</p>
+<p>现在，同样的需求可以直接提给 Flova Koda。大模型负责分析参考视频，再通过编写代码实现相应的视觉效果。这就是 Code to Video（代码生成视频）。</p>
+<p>以《极客周报》片头用到的 2.5D 效果为例，动效师可以把平面素材分成多个图层，在 AE 里按远近关系排布。虚拟摄影机移动时，各个图层产生视差，观众就能感受到画面的纵深。</p>
+<p>图层的位置、镜头的运动轨迹、动画的速度变化，都可以用代码描述。AE 本身就支持用 JavaScript 表达式控制动画，动效师写几行代码，就能省去手动设置大量关键帧的工作。</p>
+<p><img /></p>
+<section data-mpa-template="t">
+<section>
+<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/78/7c/787cd4689d191f3d11a249e9540ed9b2.png?imageView2/2/w/800/format/webp" /></p>
+<p data-pm-slice="3 2 []"><strong>我在完成项目后，让 Flova Koda 分析和拆解项目过程｜图源：Flova Koda</strong></p>
+</section>
+</section>
+<p>随着 Coding Agent 的成熟，大模型已经能够自主编写、运行代码，甚至直接调用专业软件来完成视频制作。</p>
+<p>在 Flova Koda 里，Code to Video 只是 Agent 制作视频的方式之一。需要配音，Agent 可以调用语音模型；需要生成新的镜头，可以调用 Seedance、可灵等视频模型；需要制作复杂的视觉效果，还可以直接调用创作者电脑上安装的 AE、Blender、C4D 等专业软件。</p>
+<p>此前，剪辑行业很看重的「软件熟练度」，这层技术门槛可能要被 Flova Koda 打破了。</p>
+<p>这两件事并不矛盾。过去，想要独立制作一段专业动效，创作者得先学会操作专业软件。如今，大模型已经可以代替创作者操作这些软件，甚至直接编写代码实现相同的视觉效果。</p>
+<p><strong>AE 依然可以是专业动效的制作工具，但创作者未必还需要成为 AE 的用户。</strong></p>
+<section data-mpa-action-id="my5ozfr5j27" data-pm-slice="0 0 []"></section>
+<section data-mpa-template="t" data-mpa-action-id="my5ozfr5o4w">
+<section data-mpa-template="t">
+<section>
+<section>
+<section>
+<section>
+<section>
+<p style="text-align: center;">&nbsp;</p>
+<p style="text-align: center;"><em><strong>02<br /></strong></em></p>
+</section>
+</section>
+<section>
+<section></section>
+</section>
+</section>
+</section>
+</section>
+<p style="text-align: center;"><strong>给 AI 一份脚本，</strong></p>
+<p style="text-align: center;"><strong>它能做完多少剪辑师的工作？<br /></strong></p>
+</section>
+</section>
+<p><strong>&nbsp;</strong></p>
+<p>Code to Video 解决了 AI 如何制作动效的问题。但在视频后期，决定什么时候使用动效、用什么样的动效来表达内容，同样是剪辑师的专业能力。</p>
+<p>这也是 Flova 将 Flova Koda 定位为专业 AI 剪辑工作台的原因。除了编程能力，Flova Koda 还利用了大模型对画面、声音和文本的理解能力，让 Agent 参与素材筛选、镜头编排和剪辑决策。</p>
+<p>做《极客周报》的口播包装时，我给了 Flova Koda 三张新闻图，让它沿用此前的片头风格，给新闻图片和标题设计一套统一的版式，也就是栏目包装里常说的「包框」。</p>
+<section>
+<div id="page-content"><!--S 全屏播放 full_screen_mv-->
+<div id="js_mpvedio_wrapper_wxv_4844844045900103688">
+<p style="text-align: center;"><iframe src="//player.bilibili.com/player.html?isOutside=true&amp;aid=117862828083608&amp;bvid=BV1o11ZzdEc8&amp;cid=44853887515&amp;p=1" frameborder="no" scrolling="no" allowfullscreen="allowfullscreen"></iframe></p>
+<p><span style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;">三张新闻原图及 Flova Koda 制作的 25 秒样片｜图源：作者自制</span></p>
+</div>
+</div>
+</section>
+<p>和前面给竖版视频添加特效字幕不同，这次我没有提出任何关于花字的要求。Flova Koda 在设计包框的同时，还读懂了三张图片里的新闻内容，提炼出每条新闻的重点，给关键信息配上了相应的特效花字。</p>
+<p>这种对内容的理解能力，让 Flova Koda 有机会独立完成一条视频的剪辑。</p>
+<p>我在原来的项目里补充了一份完整的口播稿，让 Flova Koda 按照已经确定的视觉风格，制作一期《极客周报》。</p>
+<p><strong>这期 4 分钟的栏目样片，只消耗了 1000 积分，而且一次生成就达到了相当高的完成度，几乎不需要再做修改。</strong></p>
+<p>以我平时的剪辑速度，独立制作一期同等规模的节目，至少需要两个工作日。</p>
+<p>这次，Flova Koda 根据脚本里的新闻，直接去 YouTube 和 B 站搜索、下载相关视频，搜集新闻配图，再从中选取适合每段口播的画面，完成了整期节目的剪辑、配音和配乐。</p>
+<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/08/1c/081c4260da7b38974fd7ecec0a365ebf.png?imageView2/2/w/800/format/webp" /></p>
+<p><strong style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;">Flova Koda 的剪辑台也很直观，项目也可以直接输出到其他软件里｜图源：Flova Koda</strong></p>
+<p>通常，我们使用 AI 视频创作工具，需要分别给模型提供图片、视频、音频等参考素材，再通过不同的工作流将它们组合起来。</p>
+<p>但在 Flova Koda 里，哪怕只给 Agent 一份文字脚本，它也能根据内容判断需要哪些素材、去哪里获取，以及如何使用这些素材。此前在同一个项目里确定的视觉风格，也会延续到后续的剪辑和包装中。</p>
+<p>Flova Koda 对后期细节的处理也相当细致。转场和动效都配上了相应的音效，剪辑完成后还会主动审片，甚至给每段引用素材都加上了来源角标。</p>
+<p>Flova Koda 的审片能力，甚至可以用来检查影视剧里的穿帮镜头。</p>
+<p>比如把将《甄嬛传》的片段交给 Flova Koda，让它自行检查画面中是否存在穿帮镜头，并完成修复。</p>
+<section>
+<div id="page-content"><!--S 全屏播放 full_screen_mv-->
+<div id="js_mpvedio_wrapper_wxv_4844846768507060229">
+<div><iframe src="//player.bilibili.com/player.html?isOutside=true&amp;aid=117862844924803&amp;bvid=BV17y1ZztEfv&amp;cid=44854018715&amp;p=1" frameborder="no" scrolling="no" allowfullscreen="allowfullscreen"></iframe></div>
+<div>
+<div>
+<div>
+<div data-key="wxv_4844846768507060229">
+<div data-v-bb69f724="">
+<div id="js_mpvedio_1798440837752_18228852019" data-v-34df5c9c="" data-v-bb69f724=""></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!--E 视频播放器--> <!-- S 视频社交--></div>
+<span id="js_mp_video_container_3" data-vw="609" data-vh="342.5625" data-w="1920" data-ratio="1.7777777777777777" data-cover="http%3A%2F%2Fmmbiz.qpic.cn%2Fsz_mmbiz_jpg%2Fz6JAVpoB67QJPwS4LniaXnapibebicpRibbtmfBD0g4UPPXW3hicLZDgMXibsXdZ4l42TQdwsMLYcibiarBak2UGvHdicnzTHc602cH6A0gmtk1icRicTE%2F0%3Fwx_fmt%3Djpeg" data-vidtype="2" data-mpvid="wxv_4844846768507060229" data-src="https://mp.weixin.qq.com/mp/readtemplate?t=pages/video_player_tmpl&amp;auto=0&amp;vid=wxv_4844846768507060229"></span></section>
+<section data-mpa-template="t">
+<section>
+<p data-pm-slice="3 2 []"><strong>《甄嬛传》穿帮镜头检查与修复｜图源：Flova Koda</strong></p>
+</section>
+</section>
+<p>传统影视后期需要人工逐帧检查画面，判断一部古装剧里出现了哪些不合时宜的物品，还需要 AI 理解剧中的时代背景、人物和场景，发现穿帮之后，还要通过抠像、跟踪、画面修补等方式去除穿帮的元素。而 Flova Koda 完成这次审片和修复任务，用时约 1 小时，消耗不到 100 积分。</p>
+<p>审片之外，Flova Koda 还承担了不少专业剪辑中的工程管理工作。</p>
+<p>比如制作《极客周报》时，我全程没有手动整理过任何素材。打开项目文件夹，Flova Koda 已经按照素材的类型和用途，自动建立了一套层级清晰的文件目录。</p>
+<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/44/31/443149c7329403b70eec1ec45ea8b430.png?imageView2/2/w/800/format/webp" /></p>
+<p><strong style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;">多轨时间线及项目文件夹｜图源：作者自制</strong></p>
+<p>新闻素材、动画卡片、转场、片头片尾，都被拆分成了独立的文件。</p>
+<p>对于一档长期更新的栏目来说，第一期节目制作完成的同时，实际上也完成了整档栏目的视觉包装设计。每周的新闻都在变，但这套包装可以用上几十期。Flova Koda 提前整理好这些素材，后续制作新一期节目，或者将项目交给其他剪辑师，都方便得多。</p>
+<p>整期节目还保留在一条可编辑的多轨时间线上。创作者可以选中某个片段，或者直接在画面上圈出需要调整的区域，让 Agent 局部修改，对照前后两个版本。项目也可以导出为剪映草稿、Final Cut Pro 或达芬奇工程。</p>
+<p>所以&nbsp;<strong>Flova Koda 交付的除了成片，还有一套可以由人继续接手的剪辑工程。</strong></p>
+<p>对于需要多次修改、反复审核的电影视觉特效来说，工程文件的可编辑性就更加重要了。</p>
+<p>以这段 5 秒钟的电影特效为例，要在实拍画面中加入无人机追击、碰撞和汽车爆炸，需要完成三维建模、运动模拟、材质渲染和画面合成。按照参与测试的视效指导估算，通常需要 3～4 人制作两到三天。</p>
+<section>
+<div id="page-content"><!--S 全屏播放 full_screen_mv-->
+<div id="js_mpvedio_wrapper_wxv_4844847958162243595">
+<div><iframe src="//player.bilibili.com/player.html?isOutside=true&amp;aid=117862828148892&amp;bvid=BV1j11ZzoExN&amp;cid=44853887416&amp;p=1" frameborder="no" scrolling="no" allowfullscreen="allowfullscreen"></iframe></div>
+<div>
+<div>
+<div>
+<div data-key="wxv_4844847958162243595">
+<div data-v-bb69f724="">
+<div id="js_mpvedio_1798440837754_675389451048" data-v-34df5c9c="" data-v-bb69f724=""></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!--E 视频播放器--> <!-- S 视频社交--></div>
+<span id="js_mp_video_container_4" data-vw="609" data-vh="342.5625" data-w="2578" data-ratio="2.387037037037037" data-cover="http%3A%2F%2Fmmbiz.qpic.cn%2Fsz_mmbiz_jpg%2Fz6JAVpoB67RkgIUJgPL3VCACgqfag9ZT0shLqncmf8MWNAaI0zq2vRibaMZs8NlvMsqcREVBXHoustqlZHNQWeuD5t3XwicUlf5fejuomcKQg%2F0%3Fwx_fmt%3Djpeg" data-vidtype="2" data-mpvid="wxv_4844847958162243595" data-src="https://mp.weixin.qq.com/mp/readtemplate?t=pages/video_player_tmpl&amp;auto=0&amp;vid=wxv_4844847958162243595"></span></section>
+<p>无人机袭车特效｜图源：Flova Koda</p>
+<p>这次，一位创作者负责提出需求、审核效果。Flova Koda 调用 Blender 完成建模和动画制作，通过程序模拟烟火和车辆破碎，最后在专业合成软件 NukeX 中完成画面合成。整个项目耗时 9 小时 33 分钟。</p>
+<p><strong>Flova Koda 带来的这种「所见即所得」的体验，大幅降低了动效设计的试错成本。</strong></p>
+<p>如果导演对无人机的飞行轨迹不满意，但已经通过了汽车爆炸的效果，Flova Koda 可以利用保留下来的原始工程、缓存和分层渲染文件，单独调整无人机的飞行动画。</p>
+<p>大模型的编程能力，也让一个创作者有机会同时调动过去分属于不同专业工种的制作工具。</p>
+<p>我常年使用 Final Cut Pro 剪视频，没学过 AE。但借助 Flova Koda，我已经可以独立完成过去需要动效师参与的栏目包装。</p>
+<p>按照同样的逻辑，一个会写脚本、没学过剪辑的文字编辑，似乎也可以用 Flova Koda 完成原本需要我参与的工作。</p>
+<p><strong>当一个人可以借助 AI 跨越其他工种的技术门槛时，其他人也正在跨越他的技术门槛。</strong></p>
+<section data-mpa-action-id="my5p6v7d24k6" data-pm-slice="0 0 []"></section>
+<section data-mpa-template="t" data-mpa-action-id="my5p6v7dkmw">
+<section data-mpa-template="t">
+<section>
+<section>
+<section>
+<section>
+<section>
+<p style="text-align: center;">&nbsp;</p>
+<p style="text-align: center;"><em><strong>03<br /></strong></em></p>
+</section>
+</section>
+<section>
+<section></section>
+</section>
+</section>
+</section>
+</section>
+<p style="text-align: center;"><strong>当定制动画成为视频的标配<br /></strong></p>
+</section>
+</section>
+<p><strong>&nbsp;</strong></p>
+<p>对于已经掌握了专业制作技术的影视从业者，Flova Koda 又能带来什么？</p>
+<p>有一位广告导演和动态视觉设计经验的创作者，用 Flova Koda 制作了一支未来概念汽车广告《Fly to the Future》。</p>
+<p>拿到创意方案和车模之后，Flova Koda 先搭建三维场景，参考样片的运镜方式，制作动态分镜，预演整支广告。随后将赛车实拍素材穿插进写实镜头中，通过编写代码制作转场特效，配合画面情绪重新编排音乐。</p>
+<section>
+<div id="page-content"><!--S 全屏播放 full_screen_mv-->
+<div id="js_mpvedio_wrapper_wxv_4844849046114484232">
+<div><iframe src="//player.bilibili.com/player.html?isOutside=true&amp;aid=117862878480692&amp;bvid=BV1Lm1ZzxESy&amp;cid=44854280227&amp;p=1" frameborder="no" scrolling="no" allowfullscreen="allowfullscreen"></iframe></div>
+<div>
+<div>
+<div>
+<div data-key="wxv_4844849046114484232">
+<div data-v-bb69f724="">
+<div id="js_mpvedio_1798440837757_436950506974" data-v-34df5c9c="" data-v-bb69f724=""></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!--E 视频播放器--> <!-- S 视频社交--></div>
+<span id="js_mp_video_container_5" data-vw="609" data-vh="342.5625" data-w="1920" data-ratio="1.7777777777777777" data-cover="http%3A%2F%2Fmmbiz.qpic.cn%2Fsz_mmbiz_jpg%2Fz6JAVpoB67QMjY5tojA3Vy26QLayalTt2ic7tx4eFIicYsrTHCFORWibiadMicYAdw9vYRpC7KhWvRULxl2sqRs6YESG025iaggceJibicLV1qGp1Jk%2F0%3Fwx_fmt%3Djpeg" data-vidtype="2" data-mpvid="wxv_4844849046114484232" data-src="https://mp.weixin.qq.com/mp/readtemplate?t=pages/video_player_tmpl&amp;auto=0&amp;vid=wxv_4844849046114484232"></span></section>
+<p>《Fly to the Future》未来概念汽车广告｜图源：Flova Koda</p>
+<p>除了剪辑，Flova Koda 还根据广告的视觉风格，专门编写代码制作转场特效，配合画面情绪重新编排音乐，并且开源了完整项目，首页点开就能看到完整项目工程，用户既可以参考学习，也可以在此基础上做自定义修改。</p>
+<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/78/07/7807676d045d04192ff9a87a7ae8d059.png?imageView2/2/w/800/format/webp" /></p>
+<p><strong style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;">《Fly to the Future》的项目｜图源：Flova Koda</strong></p>
+<p>在传统广告制作中，从导演拆解创意方案，到美术、三维、剪辑和特效团队分别执行，一次创意调整可能涉及多个环节的沟通与修改。</p>
+<p>现在，导演可以直接通过自然语言，把自己的想法落实到具体的镜头里。</p>
+<p>对于一支商业广告来说，专门设计一套视觉效果，甚至为几秒钟的镜头定制一段动画，都是很常见的制作需求。</p>
+<p>但在更大规模的日常视频创作中，光是定制一段动画的成本，就足以让不少创作者放弃这个想法。</p>
+<p>以知识科普、商业分析类视频里常见的 MG 动画（Motion Graphics）为例，这类通过动态文字和图形传递信息的动画，制作过程涉及分镜设计、图形绘制、动画制作和后期合成。</p>
+<p>以猪八戒网上一家科普动画服务商的公开报价为例，每秒动画收费 60 到 100 元，交付周期两到三天。按这个单价估算，20 秒的制作费用在 1200 到 2000 元之间。</p>
+<p>对于一档长期更新的栏目，专门花钱设计一个 5 秒钟的片头很划算，毕竟后面几十期都能用。</p>
+<p>但如果只是为了解释当期节目中的一个技术概念，要额外花上一两千元，等上两三天，恐怕不少创作者都会放弃。</p>
+<p>这段真正能帮助观众看懂视频的动画，可能在策划阶段就被删掉了。</p>
+<p>今天讨论 AI 对专业后期行业的冲击，大家更关心的是，AI 能够替代多少动效师的工作。</p>
+<p>但还有大量专业动效的需求，因为制作成本和交付周期的限制，过去甚至没有形成一笔订单。</p>
+<p>一家科技媒体想解释芯片的工作原理，一个财经博主想展示过去十年几家公司的市值变化，一家手机厂商想让消费者看懂新一代影像传感器究竟升级了什么。</p>
+<p>这些内容已经有了文字、数据和现成的素材。动画设计得好不好，直接影响观众对信息的理解。</p>
+<p>而且这类视频对动效的需求非常高频，动效本身的复用率却很低。一套片头可以反复使用，但每换一个选题，就可能需要重新设计一段解释性动画。</p>
+<p><strong>大模型的编程能力，让这类专业动效有了大规模定制的可能。</strong></p>
+<p>这也是 Flova 把 Code to Video 集成到专业剪辑工作台里的意义。Flova Koda 能够理解整条视频的内容，创作者在剪辑过程中，随时可以挑出一段口播、一张产品图或者一组数据，让 Agent 制作一段与之对应的动画。</p>
+<p>对创作者来说，定制一段动画，也就可以成为日常剪辑过程中的一个步骤。</p>
+<p><strong>未来，需要用到专业动效的视频可能越来越多，需要为此专门去学 AE 的人，却可能越来越少。</strong></p>
+<section data-mpa-template="t">
+<section>
+<section data-pm-slice="4 3 [&quot;para&quot;,{&quot;tagName&quot;:&quot;section&quot;,&quot;attributes&quot;:{&quot;data-mpa-template&quot;:&quot;t&quot;,&quot;mpa-paragraph-type&quot;:&quot;ignored&quot;},&quot;namespaceURI&quot;:&quot;http://www.w3.org/1999/xhtml&quot;},&quot;para&quot;,{&quot;tagName&quot;:&quot;section&quot;,&quot;attributes&quot;:{&quot;mpa-from-tpl&quot;:&quot;t&quot;},&quot;namespaceURI&quot;:&quot;http://www.w3.org/1999/xhtml&quot;}]">
+<section data-pm-slice="3 4 []">*头图来源：Flova Koda</section>
+<section>本文为极客公园原创文章，转载请联系极客君微信 geekparkGO</section>
+<section data-mpa-action-id="mebjrq7vpog" data-pm-slice="0 0 []">
+<section data-mpa-action-id="mayztjn3zxe" data-pm-slice="3 2 [&quot;para&quot;,{&quot;tagName&quot;:&quot;section&quot;,&quot;attributes&quot;:{&quot;data-mpa-template&quot;:&quot;t&quot;,&quot;mpa-paragraph-type&quot;:&quot;ignored&quot;,&quot;style&quot;:&quot;padding-left: 0px; padding-right: 0px;&quot;,&quot;data-mpa-action-id&quot;:&quot;mebjrq7vpog&quot;,&quot;data-pm-slice&quot;:&quot;0 0 []&quot;},&quot;namespaceURI&quot;:&quot;http://www.w3.org/1999/xhtml&quot;}]">
+<section></section>
+</section>
+</section>
+</section>
+</section>
+</section>]]></description>
+</item>
 <item>
 <title><![CDATA[吴晓波台上多了个 88 厘米的「分身」，这个个人机器人已量产一万台]]></title>
 <link>http://www.geekpark.net/news/376028</link>
@@ -2789,230 +3085,6 @@
 <p style="text-align: left;">最后，我们内部有句话：与谁同行，比要去的远方更重要。我最大的成就感来自于跟身边的合伙人一起工作了超过十年，很多同学从应届毕业生一直做到公司中高层，在我们的理解里，十年以后回头看，今天做 AI 的没有谁特别厉害，就像我十多年以前在车库里用 eBay 卖货，那个时候也没有人做跨境电商做得特别厉害。所以我们能做的是在未来的十年里，每一天比昨天的自己进步一丢丢。我觉得这样就够了。</p>
 <p style="text-align: left;">对出海营销和 AI 感兴趣的朋友们有机会多交流。我们也在开放招聘，希望大家在未来都能通过 AI 拿到一定的结果。</p>
 <p style="text-align: left;"><span style="color: #bbbfc4;">*头图来源：极客公园</span></p>
-<p style="text-align: left;"><span style="color: #bbbfc4;">本文为极客公园原创文章，转载请联系极客君微信 geekparkGO</span></p>]]></description>
-</item>
-<item>
-<title><![CDATA[当所有人都在做 AI 助手，他做了一只会飞的宠物]]></title>
-<link>http://www.geekpark.net/news/375701</link>
-<guid isPermaLink="true">http://www.geekpark.net/news/375701</guid>
-<pubDate>Mon, 21 Dec 2026 13:48:07 +0800</pubDate>
-<description><![CDATA[<p style="text-align: left;">「Orbi，我不喜欢你了，走开。」</p>
-<p style="text-align: left;">在极客公园创新大会 IF 2027 的舞台上，Ulupia 创始人张宇诺正在逗自己的宠物。随后，他尝试偷偷从它的视线里溜走，Orbi 又飞过来找他。</p>
-<p style="text-align: left;">很多动漫和游戏的主角身边，都有一只悬浮在空中、形影不离的小精灵。张宇诺把它做了出来。</p>
-<p style="text-align: left;">Orbi 的身体内部填充了氦气，依靠两只扑动的小翅膀在室内移动。它身上没有一颗螺旋桨，身体柔软，按照张宇诺的形容，摸起来有点像《超能陆战队》里的「大白」，还有一双能够表达情绪的眼睛。</p>
-<p style="text-align: left;">整个演示过程中，这款 AI 宠物机器人没有说过一句人话。它能听懂张宇诺说什么，但只会通过声音、表情和身体动作回应他。</p>
-<p style="text-align: left;">它不会帮人管理日程、控制家里的电器，甚至连家庭监控这样的功能，张宇诺做好之后，又给砍掉了。</p>
-<p style="text-align: left;">「 <span style="font-weight: bold;">从最开始我想做的 ， 就是一只会飞的小狗 </span>。」</p>
-<p style="text-align: left;">张宇诺是一名有着航空航天及机器人研发背景的 00 后创业者。2025 年，他回到深圳创业，先后获得了小红书旗下投资机构薯能生巧、乐朴资本等机构的投资。</p>
-<p style="text-align: left;">为了做出这只「小狗」，Ulupia 花了近两年时间，迭代了 17 版样机，开发了一套新的飞控系统，还一度因为工程问题迟迟无法解决，差点放弃整个飞行方案。</p>
-<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/58/33/5833f693b998f11a30e761ee970f7c0b.png?imageView2/2/w/800/format/webp" height="720" /></p>
-<p style="text-align: left;"><span style="color: #bbbfc4;">Ulupia 创始人张宇诺在 IF2027 现场与极客公园创始人 &amp; 总裁张鹏分享他的创业故事｜图源：极客公园</span></p>
-<p style="text-align: left;">最终，这款目标售价为 500 美元左右的飞行宠物机器人，在极客公园创新大会 2027 上迎来了首次登台亮相。</p>
-<p style="text-align: left;"><span style="font-weight: bold; color: #f76964;">整理｜Moonshot</span></p>
-<p style="text-align: left;"><span style="font-weight: bold; color: #f76964;">编辑｜靖宇</span></p>
-<p style="text-align: left;">&nbsp;</p>
-<h1 style="text-align: center;"><span style="font-weight: bold; color: #f76964;">如果宠物会飞</span></h1>
-<p>&nbsp;</p>
-<p style="text-align: left;">张宇诺养过 20 多只宠物，包括狗、猫、鹦鹉和仓鼠。其中一只叫威廉的红色边境牧羊犬，陪伴了他整整 15 年。</p>
-<p style="text-align: left;">初三时，张宇诺的父母经常因为工作整晚不回家。有时夜里风很大，窗户被吹得啪啪作响，他害怕得睡不着觉，就朝楼下喊一声「威廉」。</p>
-<p style="text-align: left;">小狗会跑上楼，把脑袋扑进他的怀里蹭蹭他，然后在窗边守上一整晚。第二天醒来，威廉还在那里。</p>
-<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/74/c4/74c41494c4e26504d4792698d05a6fc8.png?imageView2/2/w/800/format/webp" height="621" /></p>
-<p style="text-align: left;"><span style="color: #bbbfc4;">张宇诺和威廉｜图片来源：Ulupia</span></p>
-<p style="text-align: left;">后来，张宇诺去美国留学，因为负担不起当地养狗的费用，他养了一只叫吞吞的荷兰猪。吞吞给他的公寓增添了不少生气，但它不像威廉一样，能够自由地来到自己身边，大部分时间只能待在笼子里。</p>
-<p style="text-align: left;">张宇诺冒出了一个想法：如果这个小家伙会飞就好了，自己一喊它，它就能飞过来，跟在自己身后，就像游戏里的小精灵一样。</p>
-<p style="text-align: left;">这个异想天开的念头，恰好落在了张宇诺熟悉的技术领域。他的爷爷是北航教授，他 13 岁时就拥有了自己的第一架无人机，赴美留学期间也尝试过无人机相关创业，并在学校的实验室里从事机器人研发。</p>
-<p style="text-align: left;">2024 年 12 月，张宇诺用从 Costco 买来的气球、学校实验室里的电机和电路板，拼出了第一版飞行宠物的 Demo。</p>
-<p style="text-align: left;">第二年 1 月，张宇诺在 CES 上看了不少陪伴机器人。它们会聊天，也有一些有趣的交互，但玩了十分钟，他就觉得没意思了。</p>
-<p style="text-align: left;">他开始思考，宠物和玩具到底有什么区别？</p>
-<p style="text-align: left;">在张宇诺看来，这些陪伴机器人更接近于玩具。玩具玩腻了就可以换一个，但一只养了十几年的狗，哪怕每天做的都是同样的事情，人依然会期待下班推开门时，它摇着尾巴跑过来。</p>
-<p style="text-align: left;">他由此总结出了一款宠物机器人应该具备的三个要素： <span style="font-weight: bold;">存在感、生命感和相互需要 </span>。</p>
-<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/bf/88/bf8851ac3df0f56fa16cde1d7bc9ecce.png?imageView2/2/w/800/format/webp" height="554" /></p>
-<p style="text-align: left;"><span style="color: #bbbfc4;">宠物机器人三要素，存在感、生命感和相互需要｜图片来源：Ulupia</span></p>
-<p style="text-align: left;">首先，在人需要它的时候，它能够来到人的身边，哪怕只是安安静静地待着。</p>
-<p style="text-align: left;">其次，它得有自己的情绪和行为。它会对周围的世界感到好奇，也会开心、生气，偶尔闹闹脾气。</p>
-<p style="text-align: left;">「我只能影响它，我不能控制它。」张宇诺说。</p>
-<p style="text-align: left;">最重要的是，它也需要人。它喜欢被抚摸、被拥抱，在主人身边睡得更安心，甚至还需要主人给它喂饭。</p>
-<p style="text-align: left;">有了这些设想，再回头看当时市面上的陪伴机器人，张宇诺发现，光是存在感这一点，就有很多产品很难做到。</p>
-<p style="text-align: left;">桌面机器人往往需要人主动走过去和它互动，而体型较小的地面机器人，又很容易被桌腿、椅子和沙发挡住。人类按照自己的身高设计了房子和家具，却给这些小机器人制造了不少障碍。</p>
-<p style="text-align: left;">那如果&hellip;机器人能飞呢？</p>
-<p style="text-align: left;">当初那个让荷兰猪飞起来的奇思妙想，就这样成了 Orbi 的原点。</p>
-<p style="text-align: left;">不过，让一个机器人飞起来，和让一个机器人像宠物一样飞起来，工程难度完全不同。</p>
-<h1 style="text-align: center;">&nbsp;</h1>
-<h1 style="text-align: center;"><span style="font-weight: bold; color: #f76964;">一只「小狗」，17 版样机</span></h1>
-<h1>&nbsp;</h1>
-<p style="text-align: left;">第一版 Orbi 用的是螺旋桨。</p>
-<p style="text-align: left;">螺旋桨的技术方案很成熟，但噪声大，还会扬起室内的灰尘。更重要的是，当一个带着高速旋转桨叶的东西朝你的脸飞过来时，你的第一反应往往是躲开它。</p>
-<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/e2/2c/e22c78b2a88b183776e896b0276494c4.png?imageView2/2/w/800/format/webp" height="577" /></p>
-<p style="text-align: left;"><span style="color: #bbbfc4;">Orbi 第一个 Demo｜图片来源：Ulupia</span></p>
-<p style="text-align: left;">于是，张宇诺决定把螺旋桨换成两只小翅膀。</p>
-<p style="text-align: left;">与传统无人机依靠旋翼持续产生升力不同，Orbi 利用氦气提供浮力，翅膀主要负责推进和控制方向。这既降低了维持悬浮所需的动力，也让 Orbi 摆脱了高速旋转的桨叶。</p>
-<p style="text-align: left;">但四旋翼无人机的飞控系统已经发展了二十多年，换成两只翅膀之后，很多技术经验都没办法直接沿用。</p>
-<p style="text-align: left;">而且，作为一只宠物，Orbi 必须具备自主飞行的能力。它得知道主人在哪里，能够自己飞过去，控制好速度、距离和方向。</p>
-<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/05/5e/055e97a0605d6c0d8fca8d5b1a282c40.png?imageView2/2/w/800/format/webp" height="653" /></p>
-<p style="text-align: left;"><span style="color: #bbbfc4;">Orbi 的「翅膀」从螺旋桨换成了旋叶｜图片来源：Ulupia</span></p>
-<p style="text-align: left;">另一个棘手的问题，是怎么让一个气球摸起来像「大白」。</p>
-<p style="text-align: left;">普通气球充满气后，表面会有明显的紧绷感。张宇诺想要的是一种接近硅胶的柔软触感，手按下去能够微微陷入，可以舒服地抱在怀里。</p>
-<p style="text-align: left;">但气囊既要足够柔软，又要尽可能减少氦气渗漏，还必须满足飞行对重量的严格要求。</p>
-<p style="text-align: left;">这两个问题，困住了 Ulupia 整整半年。</p>
-<p style="text-align: left;">从 2025 年 10 月到 2026 年 4 月，团队始终没能很好地解决飞控和材料问题，公司的钱也烧得差不多了。为了活下去，团队甚至考虑换个方向，先做一款在地面跑的宠物机器人。</p>
-<p style="text-align: left;">团队甚至已经做出了六足机器人的外壳。但当张宇诺把地面机器人，和当时还很粗糙的飞行 Demo 放在一起时，他还是更倾心那个能飞起来的 Demo。毕竟，如果不会飞，Orbi 和其他市面上的机器人也没有太大的差别。</p>
-<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/a0/67/a067a617ddace12609cbf2705dee6709.png?imageView2/2/w/800/format/webp" height="597" /></p>
-<p style="text-align: left;"><span style="color: #bbbfc4;">团队一度想要放弃「飞行宠物」，转做「地面宠物」｜图片来源：Ulupia</span></p>
-<p style="text-align: left;">「我们到底是为了做这个产品才开的这家公司，还是为了让公司活下去去做的这个产品？」张宇诺陷入创业者经典的困境里。</p>
-<p style="text-align: left;">这已经不是张宇诺第一次考虑放弃创业。此前，他曾带着 Demo 回国寻找投资，拿到了投资意向书，却又被投资方撤回。在国内跑了两个月，他几乎空手回到了美国。</p>
-<p style="text-align: left;">那段时间，家里的狗一直黏着他，连他去上厕所，都要守在门口。这让张宇诺又一次感受到了做出 Orbi 的意义。</p>
-<p style="text-align: left;">那时的他还在美国读书，放弃这个项目，依然可以留在硅谷工作。但到了 2026 年 4 月，是否继续做飞行机器人，已经关系到公司 30 名员工的生计。</p>
-<p style="text-align: left;">张宇诺把团队成员召集到一起，想听听大家的意见：是换个方向让公司活下去，还是再试一次？</p>
-<p style="text-align: left;">团队把尚未解决的问题分成两类：知道怎么解决的继续推进，连解决方案都没有的，由张宇诺和几位团队负责人亲自攻关。大家决定再试三个月。</p>
-<p style="text-align: left;">AI 在这个过程中帮了不少忙。为了找到兼顾柔软度和气密性的气囊材料，张宇诺曾借助 AI Agent 推演过 120 多种分子式。在他看来，AI 辅助研发让一个二三十人的团队，有机会承担过去需要 50&mdash;100 人才能完成的工作。</p>
-<p style="text-align: left;">端侧模型的进步则直接改善了产品体验。早期 Demo 的云端语音交互需要等待两三秒才能得到回应，这对于一只宠物来说，显然太慢了。随着轻量化语音识别模型的出现，团队能够在有限的硬件算力下实现更及时的交互。</p>
-<p style="text-align: left;">「 <span style="font-weight: bold;">把一切交给模型，把产品交给自己 </span>。」张宇诺如此形容 AI 给硬件创业者带来的变化。</p>
-<p style="text-align: left;">好在，团队最终攻克了那两个困扰他们半年的工程难题。</p>
-<p style="text-align: left;">在 IF2027 上，张宇诺展示了 Orbi 两年来的形态变化。从 Costco 买来的气球上装着螺旋桨，到换上两只小翅膀，再到一个能够和人互动的透明球体。</p>
-<p style="text-align: left;">最初，他们只是想让它飞得稳一些，后来才开始尝试让它主动飞到人身边。团队第一次实现了和这个小球的拥抱，再慢慢给它做出宠物的模样。</p>
-<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/52/7a/527af65001c18c20716c7f48db17b823.gif?imageView2/2/w/800/format/webp" height="251" /></p>
-<p style="text-align: left;"><span style="color: #bbbfc4;">Orbi 最终形态｜图片来源：Ulupia</span></p>
-<p style="text-align: left;">前前后后，一共 17 版样机。</p>
-<p style="text-align: left;">在深圳组装出一个硬件 Demo，可能只需要一两天。但 Orbi 最核心的飞行和情感交互，都没有成熟的方案可用。据张宇诺介绍，团队围绕这两部分技术做了大量自研，涉及 25 项专利。</p>
-<p style="text-align: left;">「有些东西华强北是抄不出来的，我们就专注在华强北抄不出来的东西上面。」</p>
-<p style="text-align: left;">今年 11 月，团队在摄影棚里拍摄产品宣传片。当张宇诺透过监视器，看到 Orbi 在一个家庭布景中和演员互动时，他才有了实感：两年前，那个荷兰猪，真的飞起来了。</p>
-<p>&nbsp;</p>
-<h1 style="text-align: center;"><span style="font-weight: bold; color: #f76964;">砍掉监控功能，</span></h1>
-<h1 style="text-align: center;"><span style="font-weight: bold; color: #f76964;">加上一双眼睛</span></h1>
-<p>&nbsp;</p>
-<p style="text-align: left;">一台会飞的家庭监控摄像头，能卖多少钱？</p>
-<p style="text-align: left;">张宇诺拿着做好的 Demo 问了一圈用户，得到的报价都没有超过 150 美元。用户的理由也很简单：150 美元可以买三台小米摄像头。</p>
-<p style="text-align: left;">这个 Demo 源于投资人的建议。在 Ulupia 的融资过程中，张宇诺经常被问到，既然 Orbi 能够在家里自由飞行，又搭载了摄像头和 AI，为什么不顺手做个家庭监控，或者一个能随时跟拍用户的自拍神器？</p>
-<p style="text-align: left;">但张宇诺发现，一旦给 Orbi 加上监控功能，用户就会拿它和摄像头比价。团队费了那么大劲解决的飞行问题，在这个场景里，并不值多少钱。</p>
-<p style="text-align: left;">那如果只卖一只宠物呢？</p>
-<p style="text-align: left;">Ulupia 在 Meta 上做了两轮广告投放测试，尝试了飞行监控、AI 助手、健康助手、影像记录等不同的产品定位。结果，「飞行宠物」的投放 ROI 最高能达到其他定位的五倍，甚至连「AI」两个字都不用强调。</p>
-<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/86/fa/86fab285b2d49aead6afffc900d6865f.png?imageView2/2/w/800/format/webp" height="557" /></p>
-<p style="text-align: left;"><span style="color: #bbbfc4;">Ulupia 团队调查了北美宠物机器人的市场需求｜图片来源：Ulupia</span></p>
-<p style="text-align: left;">Ulupia 将首批目标用户放在了北美。饲养成本、毛发过敏、房东不允许养宠物，都是很多人想养却养不了宠物的原因。团队在当地开展了近 5000 份用户调查和约 1000 次一对一访谈。</p>
-<p style="text-align: left;">团队列出了八项功能供用户选择，大家最想要的却是三件很平常的小事：回家时，Orbi 会飞过来迎接自己；喊它的名字，它会过来；偶尔，它会主动凑过来撒个娇。</p>
-<p style="text-align: left;">团队陆续砍掉了监控、助手等功能，却费了很大一番功夫，给 Orbi 加上了一双眼睛。</p>
-<p style="text-align: left;">为了装上这两颗小眼珠，团队需要在只有约三根头发丝厚的气囊材料上嵌入电子元件，还得想办法走线，不能漏气。</p>
-<p style="text-align: left;">不过，有了眼睛，Orbi 就能和人有眼神交流了。</p>
-<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/04/ec/04ec0478aa1797334e10b39232640136.png?imageView2/2/w/800/format/webp" height="537" /></p>
-<p style="text-align: left;"><span style="color: #bbbfc4;">Orbi 的「眼睛」也曾是一个工程难题｜图片来源：Ulupia</span></p>
-<p style="text-align: left;">还有一个让张宇诺拿不准的问题：Orbi 是不是做得太大了？</p>
-<p style="text-align: left;"><span style="font-weight: bold;">这只小家伙的体积差不多有一只金毛犬那么大 </span>。团队特意向北美用户展示了 Orbi 和人站在一起时的尺寸比例，没想到，约 45% 的受访者很喜欢这个大小，只有约 4% 的人认为，居住空间会影响自己的购买决策。</p>
-<p style="text-align: left;">毕竟，一款电子产品拿在手里嫌大，和一只宠物抱在怀里嫌大，是两回事。</p>
-<p style="text-align: left;">类似的产品判断还有很多，比如，Orbi 到底要不要说人话？</p>
-<p style="text-align: left;">Ulupia 的用户调研中，有一个令张宇诺意外的发现。对这款产品感兴趣的人里，约 90% 是女性，其中最热情的是 25&mdash;35 岁和 45&mdash;54 岁的两个年龄段。这两组女性中，约四分之三的人是想买一只 Orbi 送给自己。</p>
-<p style="text-align: left;">「 <span style="font-weight: bold;">我想要陪伴，但是我不想要交流 </span>。」张宇诺在用户访谈中听到了这样的反馈。这也是他坚持不让 Orbi 说人话的原因。</p>
-<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/40/81/4081f4aece2baa9019eb9e04883ef3a4.png?imageView2/2/w/800/format/webp" height="611" /></p>
-<p style="text-align: left;"><span style="color: #bbbfc4;">图片来源：Ulupia</span></p>
-<p style="text-align: left;">在商业模式上，张宇诺也在向宠物行业取经。</p>
-<p style="text-align: left;">氦气会缓慢渗漏，时间长了，Orbi 就会飞得越来越吃力。Ulupia 索性把这件事设计成了宠物的饥饿感，氦气补充装则被做成了小奶瓶。饿了，Orbi 就会主动找主人要吃的。喂饱了，它又有力气到处飞了。</p>
-<p style="text-align: left;">在不少 AI 硬件创业者琢磨怎么做软件订阅的时候，张宇诺想做的生意倒是和宠物行业很像：卖宠物，也卖「宠物口粮」。</p>
-<p style="text-align: left;">而在 Orbi 之外，张宇诺还有一些关于飞行宠物的长期设想。</p>
-<p style="text-align: left;">在他看来，大疆过去二十年做的事情，就是不断用技术提升飞行相机的可用性。从给精灵 3 加上图传，到给精灵 4 加上自动跟随，每解决一个技术问题，就解锁了一批新的用户和使用场景。</p>
-<p style="text-align: left;">对于 Ulupia 来说，也有不少类似的技术课题。比如，能不能做出一只体积更小的飞行宠物？又或者，能不能让它跟着主人飞出家门？</p>
-<p style="text-align: left;">不过，和无人机相比，宠物还有一条很有意思的产品线可以拓展：不同的外形和性格。</p>
-<p style="text-align: left;">如果有一天 Ulupia 能和皮卡丘这样的 IP 联名，团队可以沿用已有的飞行和交互技术，重新设计宠物的外形、声音和行为。</p>
-<p style="text-align: left;">毕竟，过去几十年的动漫和游戏里，已经有了那么多让人喜欢的小家伙。人们甚至不需要重新认识它们，就已经对它们有了感情。想象一下，以后出门的时候，你也可以带上一只自己的皮卡丘。</p>
-<p style="text-align: left;">不过，张宇诺对于 Orbi 的期待其实很朴素。</p>
-<p style="text-align: left;">「 <span style="font-weight: bold;">如果机器人能像威廉一样，给人和这个世界创造更多温暖和爱的连接，那科技对人类的意义会不会不太一样 </span>？」</p>
-<p style="text-align: left;"><span style="color: #bbbfc4;">本文为 Hardwire 原创文章，转载请在文章下方评论区留言</span></p>]]></description>
-</item>
-<item>
-<title><![CDATA[一辆卡车，两周 27 元 Token，AI 在物流行业干了什么？]]></title>
-<link>http://www.geekpark.net/news/375699</link>
-<guid isPermaLink="true">http://www.geekpark.net/news/375699</guid>
-<pubDate>Mon, 21 Dec 2026 13:44:54 +0800</pubDate>
-<description><![CDATA[<p style="text-align: left;"><span style="font-weight: bold; color: #9ebbfe;">作者｜Moonshot </span></p>
-<p style="text-align: left;"><span style="font-weight: bold; color: #9ebbfe;">编辑｜ 靖宇</span></p>
-<p>&nbsp;</p>
-<p style="text-align: left;">两周 27 元，大约半个烧饼一天的价格，AI 能为一辆卡车做些什么？</p>
-<p style="text-align: left;">在 G7 易流的实际案例中，这笔钱对应着 1300 万个 Token、约 2000 次安全检查。从司机起步前有没有观察后视镜，到卸货后有没有复位车斗，再到识别驾驶过程中的未遂事故，AI 正在介入物流行业大量细碎、重要，却很难依靠人力持续覆盖的工作。</p>
-<p style="text-align: left;">过去二十年，物流行业的数字化解决了大量「看得见」的问题，货物在哪里、运输温度是多少、车辆是否准时到达。但对于司机在现场如何完成交付、服务质量究竟如何，过去的数字化手段仍然存在局限。多模态大模型和 AI 硬件的结合，让这些原本难以被记录、衡量的劳动，有了被重新定价的可能。</p>
-<p style="text-align: left;">这也指向了产业 AI 中一个值得讨论的问题：除了降低人力成本，AI 能否通过改善劳动质量，为一线劳动者创造更多收入？</p>
-<p style="text-align: left;">在极客公园创新大会 2027 上，G7 易流创始人兼 CEO 翟学魂分享了这家拥有二十年历史、连接着 300 多万辆卡车的公司，如何将积累多年的产业数据转化为 AI 生产力。</p>
-<p style="text-align: left;">在他看来，To B AI 真正的商业闭环，是让一线干活的人也能从中获得实实在在的经济回报。</p>
-<p style="text-align: left;"><span style="font-weight: bold;">以下为翟学魂演讲实录，经 极客公园 编辑整理：</span></p>
-<p>&nbsp;</p>
-<h1 style="text-align: center;"><span style="font-weight: bold; font-style: italic; color: #9ebbfe;">01 </span></h1>
-<p style="text-align: center;"><span style="font-weight: bold;">一辆卡车，两周花掉了 27 元 Token </span></p>
-<p>&nbsp;</p>
-<p style="text-align: left;">大家好，我是 G7 易流的老翟，翟学魂。上一次来这里可能是三年前，从那时候开始，我们就在思考怎么做 AI。</p>
-<p style="text-align: left;">我们这个公司到今年已经 20 年了，不是一个 AI 原生的公司。过去三年，我们一直在思考一个问题：怎么把数据变成 AI？</p>
-<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/8b/32/8b3247dcc9b2d6194d052fea3d2a5185.png?imageView2/2/w/800/format/webp" height="719" /></p>
-<p style="text-align: left;"><span style="color: #bbbfc4;">翟学魂分享 AI 在物流车队管理中的实际应用｜图源：极客公园</span></p>
-<p style="text-align: left;">我们其实不缺数据。现在中国大概有 800 万台重卡，其中 300 多万台跑在 G7 易流的平台上。比如你在京东下了一单，货物从廊坊运到北京，你能看到它一路在走，这个轨迹就是从我们公司的平台上来的。</p>
-<p style="text-align: left;">另外一个跟大家生活更有关系的事情是，如果你在盒马、美团或者沃尔玛买低温奶，从蒙牛、伊利的工厂到你手上，运输过程中的温度始终保持在 0 到 4 摄氏度。如果门店通过 G7 易流看到温度不符合要求，就会拒收这批货。在一些要求特别严格的平台，甚至连仓库的门、车厢的门都打不开。</p>
-<p style="text-align: left;">我们有 5 万多个客户、300 多万台卡车，有这么多数据，过去三年一直在琢磨怎么进入 AI 时代。</p>
-<p style="text-align: left;">今年我们有了一些进展，体现在一个数据上： <span style="font-weight: bold;">去年这个时候，我们平台一个月的 Token 消耗量是几十亿，到今年 9 月份，已经达到了 7700 亿。</span></p>
-<p style="text-align: left;">7700 亿 Token 可能不是特别多，但如果大家做过物流，就知道物流里面有很多客服，她们要给客户、司机打电话，还有很多人做调度、安排车辆。这些动作如果由 AI 来做，一个动作大概需要 5000 到 1 万个 Token。</p>
-<p style="text-align: left;"><span style="font-weight: bold;">7700 亿 Token，大概相当于至少 1 万人满负荷的工作量，多的话可能达到 2 万人的量级。 </span>这是我们过去一年在这个行业里走出的第一步，我们的同事把它叫作「AI 开工」。</p>
-<p style="text-align: left;">7700 亿 Token 到底是怎么花掉的？我们做了软硬一体的产品，既有软件，也有硬件，部署在仓库、场站、客户交接现场和卡车里。</p>
-<p style="text-align: left;">说起来有点抽象，我给大家举个例子。</p>
-<p style="text-align: left;">大家现在看到的是一台拉钢卷的车。我上次讲这件事的时候，让同事看看这台车花了多少 Token。他说，过去两周大概花了 27 块钱。</p>
-<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/7b/ab/7babea9211708f00fcc0451869a8c56d.png?imageView2/2/w/800/format/webp" height="721" /></p>
-<p style="text-align: left;"><span style="color: #bbbfc4;">翟学魂以一辆运输钢卷的卡车为例，介绍车载 AI 的应用场景与使用成本。｜图源：极客公园</span></p>
-<p style="text-align: left;">这 27 块钱都干了些什么呢？</p>
-<p style="text-align: left;">对于任何一辆卡车来说，最基础的事情是保证安全。AI 会一直观察司机起步的时候有没有看后面，有没有观察周围的情况；停车交接货物的时候，是他一个人，还是旁边有另外一个人跟他一起交接，因为一个人可能会有危险。</p>
-<p style="text-align: left;">还有很多新来的卡车司机，手忙脚乱，卸完货以后，车斗还没放下来就开车走了。</p>
-<p style="text-align: left;">还有一个比较有意思的例子。这个司机比较着急，逆行过来，到红绿灯的时候，正好对面来了一辆车。因为有遮挡，两辆车差一点就撞上了。AI 判断他逆行、闯红灯，而且跟对面的车辆距离非常近。这叫作「事故未遂」，差一点就出事了。</p>
-<p style="text-align: left;">这件事有多重要呢？差不多十次未遂事故，就会有一次真的事故，就像积分一样，1、2、3、4、5、6、7、8、9，下一次可能就是事故。对物流公司来说，如果你看到一个司机已经发生了五次未遂事故，还继续这么开，迟早会撞。过去我们做了很多年，没有大模型的时候，做不到对这些情况的识别。</p>
-<p style="text-align: left;">刚才说的这台车，两周时间里，AI 做了大概 2000 次这样的检查。除了起步的时候看看后面，拐弯的时候看看有没有停车，还包括临时停车的时候，后面有没有放三脚架，防止后面的车撞上来，等等。</p>
-<p style="text-align: left;"><span style="font-weight: bold;">两周做了 2000 次检查，花了 1300 万个 Token，27 块钱，平均一天大概两块钱。</span></p>
-<p style="text-align: left;">两块钱值不值呢？我在唐山跟过这辆运钢铁的卡车，中午有点饿，买了个烧饼，那个烧饼五块钱。也就是半个烧饼的钱。</p>
-<p>&nbsp;</p>
-<h1 style="text-align: center;"><span style="font-weight: bold; font-style: italic; color: #9ebbfe;">02 </span></h1>
-<p style="text-align: center;"><span style="font-weight: bold;">让司机做得好的地方，也能被看见 </span></p>
-<p>&nbsp;</p>
-<p style="text-align: left;">即使是半个烧饼的钱，司机也要乐意，司机乐意很重要。</p>
-<p style="text-align: left;">给大家看看，这些都是司机自己录下来交给 AI 的视频。大家看到的这个视频是什么呢？这一次司机装了 200 多件货，他一定要在交接的时候录一下，因为他要跟客户一起数，207 件、208 件，这个非常重要。</p>
-<p style="text-align: left;">为什么要录下来？他担心客户说少了一件，少了一件，司机可能就白干了。所以这是司机乐意做的事情。</p>
-<p style="text-align: left;">这个视频也是司机自己录的，因为他要告诉客户，你看，我不但把你的速冻饺子、冻鸡块放进冰箱了，而且把冰箱里存放时间比较久、快要过期的货放在上面，新货放在底下。</p>
-<p style="text-align: left;">这是一个有价值的动作，他希望客户能够知道，知道了可以给他点赞，或者给他钱。</p>
-<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/8c/a4/8ca4b8115b2dc21b39ef0c9cfe759b4c.png?imageView2/2/w/800/format/webp" height="720" /></p>
-<p style="text-align: left;"><span style="color: #bbbfc4;">G7 易流平台 Token 消耗量的增长｜图源：极客公园</span></p>
-<p style="text-align: left;">再举个例子，这是 AI 在跟司机打电话，你们听得懂吗？</p>
-<p style="text-align: left;">在河南，大概有 5 万台车每天在运猪，由七八家公司运营，每家公司都有几十个调度。每天早晨，他们要给这 5 万个司机一人打一遍电话，问你卸货了没有、装货了没有、今天能不能出车、能不能给你安排任务。</p>
-<p style="text-align: left;">刚才是 AI 在帮调度，这个是帮车队长。车队长主要是管理司机，每天跟司机沟通，经常把一些调皮捣蛋的司机叫过来聊一聊。</p>
-<p style="text-align: left;">刚才大家看到的加 1 分、减 1 分，就是告诉司机有什么做得好，有什么做得不好。 <span style="font-weight: bold;">一个管理 200 台车的车队长，AI 一天替他做了 4000 次一对一的沟通。 </span>都是类似业绩谈话，告诉司机今天干得怎么样，有没有奖励。</p>
-<p style="text-align: left;">这件事有什么意义呢？</p>
-<p style="text-align: left;">我前段时间开会，现场找了一位分数比较高的司机，跟他做了一个连线。我问他，你的分数不断提高，是怎么做到的？司机说，我看到别人比我的分数高，我就要超过他。</p>
-<p style="text-align: left;">我问他，奖金收到了吗？他说收到了，收到了 440 元。</p>
-<p style="text-align: left;">大家觉得一周 440 元多不多？一年就是 2 万多块钱，不是一笔特别小的钱。</p>
-<p style="text-align: left;">为什么车队长或者老板愿意付这个钱？因为这个司机在我们的系统里，从 70 分提高到了 95 分以上。我们把系统里的分数跟保险数据做对比，70 分的司机，大概对应一年 3 万块钱的保险赔付金额；95 分的司机，大概对应 4000 块钱的保险赔付金额。</p>
-<p style="text-align: left;">这 440 块钱其实不是老板奖励给他的，是司机自己给自己挣出来的。如果不这么干，他拿不到这个钱，自己要承担各种风险，保险公司也要承担风险，还有一大堆折腾，还要误工。那 3 万块钱是白白付出的社会成本。</p>
-<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/a6/17/a6170db66b70a9303a164c0af66d8707.png?imageView2/2/w/800/format/webp" height="720" /></p>
-<p style="text-align: left;"><span style="color: #bbbfc4;">G7 易流数字大脑及其连接的物流运输网络。｜图源：极客公园</span></p>
-<p style="text-align: left;">我们刚才说的加 1 分、减 1 分，最后直接变成了司机的钱。这个司机是队里的第一名，达到了 95 分以上，他自己的风险也降低了。如果一直这么拿，一年可以多拿 2 万多块钱。</p>
-<p style="text-align: left;">刚才说的是一个司机，现在给大家看的是一个车队的曲线。</p>
-<p style="text-align: left;">大家看这条红色的曲线，从 70 分到 85 分，大概用了三周时间。以前没有 AI 的时候，我们也可以做到，但大概要半年。现在有了 AI，因为每一分钟都在激励司机，大概三周就做到了。这是 AI 给我们创造的一个过去很难想到的结果。</p>
-<p style="text-align: left;">85 分差不多对应接近 1 万块钱的保险赔付水平。按照这个指标来看，平均每台车对应的保险赔付金额降到了原来的三分之一左右。</p>
-<p>&nbsp;</p>
-<h1 style="text-align: center;"><span style="font-weight: bold; font-style: italic; color: #9ebbfe;">03 </span></h1>
-<p style="text-align: center;"><span style="font-weight: bold;">AI 能否改变劳动的定价方式？ </span></p>
-<p>&nbsp;</p>
-<p style="text-align: left;">这个时候再回过头来看，我们两周花的 27 块钱值不值？</p>
-<p style="text-align: left;">这是我今天最想跟大家说的一件事情。 <span style="font-weight: bold;">AI 在产业里最重要的结果，不是把人干掉、换成 AI，或者把司机的能力蒸馏出来，而是能不能在老板和司机之间建立一条通道，让司机变得更好。我们叫作「源源不断地创造好司机」。</span></p>
-<p style="text-align: left;">很多人可能会觉得，为什么还要创造好司机？自动驾驶来了以后，不就不需要司机了吗？</p>
-<p style="text-align: left;">其实我跟大家说一个可能跟你们常识不太一样的事情。在中国，未来五年内，自动驾驶能够替代的卡车司机比例，最高大概是 15%，最低是 10%。可是在五年之内，要退休的司机占 20%。</p>
-<p style="text-align: left;">很多司机在自动驾驶来临之前，就先撤了。</p>
-<p style="text-align: left;">因为司机除了开车以外，还要交接货物、记录流程、看管车辆，还要处理各种各样的七八件事情。这些事情说明，他实际上是一个做服务的人。</p>
-<p style="text-align: left;">他要对现场负责，对整个送货任务负最后的责任。这个责任不光是把着方向盘的事情。</p>
-<p style="text-align: left;"><span style="font-weight: bold;">未来五年，中国大概会面临 100 万优秀卡车司机的缺口。 </span>这是所有物流行业的人，包括在座各位，都要面对的问题。</p>
-<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/f1/0b/f10bad541797bdd5ea0a2e5578162e3c.png?imageView2/2/w/800/format/webp" height="720" /></p>
-<p style="text-align: left;"><span style="color: #bbbfc4;">G7 易流想要让一线工作者从 AI 中创收｜图源：极客公园</span></p>
-<p style="text-align: left;">为什么优秀的卡车司机留不住呢？因为他干得好还是不好，其实没有人知道。那他干脆就不用那么用心了。</p>
-<p style="text-align: left;">我们希望用 AI 做到的，就是让越来越多的人愿意更用心地运送货物，同时也能够得到自己的回报。我觉得这是 AI 可以带来的一个变化。</p>
-<p style="text-align: left;">上个月，我们请了 3000 个客户到现场。大家现在看到的是其中一天的场景，大概比今天这里的人还多。</p>
-<p style="text-align: left;">我们的技术同事在现场教物流客户怎么用 AI 激励自己的司机，怎么制定自己的 Agent。现场很热烈，很多人一个下午都坐在那里。现在的 Agent 比较容易学，通过我们的开发者平台，大家也能够比较快地上手。</p>
-<p style="text-align: left;">我能看到的一件事情是，未来两三年，AI 有机会改变这个行业，可能其他行业也是一样，改变劳动者的劳动定价方式。</p>
-<p style="text-align: left;"><span style="font-weight: bold;">也就是说，从计件制变成计质量、计品质。</span></p>
-<p style="text-align: left;">一旦我们身边的每个人，都有机会把自己好的品质展现出来，并且获得更好的回报，这个时候，AI 就算给行业带来了一些美好的改变。</p>
-<p style="text-align: left;">今天这个发言，其实源于一个月之前，我跟极客公园的张鹏总在我们家喝酒。</p>
-<p style="text-align: left;">我说，我感觉你们搞 To C 的，最后做 AI 要创造情绪价值。我们搞 To B 的，做 AI 什么叫闭环呢？</p>
-<p style="text-align: left;"><span style="font-weight: bold;">就是必须让那个一线干活的人，在你的 AI 里头得到一分钱、一毛钱、一块钱、十块钱、440 块钱的回报。</span></p>
-<p style="text-align: left;">我觉得，只有 AI 能让一线的人得到回报，这个 AI 才能转起来，而且对行业的帮助会越来越大。</p>
-<p style="text-align: left;">在座有很多年轻人，如果你们有兴趣，可以到我们公司来看看，我们一起推动这个行业往前走。</p>
-<p style="text-align: left;">谢谢大家！</p>
-<p style="text-align: left;"><span style="color: #bbbfc4;">*头图来源： 极客公园</span></p>
 <p style="text-align: left;"><span style="color: #bbbfc4;">本文为极客公园原创文章，转载请联系极客君微信 geekparkGO</span></p>]]></description>
 </item>
 </channel>
