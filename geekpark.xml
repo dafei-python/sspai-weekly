@@ -6,8 +6,535 @@
 <atom:link href="https://dafei-python.github.io/sspai-weekly/geekpark.xml" rel="self" type="application/rss+xml"/>
 <description>极客公园（全文，图片为 800px webp 缩略图）</description>
 <language>zh-CN</language>
-<lastBuildDate>Sun, 27 Dec 2026 21:25:44 +0800</lastBuildDate>
+<lastBuildDate>Mon, 28 Dec 2026 14:51:56 +0800</lastBuildDate>
 <ttl>60</ttl>
+<item>
+<title><![CDATA[吴晓波台上多了个 88 厘米的「分身」，这个个人机器人已量产一万台]]></title>
+<link>http://www.geekpark.net/news/376028</link>
+<guid isPermaLink="true">http://www.geekpark.net/news/376028</guid>
+<pubDate>Mon, 28 Dec 2026 14:51:56 +0800</pubDate>
+<description><![CDATA[<p>2026 年底，消费级具身智能机器人开始从展台往客厅搬了。</p>
+<p>12 月 26 日，厦门，吴晓波「AI 闪耀中国 2026」年终大秀开场时，台上并排站了两个「吴晓波」。小的那个身高 88 厘米，套着缩小版西装，说话的声线和停顿节奏跟吴晓波本人如出一辙。</p>
+<p>这台机器是上纬新材旗下消费级具身智能品牌「启元机器人」推出的启元 Q1。前几天，吴晓波频道还发过一条短片《送给外孙的第一台机器人》，片子里出镜的是启元机器人另一款产品启元 T1，文案里写了一句「一个新生儿的第一百天，与一家机器人公司的第一万台」。</p>
+<p>过去两年，机器人领域的新闻实在太多了。跳舞、跑马拉松、叠衣服的视频隔阵子就刷一次屏，看多了之后，普通人关心的问题其实挺简单：这些东西什么时候能买回家？买回家以后，到底能干嘛？</p>
+<p>带着这两个问题，可以看看启元机器人这一年是怎么走过来的。</p>
+<section data-mpa-action-id="my57r65y1yu4" data-pm-slice="0 0 []"></section>
+<section data-mpa-template="t" data-mpa-action-id="my57r65ybkp">
+<section data-mpa-template="t">
+<section>
+<section>
+<section>
+<section>
+<section>
+<p style="text-align: center;">&nbsp;</p>
+<p style="text-align: center;"><em><strong>01<br /></strong></em></p>
+</section>
+</section>
+<section>
+<section></section>
+</section>
+</section>
+</section>
+</section>
+<p style="text-align: center;"><strong>先解决「能稳定交付」的问题<br /></strong></p>
+</section>
+</section>
+<p style="text-align: center;">&nbsp;</p>
+<p>这两年大模型进步很快，但大家和 AI 打交道，基本还是局限在手机和电脑屏幕里。随着多模态感知和具身智能技术成熟，AI 开始有了物理载体，能在真实环境里看、听、判断并行动。</p>
+<p>行业里的评价标准也跟着变了。前两年大家主要看谁的酷炫，今年开始，投资人和消费者都在问同一件事：能不能稳定量产，按消费品的标准交到用户手里。</p>
+<p>从启元机器人 2026 年的时间线来看，它的重心基本都押在了交付上。经过 5 亿元核心研发投入后，启元机器人在 9 月 20 日发布了 启元 Q1 和 启元 T1 两款旗舰产品，起售价都定在 19999 元，9 月 22 日开售，10 月 5 日开始首批交付。</p>
+<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/6f/d4/6fd44442a06b1b29c1b8c05b0e20761d.png?imageView2/2/w/800/format/webp" /></p>
+<p>后面的产线爬坡节奏比外界预想的快不少：10 月 25 日量产到 5000 台，11 月 8 日到 10000 台。工厂的日产能也从最早的 10 台爬到了 240 台，11 月进一步从 400 台拉到了 4000 台，良率做到了 97%。</p>
+<p>一台标价两万元的消费品，普通家庭愿不愿意掏钱，很大程度上取决于品控靠不靠谱。启元机器人的做法是把车规级的耐久测试标准搬到了消费电子产线上&mdash;&mdash;核心线束要过 100 万次弯折，头部翻转舵机过 10 万次耐久，关节模组过 6 万次冲击，每台机器的装配数据终身可查。</p>
+<p>至少在量产和品控一致性这件事上，启元机器人用一年时间把消费级机器人的门槛先迈过去了。</p>
+<section data-mpa-action-id="my57rsnj1y7s" data-pm-slice="0 0 []"></section>
+<section data-mpa-template="t" data-mpa-action-id="my57rsnj215q">
+<section data-mpa-template="t">
+<section>
+<section>
+<section>
+<section>
+<section>
+<p style="text-align: center;">&nbsp;</p>
+<p style="text-align: center;"><em><strong>02<br /></strong></em></p>
+</section>
+</section>
+<section>
+<section></section>
+</section>
+</section>
+</section>
+</section>
+<p style="text-align: center;"><strong>给普通人用的「个人机器人」，</strong></p>
+<p style="text-align: center;"><strong>到底长什么样？<br /></strong></p>
+</section>
+</section>
+<p>&nbsp;</p>
+<p>如果把时间拉长一点看，电脑最早是给机构用的，后来变成了 PC；手机也是从少数人的工具变成了人手一台的消费品。个人机器人走的其实是同一条路：买家从工厂和科研机构，变成了普通个人和家庭。</p>
+<p>一旦要进家门，产品定义就得跟着改。智能音箱只管对话，扫地机只管地面，个人机器人需要把移动、运动、感知交互和 AI 能力放进同一个身体里。更重要的是，家里有老人、孩子和各种杂物，大家对这台机器的第一要求往往很朴素&mdash;&mdash;别占地、别伤人。</p>
+<p>启元机器人在硬件上做的取舍，基本都是冲着这些顾虑去的。机身用了轻量化的亲肤复合材料，核心关节是自研的 QDD 准直驱关节，直径 47 毫米、重 260 克，大概就一个鸡蛋大小。</p>
+<p>具体到产品，启元机器人把室内和户外拆给了两款定位不同的旗舰：</p>
+<p><strong>启元 Q1</strong>&nbsp;主打便携和日常陪伴。它高 88 厘米、重约 16 公斤，折叠起来能塞进背包带出门。全身 22 个自由度配合柔顺力控，拉着它的手就能一起走，碰到阻力会主动退让，提起来时也会自动停机防止乱蹬。玩法上偏互动和共创，支持 3D 打印 DIY 外壳、定制专属人设，平时也能陪孩子练实景英语、做自然语言编程启蒙，对开发者也开放了接口。</p>
+<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/25/60/2560dedea7fe5d45914736d9b12b619e.jpeg?imageView2/2/w/800/format/webp" /></p>
+<p><strong>启元 T1</strong>&nbsp;是 7 月发布的，同样重约 16 公斤，重点解决「走不出客厅平地」的问题。它用了一套 Transformer 跨形态一体架构，在室内是轮足形态，移动起来比较安静；到了户外遇到草坪、斜坡或台阶，能自己切换成四足形态走过去。带全家出门时，它可以语音跟拍、环绕运镜，还能联动运动相机，顺便帮着驮点随身物品。</p>
+<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/02/e0/02e079cfd6aa5e5d8dacdbaa193fd033.png?imageView2/2/w/800/format/webp" /></p>
+<p>目前，启元机器人的授权体验店已陆续落地华东、华南、华中及西北地区的 8 座城市，消费者在日常逛街时就能上手体验个人机器人。</p>
+<p>隐私和合规方面，11 月启元先后发布了《SSP 安全与隐私白皮书》，并同步通过了中国 CR、欧盟 CE 和美国 UL 3300 三洲认证，其中 UL 3300 是全球首张人形机器人证书。</p>
+<p>把产品形态、安全认证和量产都跑通，启元机器人在「个人机器人」这个新品类里确实抢先占住了一个清晰的位置。</p>
+<section data-mpa-action-id="my57th8e1m3l" data-pm-slice="0 0 []"></section>
+<section data-mpa-template="t" data-mpa-action-id="my57th8e11kb">
+<section data-mpa-template="t">
+<section>
+<section>
+<section>
+<section>
+<section>
+<p style="text-align: center;">&nbsp;</p>
+<p style="text-align: center;"><em><strong>03<br /></strong></em></p>
+</section>
+</section>
+<section>
+<section></section>
+</section>
+</section>
+</section>
+</section>
+<p style="text-align: center;"><strong>买回家之后，怎么避免吃灰？<br /></strong></p>
+</section>
+</section>
+<p>&nbsp;</p>
+<p>新硬件都绕不开一个考题：新鲜感过了怎么办？</p>
+<p>传统家电功能定格在出厂那天，个人机器人要想留在客厅，得靠持续进化。启元机器人的思路是「本体 + IP + 生态」，把硬件交付当成长期关系的起点。</p>
+<p>底层是四套 C 端自研模型：作业模型 QyroMind、交互模型 QyroVista、导航模型 QyroGo 与运动模型 QyroMotion。依托这套底座，启元机器人跑通了 OTA 节奏：11 月首次 OTA 更新近 50 项体验，启元 Q1 上线 6 个官方角色，启元 T1 新增地形识别与自动跟随；12 月 启元 Q1 推送 OTA 2.0，上线心意编排、万物课堂与睡前故事。</p>
+<p>开放生态也在搭台：QyroFlow 做外壳定制，QyroStore（技能商店）分发应用，QyroHub（元创工坊）供开发者调试仿真，从而降低创作门槛。截至目前，启元机器人开发者社区已有 1.5 万名开发者入驻，平台上线 50 余项 Skills、30 余种玩法，并在 GitHub、AtomGit 开放 SDK、机器人模型及工具链资源，持续吸引高校、创作者与产业伙伴加入生态。</p>
+<p>下半年启元机器人成为首个接入 WorkBuddy 的具身智能企业，以「数字大脑+实体身体」组合，打通大模型认知决策与机器人物理执行链路，成为 WorkBuddy 走进物理世界的入口。同时开源 QyroSim 世界模型仿真平台与 QyroFlow 外观个性化定制平台，并推出未来 5 年投入 10 亿元的「启元星生态计划」。</p>
+<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/91/4f/914f7a08de9cf3ec6664a51ec211e712.png?imageView2/2/w/800/format/webp" /></p>
+<p>回望 2026 年，启元机器人印证个人机器人具备万台量产、入户普及的基础。面向新一年，规模化品控的持续打磨、家庭刚需场景生态的建设、作业模型的落地应用，将成为重要看点。</p>
+<p>走进家门只是第一步，机器人持续融入家庭日常，会在用户真实、长期的使用里找到答案。</p>
+<section data-mpa-template="t">
+<section>
+<section data-pm-slice="4 3 [&quot;para&quot;,{&quot;tagName&quot;:&quot;section&quot;,&quot;attributes&quot;:{&quot;data-mpa-template&quot;:&quot;t&quot;,&quot;mpa-paragraph-type&quot;:&quot;ignored&quot;},&quot;namespaceURI&quot;:&quot;http://www.w3.org/1999/xhtml&quot;},&quot;para&quot;,{&quot;tagName&quot;:&quot;section&quot;,&quot;attributes&quot;:{&quot;mpa-from-tpl&quot;:&quot;t&quot;},&quot;namespaceURI&quot;:&quot;http://www.w3.org/1999/xhtml&quot;}]">
+<section data-pm-slice="3 4 []">*头图来源：启元机器人</section>
+</section>
+</section>
+</section>]]></description>
+</item>
+<item>
+<title><![CDATA[这 101 款 AI 硬件，为什么能成为年度风向标]]></title>
+<link>http://www.geekpark.net/news/376025</link>
+<guid isPermaLink="true">http://www.geekpark.net/news/376025</guid>
+<pubDate>Mon, 28 Dec 2026 14:40:47 +0800</pubDate>
+<description><![CDATA[<section data-mpa-template="t">
+<section data-pm-slice="3 5 []">
+<section><strong>作者｜李苏</strong><strong><br /></strong></section>
+<section><strong>编辑｜郑玄</strong></section>
+</section>
+</section>
+<p>过去一年，AI 硬件的产品边界明显扩大。手机与眼镜开始承担更多任务，家用设备也在接入模型。行业讨论的重心，也从「模型能力有多强」，转向一个更现实的问题：产品到底能不能完成具体工作？</p>
+<p>对硬件厂商而言，这意味着双重考验：既要证明技术能够切实改善体验，也要找到用户愿意买单的产品形态。</p>
+<p>AI 手机的普及过程提供了一个有代表性的例子。厂商几乎把能够接入的 AI 功能都接了一遍，但公开消费者调研显示，AI 功能在 11 项换机动因中排在末位，只有 8% 的消费者将其列为换机理由。模型能力与购买决策之间，并没有直接对应关系。</p>
+<p>这种变化让年度总结有了更高门槛。简单罗列新品无法说明行业进展，产品所处赛道和技术路线需要与真实销售表现放在一起观察。AI 硬件的创新已经分化，统一的功能清单很难解释不同设备的价值。</p>
+<p>近期，京东 Aidol 创造营联合京东金榜发布「Aidol 101 年度 AI 趋势好物金榜」。经过 S1 和 S2 两季选拔，六条赛道中的 101 款 AI 新品作为年度 AI 硬件代表上榜。评选综合京东金榜的真实消费数据，参考销售表现和增长速度，也考察用户口碑与品牌热度，消费者投票和创造营的产业观察被纳入其中。</p>
+<section>
+<section>
+<section>
+<p><strong>AI教育▼</strong></p>
+</section>
+<section>
+<section>
+<section>
+<section>
+<section>
+<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/8c/e8/8ce8f300d9888d30b62ace5a75444e33.png?imageView2/2/w/800/format/webp" /></p>
+<p><strong style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;">Agentic硬件▼</strong></p>
+</section>
+</section>
+</section>
+</section>
+</section>
+</section>
+<section>
+<section>
+<section>
+<section>
+<section>
+<section>
+<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/9b/e3/9be37b804fcf5bcba7947e69756605ba.png?imageView2/2/w/800/format/webp" /></p>
+<p><strong style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;">AI创客设备▼</strong></p>
+</section>
+</section>
+</section>
+</section>
+</section>
+</section>
+<section>
+<section>
+<section>
+<section>
+<section>
+<section>
+<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/79/b2/79b248087c4fd7023b0ca5a2229dfd53.png?imageView2/2/w/800/format/webp" /></p>
+<p><strong style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;">AI家庭娱乐▼</strong></p>
+</section>
+</section>
+</section>
+</section>
+</section>
+</section>
+</section>
+<section>
+<section>
+<section>
+<section>
+<section>
+<section>
+<section>
+<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/42/f8/42f83b4a9c03ff0e21eabb007576d2e0.png?imageView2/2/w/800/format/webp" /></p>
+<p><strong style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;">AI办公提效▼</strong></p>
+</section>
+</section>
+</section>
+</section>
+</section>
+</section>
+<section>
+<section>
+<section>
+<section>
+<section>
+<section>
+<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/53/76/5376d025f887f3bc08d4760c8398025e.png?imageView2/2/w/800/format/webp" /></p>
+<p><strong style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;">AI穿戴感知▼</strong></p>
+</section>
+</section>
+</section>
+</section>
+</section>
+</section>
+<section>
+<section>
+<section>
+<section>
+<section>
+<section>
+<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/b0/5f/b05f0add31c8eab4bcd237090acda4ea.png?imageView2/2/w/800/format/webp" /></p>
+<p><strong style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;">这份榜单的权威性来自一套可以交叉验证的评价过程。</strong></p>
+</section>
+</section>
+</section>
+</section>
+</section>
+</section>
+</section>
+<p>行业从业者和媒体参与选拔，京东金榜提供销售与口碑数据，消费者投票则保留了实际使用者的选择。几个维度相互印证，京东也由此把自身对 3C 硬件的理解转化为年度行业判断。</p>
+<section data-mpa-action-id="my2y5bg3i0a" data-pm-slice="0 0 []"></section>
+<section data-mpa-template="t" data-mpa-action-id="my2y5bg410ad">
+<section data-mpa-template="t">
+<section>
+<section>
+<section>
+<section>
+<section>
+<p style="text-align: center;">&nbsp;</p>
+<p style="text-align: center;"><em><strong>01<br /></strong></em></p>
+</section>
+</section>
+<section>
+<section></section>
+</section>
+</section>
+</section>
+</section>
+<p style="text-align: center;"><strong><span data-pm-slice="1 1 [&quot;para&quot;,{&quot;tagName&quot;:&quot;section&quot;,&quot;attributes&quot;:{&quot;data-mpa-template&quot;:&quot;t&quot;,&quot;mpa-paragraph-type&quot;:&quot;title&quot;},&quot;namespaceURI&quot;:&quot;http://www.w3.org/1999/xhtml&quot;,&quot;data-layout-id&quot;:null,&quot;data-dm-class&quot;:null},&quot;para&quot;,{&quot;tagName&quot;:&quot;section&quot;,&quot;attributes&quot;:{&quot;mpa-from-tpl&quot;:&quot;t&quot;,&quot;style&quot;:&quot;margin-left: 8px; margin-right: 8px;&quot;},&quot;namespaceURI&quot;:&quot;http://www.w3.org/1999/xhtml&quot;,&quot;data-layout-id&quot;:null,&quot;data-dm-class&quot;:null},&quot;node&quot;,{&quot;tagName&quot;:&quot;strong&quot;,&quot;attributes&quot;:{&quot;style&quot;:&quot;color: rgba(0, 0, 0, 0.9); font-size: 17px; letter-spacing: 0.578px; text-align: center;&quot;,&quot;mpa-from-tpl&quot;:&quot;t&quot;},&quot;namespaceURI&quot;:&quot;http://www.w3.org/1999/xhtml&quot;,&quot;data-dm-class&quot;:null},&quot;node&quot;,{&quot;tagName&quot;:&quot;span&quot;,&quot;attributes&quot;:{&quot;style&quot;:&quot;&quot;,&quot;mpa-is-content&quot;:&quot;t&quot;},&quot;namespaceURI&quot;:&quot;http://www.w3.org/1999/xhtml&quot;,&quot;data-dm-class&quot;:null}]">系统梳理产品分化，</span></strong></p>
+<p style="text-align: center;"><strong><span data-pm-slice="1 1 [&quot;para&quot;,{&quot;tagName&quot;:&quot;section&quot;,&quot;attributes&quot;:{&quot;data-mpa-template&quot;:&quot;t&quot;,&quot;mpa-paragraph-type&quot;:&quot;title&quot;},&quot;namespaceURI&quot;:&quot;http://www.w3.org/1999/xhtml&quot;,&quot;data-layout-id&quot;:null,&quot;data-dm-class&quot;:null},&quot;para&quot;,{&quot;tagName&quot;:&quot;section&quot;,&quot;attributes&quot;:{&quot;mpa-from-tpl&quot;:&quot;t&quot;,&quot;style&quot;:&quot;margin-left: 8px; margin-right: 8px;&quot;},&quot;namespaceURI&quot;:&quot;http://www.w3.org/1999/xhtml&quot;,&quot;data-layout-id&quot;:null,&quot;data-dm-class&quot;:null},&quot;node&quot;,{&quot;tagName&quot;:&quot;strong&quot;,&quot;attributes&quot;:{&quot;style&quot;:&quot;color: rgba(0, 0, 0, 0.9); font-size: 17px; letter-spacing: 0.578px; text-align: center;&quot;,&quot;mpa-from-tpl&quot;:&quot;t&quot;},&quot;namespaceURI&quot;:&quot;http://www.w3.org/1999/xhtml&quot;,&quot;data-dm-class&quot;:null},&quot;node&quot;,{&quot;tagName&quot;:&quot;span&quot;,&quot;attributes&quot;:{&quot;style&quot;:&quot;&quot;,&quot;mpa-is-content&quot;:&quot;t&quot;},&quot;namespaceURI&quot;:&quot;http://www.w3.org/1999/xhtml&quot;,&quot;data-dm-class&quot;:null}]">看见新的行业坐标</span><br /></strong></p>
+<p style="text-align: center;"><strong>&nbsp;</strong></p>
+</section>
+</section>
+<p>早期 AI 硬件常用设备类型划分市场，手机与电脑各自增加问答功能，眼镜等随身设备也开始接入模型。但当大模型逐渐成为通用基础设施，设备形态的差异正在被能力的同质化所稀释，仅按「手机、电脑、眼镜」划分市场，已经难以解释产品在真实使用中的价值分化。</p>
+<p>Aidol 101 没有继续沿用设备分类逻辑，而是以任务与场景组织六条赛道，并将部署方式、工作深度纳入评价体系。这意味着行业评价的重心，正在从「模型装在什么设备里」，转向「模型能够解决什么问题、以何种方式进入工作流」。榜单分类方式的变化，本身就是 AI 硬件从功能接入走向场景落地的一个观察切口。</p>
+<p>Agentic 硬件赛道中的机械革命大师之路 X10 桌面主机，代表了本地算力与持续智能体结合的路线。它由 NVIDIA RTX Spark 驱动，将 NVIDIA AI 与 RTX 图形技术集成到一台小巧的 Windows PC 中，面向创作和开发工作，支持常驻运行的 AI 智能体。模型和资料留在本地，智能体可以持续执行任务。</p>
+<p>这款产品的意义超出了 PC 性能升级。过去用户按需打开 AI 应用，桌面主机则尝试让 AI 成为固定工作空间的一部分。金榜将这类产品纳入 Agentic 硬件，捕捉到了智能体从临时调用走向持续运行的变化，也把数据隐私和部署成本等现实问题带进了年度观察。</p>
+<p>AI 办公提效赛道提供了另一组判断依据。讲应 AI 工作掌机通过 WhisPrompt 自动调度多款 AI 工具，用户提出任务后，设备在不同工具之间推进工作，减少来回切换和重复输入。它展示了专用设备如何承接连续任务。</p>
+<p>成熟配件也在被重新设计。科大讯飞 AI 录音卡强调让 AI 调用录音继续工作，星绩腾讯混元 AI 鼠标 X5PLUS 支持方言识别和外语翻译，罗技 ALTO KEYS K98M Plus 增加了 AI 自定义按键。录音设备与鼠标键盘都是用户熟悉的工具，AI 被直接放进原有操作习惯。</p>
+<p>这些产品形态各异，也呈现出 AI 进入工作的不同深度。专用掌机面向连续任务，录音卡帮助信息进入后续流程，鼠标键盘改造高频入口。办公提效由此呈现出清晰的产品层次，榜单不局限于单一功能评价所有设备，为提效需求呈现多样选择。</p>
+<p>AI 穿戴感知赛道的创新开始接近人的状态。ROKID Glasses2 乐奇 AI 智能眼镜 2 代将语音和视觉能力带入随身设备，Looki L1 生活助手尝试更无感地记录生活，融入日常；NUNA AI 智能吊坠则能记录用户的情绪与压力状态。并穿戴设备开始从信息提示走向状态理解，交互位置也从掌心更接近人的视线和声音。</p>
+<p>感知范围还在向睡眠和身体指标延伸。情绪追踪与整夜睡眠监测进入产品探索后，硬件需要处理更长期的数据，用户也会更在意识别是否准确以及信息是否值得回看。上榜的产品让我们看到，随身设备从交互工具向个人数据入口的演变，功能是否克制和隐私如何保护也随之成为评价的一部分。</p>
+<p>三条赛道共同呈现出 AI 硬件的分化方式，产品差异已经落到持续运行和任务流程之中，随身设备积累的个人状态也成为新的创新方向。在部署与交互上呈现差异的各类产品都被收入榜单，体现的正是京东在硬件领域多年深耕的判断力与前瞻性，也让行业看到当前产品形态探索的多样面貌。</p>
+<section data-mpa-action-id="my2y8sb71ser" data-pm-slice="0 0 []"></section>
+<section data-mpa-template="t" data-mpa-action-id="my2y8sb7rzx">
+<section data-mpa-template="t">
+<section>
+<section>
+<section>
+<section>
+<section>
+<p style="text-align: center;">&nbsp;</p>
+<p style="text-align: center;"><em><strong>02<br /></strong></em></p>
+</section>
+</section>
+<section>
+<section></section>
+</section>
+</section>
+</section>
+</section>
+<p style="text-align: center;"><strong><span data-pm-slice="1 1 [&quot;para&quot;,{&quot;tagName&quot;:&quot;section&quot;,&quot;attributes&quot;:{&quot;data-mpa-template&quot;:&quot;t&quot;,&quot;mpa-paragraph-type&quot;:&quot;title&quot;},&quot;namespaceURI&quot;:&quot;http://www.w3.org/1999/xhtml&quot;,&quot;data-layout-id&quot;:null,&quot;data-dm-class&quot;:null},&quot;para&quot;,{&quot;tagName&quot;:&quot;section&quot;,&quot;attributes&quot;:{&quot;mpa-from-tpl&quot;:&quot;t&quot;,&quot;style&quot;:&quot;margin-left: 8px; margin-right: 8px;&quot;},&quot;namespaceURI&quot;:&quot;http://www.w3.org/1999/xhtml&quot;,&quot;data-layout-id&quot;:null,&quot;data-dm-class&quot;:null},&quot;node&quot;,{&quot;tagName&quot;:&quot;strong&quot;,&quot;attributes&quot;:{&quot;style&quot;:&quot;color: rgba(0, 0, 0, 0.9); font-size: 17px; letter-spacing: 0.578px; text-align: center;&quot;,&quot;mpa-from-tpl&quot;:&quot;t&quot;},&quot;namespaceURI&quot;:&quot;http://www.w3.org/1999/xhtml&quot;,&quot;data-dm-class&quot;:null},&quot;node&quot;,{&quot;tagName&quot;:&quot;span&quot;,&quot;attributes&quot;:{&quot;style&quot;:&quot;&quot;,&quot;mpa-is-content&quot;:&quot;t&quot;},&quot;namespaceURI&quot;:&quot;http://www.w3.org/1999/xhtml&quot;,&quot;data-dm-class&quot;:null}]">真实场景与消费验证</span><br /></strong></p>
+</section>
+</section>
+<p>&nbsp;</p>
+<p>AI 创客设备、AI 家庭娱乐与 AI 教育，构成了榜单中三条以真实场景为核心的赛道。对这类产品而言，模型参数只是底层能力的一部分，真正决定用户是否买单的，是任务完成效果、交互体验，以及产品能否长期嵌入用户的生活与工作节奏。</p>
+<p>作为行业首个 AI 硬件全链路孵化项目，Aidol 创造营会持续跟进产品走向消费市场的过程，产品评价不只发生在评选当期，团队展示功能之后，还要面对后续量产和销售的实际考验，因此上榜的产品，正是经历了一年来的真实市场验证，在生活具体的场景中产生价值的产品。</p>
+<p>对创客设备来说，第一步是把设计变成合格实物。安克 eufyMake E1 将立体纹理打印带到桌面，并在配套应用中提供 AI 创作功能。个人创作者可以从设计进入实物制作，小批量定制也不必完全依赖外部服务。长朗 ePrint 四合一 UV 打印机进一步整合多种工艺，减少设备切换。</p>
+<p>这类产品把 AI 设计与物理制造接在了一起。设计时间可以被压缩，材料选择和工艺控制仍需实际检验。能上榜的产品不仅需要拥有生成能力，能否让创意稳定变成商品才是核心考量因素。它呈现出 AI 创客设备进入小型工作室和个人生产的真实路径。</p>
+<p>BodyPark ATOM 口袋 AI 私教机将动作识别和语音纠错放进便携设备，家庭健身由训练后的记录转向动作进行中的指导。游戏和宠物看护等方向也出现在家庭娱乐赛道，设备开始识别人的动作与家庭环境，再给出即时反馈。</p>
+<p>焕动光年 AI 体感游戏机将身体动作作为控制方式，支持亲子聚会多人同玩。手柄操作不再是参与游戏的前提，不熟悉游戏的家庭成员也能加入。这类设备进入家庭后，识别准确率与响应速度直接影响体验。误判会打断训练或游戏，响应滞后也会削弱使用意愿。识别和反馈是否稳定，直接关系到家人是否愿意再次打开设备。</p>
+<p>AI 教育赛道则出现了更细的产品分工。京东方健康全景 Pro AI 读写台通过 BB 光路模拟远眺效果，将近视防控和学习环境纳入设计。科大讯飞 T90 Lite 围绕 1 对 1 精准化的查漏补缺与答疑辅导展开，技术开始参与每天发生的学习任务。</p>
+<p>早教和作业批改之外，答疑辅导与读写环境改造也有产品上榜。AI 教育没有停留在答题功能上，儿童互动和视力保护等需求同样被纳入产品设计。这些产品类型构成了较完整的 AI 教育分类，家长可以根据孩子的年龄和学习任务比较用途，选购时有了更具体的参照。</p>
+<p>将这些产品分析与京东的销售数据和用户口碑放在一起，这份榜单呈现出的就不只是技术创新，还有产品在消费端的实际表现。专业读者可以从中了解新的产品方向，一些已经被市场接受的创新产品，也有机会被更多人看到。</p>
+<section data-mpa-action-id="my2y9aj9145o" data-pm-slice="0 0 []"></section>
+<section data-mpa-template="t" data-mpa-action-id="my2y9aj91nvj">
+<section data-mpa-template="t">
+<section>
+<section>
+<section>
+<section>
+<section>
+<p style="text-align: center;">&nbsp;</p>
+<p style="text-align: center;"><em><strong>03<br /></strong></em></p>
+</section>
+</section>
+<section>
+<section></section>
+</section>
+</section>
+</section>
+</section>
+<p style="text-align: center;"><strong><span data-pm-slice="1 1 [&quot;para&quot;,{&quot;tagName&quot;:&quot;p&quot;,&quot;attributes&quot;:{&quot;style&quot;:&quot;margin: 25px 8px; text-align: justify; color: rgb(0, 0, 0); letter-spacing: 1px; font-size: 16px; line-height: 1.75;&quot;,&quot;mpa-paragraph-type&quot;:&quot;body&quot;},&quot;namespaceURI&quot;:&quot;http://www.w3.org/1999/xhtml&quot;,&quot;data-layout-id&quot;:null,&quot;data-dm-class&quot;:null},&quot;node&quot;,{&quot;tagName&quot;:&quot;strong&quot;,&quot;attributes&quot;:{&quot;style&quot;:&quot;margin-top: 0px; margin-bottom: 0px; text-align: left; color: rgb(0, 0, 0); letter-spacing: 0px; font-size: 16px; line-height: 1.6;&quot;},&quot;namespaceURI&quot;:&quot;http://www.w3.org/1999/xhtml&quot;,&quot;data-dm-class&quot;:null}]">京东如何把 3C 积累</span></strong></p>
+<p style="text-align: center;"><strong><span data-pm-slice="1 1 [&quot;para&quot;,{&quot;tagName&quot;:&quot;p&quot;,&quot;attributes&quot;:{&quot;style&quot;:&quot;margin: 25px 8px; text-align: justify; color: rgb(0, 0, 0); letter-spacing: 1px; font-size: 16px; line-height: 1.75;&quot;,&quot;mpa-paragraph-type&quot;:&quot;body&quot;},&quot;namespaceURI&quot;:&quot;http://www.w3.org/1999/xhtml&quot;,&quot;data-layout-id&quot;:null,&quot;data-dm-class&quot;:null},&quot;node&quot;,{&quot;tagName&quot;:&quot;strong&quot;,&quot;attributes&quot;:{&quot;style&quot;:&quot;margin-top: 0px; margin-bottom: 0px; text-align: left; color: rgb(0, 0, 0); letter-spacing: 0px; font-size: 16px; line-height: 1.6;&quot;},&quot;namespaceURI&quot;:&quot;http://www.w3.org/1999/xhtml&quot;,&quot;data-dm-class&quot;:null}]">带进 AI 硬件孵化</span><br /></strong></p>
+<p><strong>&nbsp;</strong></p>
+</section>
+</section>
+<p>AI 硬件团队完成原型后，困难往往才刚开始。</p>
+<p>小批量生产需要供应链配合，产品上市还要找到第一批用户。京东启动 Aidol 创造营，瞄准的正是这些具体工作，也让硬件创新能够从一次展示继续走向市场。</p>
+<p>4 月 26 日，京东面向全球征集创新项目，并联合产业伙伴开放供应链和技术，也开放营销与渠道资源。Aidol 创造营从产品选拔到后续扶持，持续助力优秀产品成长。第二季中前置性增加了 48 小时极限造物挑战，让创新团队现场链接前沿产品，完成创意验证；DemoShow 为新品展示提供公开舞台，高光之夜集中呈现阶段成果。对于早期项目，产品被看见只是起点，后续的新奇众筹和新品发新会继续验证用户是否愿意购买。</p>
+<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/5d/b0/5db098dbef84300d89c79e1ab6af2c2a.jpeg?imageView2/2/w/800/format/webp" /></p>
+<p>新奇众筹为产品提供接触早期用户的机会，新品发新承接上市，长线扶持继续覆盖后续经营。京东把这些环节接在 Aidol 创造营之后，使其与一次性的硬件评选有了明显区别。</p>
+<p>众筹在这里承担着直接的市场测试。用户的预约和反馈可以帮助团队判断需求，再调整后续生产安排。对于尚未建立品牌认知的新团队，这些信息能够减少上市初期的盲目投入。</p>
+<p>JoyInside 技术开放和资本对接服务于研发与项目成长，全链包销与出海支持则面向上市后的经营。京东也提供线上线下曝光，让新品牌有机会接触更多用户。不同阶段的资源被接在一起，团队不必自行寻找每一类合作伙伴。</p>
+<p>这些安排与京东的超级供应链优势有关。京东从 3C 硬件起家，长期与硬件品牌和渠道伙伴合作，对产品从量产到销售的过程并不陌生。硬件创业团队通常擅长研发，平台则补上了他们相对陌生的市场环节。供应链由此向创新上游延伸，京东也参与到产品定义和量产之中。</p>
+<p>市场结果已经开始出现。首季 Aidol 创造营获得 Super Aidol 奖的安克 eufyMake E1，618 期间成交额环比增长超过 100%。</p>
+<p>京东 11.11 前半程，Aidol 创造营超 50 款 AI 硬件新品成交额环比增长超 130%。公开报道还显示，参与创新孵化的团队已经超过 200 个。两组数据分别呈现了产品接受度与项目参与度，也让创造营的孵化效果有了更宽的观察范围。</p>
+<p>AI 硬件新品的成长因此也经历了连续的评价过程：产品先经过创造营的选拔，再在真实的消费市场中接受销售与口碑的检验。京东长期积累的品牌合作与渠道覆盖，为这套机制提供了现实支撑。销售数据和用户反馈作为重要的评选一句，榜单便不止于行业判断，亦了消费侧依据。</p>
+<p>行业判断和市场反馈被集中呈现在这一份年度榜单里，京东对 AI 硬件的影响力也因此有了具体的承载。</p>
+<p>专业读者可以通过「Aidol 101 年度 AI 好物金榜」，快速看清 AI 硬件这一年走到了哪里、下一步可能往哪个方向发展；创新团队也能借助 Aidol 创造营与，更直接地接触市场和真实用户。</p>
+<p>京东把多年积累的供应链优势和用户口碑，变成服务硬件创新的能力。这样一来，榜单不只是给行业看的趋势参考，也能帮消费者判断：哪些产品真正解决了日常痛点，哪些只是停留在概念层面。</p>
+<p>所以，京东做 Aidol 创造营、「Aidol 101 年度 AI 好物金榜」，不只是一次产品评选，更是在 AI 硬件爆发前，提前搭建「创新&mdash;验证&mdash;销售&mdash;反馈」的闭环。它为行业提供了一个可以交叉验证的评价坐标，也为消费者建立了从真实需求到具体产品的连接。</p>
+<p>而这份榜单的价值，并不会在发布时结束。它还要继续接受销量、复购、口碑和长期使用体验的检验，真正成为 AI 硬件行业的风向标。风向不止定格当下，更引向明年：我们期待更多新形态、新体验的产品陆续崭露头角，把技术落地到真实日常，让这份榜单持续捕捉产业脉动，持续定义 AI 硬件前行的方向。</p>
+<p><iframe src="//player.bilibili.com/player.html?isOutside=true&amp;aid=117862542871251&amp;bvid=BV1rE1fzPEFM&amp;cid=44851725414&amp;p=1" frameborder="no" scrolling="no" allowfullscreen="allowfullscreen"></iframe></p>
+<section data-mpa-template="t">
+<section>
+<section data-pm-slice="4 3 [&quot;para&quot;,{&quot;tagName&quot;:&quot;section&quot;,&quot;attributes&quot;:{&quot;data-mpa-template&quot;:&quot;t&quot;,&quot;mpa-paragraph-type&quot;:&quot;ignored&quot;},&quot;namespaceURI&quot;:&quot;http://www.w3.org/1999/xhtml&quot;},&quot;para&quot;,{&quot;tagName&quot;:&quot;section&quot;,&quot;attributes&quot;:{&quot;mpa-from-tpl&quot;:&quot;t&quot;},&quot;namespaceURI&quot;:&quot;http://www.w3.org/1999/xhtml&quot;}]">
+<section data-pm-slice="3 4 []">*头图来源：AI 生成</section>
+<section>本文为极客公园原创文章，转载请联系极客君微信 geekparkGO</section>
+</section>
+</section>
+</section>]]></description>
+</item>
+<item>
+<title><![CDATA[技术普惠如何接住老年人？拼多多重估平台服务]]></title>
+<link>http://www.geekpark.net/news/376020</link>
+<guid isPermaLink="true">http://www.geekpark.net/news/376020</guid>
+<pubDate>Mon, 28 Dec 2026 14:16:16 +0800</pubDate>
+<description><![CDATA[<section>
+<p><strong>作者｜李苏</strong></p>
+<p><strong>编辑｜郑玄</strong></p>
+</section>
+<p>近期，拼多多客服热线推出一项面向老年用户的新服务。年满 60 周岁并在拼多多 App 完成实名认证且账号信用正常的用户，拨打电话后会被系统自动识别，语音导航随之简化，人工客服优先接入。在线客服也缩短了人工入口，聊天场景支持语音转文字。</p>
+<p>此前，天津一位老人误把饲料玉米面当成食用玉米粉，24.96 元的订单在几次沟通后仍没有解决。热线升级后，她在 10 秒内接通人工，客服协助完成退款。</p>
+<p>拼多多的生意建立在大量普通用户持续完成交易之上，平台需要降低每一次购物的阻力。对不熟悉智能手机的老人来说，人工客服也可以构成技术效率。系统处理标准化信息，人工帮助用户把问题说清楚，原本可能中断的售后得以完成。</p>
+<p>过去，平台更擅长用产品和算法提高交易效率，客服往往被看作售后成本。拼多多此次调整提供了一个不同的观察角度。对于已经跨越下载和支付门槛的老年用户，购物之后的服务决定了他们能否成为长期的平台用户，技术普惠由此进入用户经营。</p>
+<p>中国互联网络信息中心发布的《互联网助力数字消费发展蓝皮书》显示，全国 60 周岁以上网民的网购使用率达到 69.8%。老人已经成为网络消费的重要参与者，平台覆盖用户的方式也随之改变。</p>
+<p>下载应用和完成支付，都不等于平台已经覆盖了老年用户。人工客服进入适老化服务，关系到拼多多能否继续扩大有效用户范围，也关系到这些用户是否愿意持续交易。</p>
+<section>
+<section>
+<section>
+<section>
+<section data-pb-heading-number="1">
+<p style="text-align: center;">&nbsp;</p>
+<p style="text-align: center;"><em><strong>01</strong></em></p>
+</section>
+</section>
+<section>
+<section></section>
+</section>
+</section>
+</section>
+<p style="text-align: center;" data-pb-heading-title="1"><strong>适老化开始影响交易完成</strong></p>
+<p style="text-align: center;" data-pb-heading-title="1">&nbsp;</p>
+</section>
+<p>南昌一位老人第一次在网上给汽车买配件。下单后，他仍担心刹车灯的规格买错，拨打电话 10 多秒后，人工客服接通。客服核对订单编号和规格，确认他购买的就是主驾驶左内侧配饰灯，又引导他找到商家的回复。</p>
+<p>这次求助说明，许多老年用户已经能够独立下单，困难往往出现在购物之后。</p>
+<p>拼多多此前上线的长辈版，已经在订单和聊天等流程中简化界面并放大字体。此次热线升级继续处理页面之外的问题。系统确认用户身份后，人工客服直接接手，可以调用订单信息，并作出有效的判断。</p>
+<p>对平台来说，这项改动也改变了老年用户与平台的关系。过去遇到复杂问题，一些老人只能等子女帮忙。人工客服介入后，他们有机会独立解决售后，平台不再只是下单时使用的工具，也成为购物之后可以直接求助的对象。</p>
+<p>一次服务由此影响到以后的消费选择。</p>
+<p>拼多多还在售后环节保留了一键申请专人跟进的入口。老年用户与商家沟通后仍未解决问题，可以继续由平台人员处理并回传进展。人工服务由此覆盖商家沟通无法解决的情况，平台也承担了更多交易协调责任。</p>
+<p>这对电商平台的组织方式提出了要求。客服的工作已经超出信息回复，还要理解订单和物流，并在必要时推动售后流程。有了订单和物流数据，人工客服完成协调，整个处理过程的效率也由此形成。</p>
+<p>政策对适老化的要求也在向这个方向深入。2020 年国务院办公厅印发的实施方案，要求传统服务方式与智能化服务创新并行。2023 年工信部进一步提出数字技术适老化从有到优，线上服务需要考虑老年人的使用习惯，传统人工渠道继续发挥保障作用。</p>
+<p>三大运营商此前已经推出老年用户直达人工的做法，而电商平台更多从长辈模式入手。电商的交易链条更长，商品规格和售后情况也更复杂，人工服务需要理解平台规则和订单信息。拼多多把人工优先接进网购全流程，使适老化开始影响交易能否完成。</p>
+<p>对拼多多而言，这既是服务能力的拓展，也是用户覆盖的扩大。</p>
+<section>
+<section>
+<section>
+<section>
+<section data-pb-heading-number="1">
+<p style="text-align: center;">&nbsp;</p>
+<p style="text-align: center;"><em><strong>02</strong></em></p>
+</section>
+</section>
+<section>
+<section></section>
+</section>
+</section>
+</section>
+<p style="text-align: center;" data-pb-heading-title="1"><strong>人工客服的成本如何衡量</strong></p>
+<p style="text-align: center;" data-pb-heading-title="1">&nbsp;</p>
+</section>
+<p>客服越自动化，平台看起来越节省成本。</p>
+<p>智能语音和多级菜单可以处理大量常规咨询。但现实是，这套效率在老年用户面前有时会失效。用户无法通过菜单时，平台节省的成本可能只是被转移到了用户身上。</p>
+<p>所以，一次次金额不高，但却足够影响人交易效率甚至导致失败的交易就此形成。挫败感会影响用户对网购的信任，但这些损失最终却不会出现在客服报表上。</p>
+<p>江苏盐城一位老人遇到门把手物流延迟后，客服核实天气影响，给出退款重买的方案，并提供 6 元补偿&mdash;&mdash;更重要的是，客服在一次沟通中解释原因并给出可行方案，老人不必在商家与平台之间反复沟通。</p>
+<p>这种成本转移对于拼多多尤其值得注意&mdash;&mdash;它一直面向大众消费市场，用户数量庞大。看似微小的使用障碍，也可能在规模中放大。人工客服优先服务特定老人，相当于平台用更明确的资源投入减少这类摩擦。</p>
+<p>服务对象经过明确限定，平台得以把人工资源投入真正需要帮助的人群，成本控制由此有了更精细的方式，并最终相辅相成。一方面，系统会识别符合条件的使用者，另一方面，人工坐席去集中处理复杂问题&mdash;&mdash;这是一个既能扩大服务，同时又能管理投入的办法。</p>
+<p>拼多多面对的用户习惯差异巨大，统一的自动化流程很难覆盖所有人。把老年用户识别出来，相当于为不同能力的人保留不同服务路径。平台不必为所有来电增加人工投入，也能减少最需要帮助的人被系统拦住。</p>
+<p>客服由此成为平台经营的一部分。一次成功售后可以保住用户对平台的信任，长期看也有助于降低重新获取用户的压力。这里的效果无法通过单笔订单衡量，需要观察用户此后的使用。</p>
+<p>一个能够独立网购的老人，未来可以持续产生消费，一次失败的售后却可能让他减少使用。人工客服增加的一次通话成本，可能换来售后完成和用户继续消费。这个过程中，电话本身变长了，但却不代表整个服务流程更低效。</p>
+<p>人工客服的成本因此需要放到订单能否完成和用户是否留下之中衡量。技术普惠的商业逻辑正体现在这里，平台帮助老人跨过使用障碍，也减少了交易中途流失的可能。</p>
+<p>最终，人工客服的价值不再只由接听数量决定，问题是否真正解决成为更重要的标准。</p>
+<section>
+<section>
+<section>
+<section>
+<section data-pb-heading-number="1">
+<p style="text-align: center;">&nbsp;</p>
+<p style="text-align: center;"><em><strong>03</strong></em></p>
+</section>
+</section>
+<section>
+<section></section>
+</section>
+</section>
+</section>
+<p style="text-align: center;" data-pb-heading-title="1"><strong>交易效率</strong></p>
+<p style="text-align: center;" data-pb-heading-title="1">&nbsp;</p>
+</section>
+<p>拼多多最新财报提供了理解这次升级的公司背景。</p>
+<p>2026 年第三季度，PDD Holdings 营收 1083.41 亿元，同比基本持平，研发费用达到 50.59 亿元，同比增长 16.8%。前三季度研发费用合计 140.44 亿元，高于上年同期的 115.01 亿元。</p>
+<p>营收增速放缓没有改变研发投入增长的方向。财报并未拆分老年客服的具体投入，研发增长也无法直接解释这项服务。不过，一个更大的公司背景却隐藏在这份财报中&mdash;&mdash;拼多多仍在为平台能力投入资源。</p>
+<p>在平台生意中，研发成果通常体现为推荐和交易系统，客服则被视为运营部门的工作。此次升级把两者放在了同一个服务程序里。结果就是，身份识别和订单数据由系统提供，人工客服使用这些信息解决问题，技术投入则开始直接影响用户体验。</p>
+<p>这也解释了拼多多为什么需要同时建设技术与服务组织。</p>
+<p>老年用户的需求更复杂，标准化工具有时难以覆盖。平台如果只优化模型而缺少人工承接，部分用户仍会停留在流程之外，而技术普惠要求平台把服务能力一并纳入效率。</p>
+<p>消费者一侧的变化已经体现在具体功能上。订单搜索预计本月底支持语音和自然语言，老人可以用更熟悉的方式找到订单。下单环节的额外提示和高价商品智能屏蔽策略，换句话说，拼多多正试图将风险识别提前到交易发生之前。</p>
+<p>人工客服处理已经发生的复杂问题，后台数据和平台规则为这次沟通提供支持。研发投入由此与人工组织发生联系，技术最终落实为普通人能够完成一次购物，也能独立处理购物之后的问题。</p>
+<p>但人工优先并不意味着放弃自动化。拼多多依然依靠系统识别用户，人工进入系统难以处理的沟通环节。自动化负责常规识别和流程调用，人工客服处理复杂表达，平台由此把两类资源放在更合适的位置。</p>
+<p>互联网产品过去常常默认用户能够适应系统，拼多多这次调整则让系统先识别谁需要帮助，让不同能力的人都有机会完成交易。平台服务更广泛人群的重要性，也在这里转化为实际的用户经营。</p>
+<p>对拼多多而言，老年用户能够独立找到订单和处理售后，平台的服务范围才算真正扩大。这种覆盖改善了消费体验，也可能带来更稳定的用户关系。技术投入因此有了可以感知的商业落点。</p>
+<p>平台客服介入复杂售后，也会影响商家的经营成本&mdash;&mdash;规格确认和异常订单如果缺少平台协调，商家需要投入更多时间处理，消费者则可能在多次沟通中放弃交易。拼多多把这部分工作留在平台侧，实际上是在用服务投入维护交易秩序。</p>
+<p>这与研发投入形成了一条清晰的商业链条。</p>
+<p>系统先降低识别和调用信息的成本，人工客服再利用这些信息处理复杂问题，售后结果则回到用户经营。客服升级规模有限，却对应着平台最核心的交易效率。</p>
+<p>对拼多多而言，这项服务最终还要回到经营数据。人工接通后解决了多少问题，或许将决定平台是否值得长期投入。售后完成率和用户留存的改善，将决定人工客服能否成为平台效率的一部分，也将决定拼多多的用户边界能否真正扩大。</p>
+<section>
+<p>*头图来源：AI 生成</p>
+<p>本文为极客公园原创文章，转载请联系极客君微信 geekparkGO</p>
+</section>]]></description>
+</item>
+<item>
+<title><![CDATA[抖音将治理「同质化 AI 短剧」；华为高管称下一目标是手机出货 2 亿；智元预热「具身偶像」机器人 NORA]]></title>
+<link>http://www.geekpark.net/news/375977</link>
+<guid isPermaLink="true">http://www.geekpark.net/news/375977</guid>
+<pubDate>Mon, 28 Dec 2026 08:57:48 +0800</pubDate>
+<description><![CDATA[<div data-page-id="Zx86dpgm3oByRzxBD3nck8QHnke" data-lark-html-role="root" data-docx-has-block-data="true">
+<div data-type="image" data-ace-gallery-json="{&quot;items&quot;:[{&quot;uuid&quot;:&quot;457df900-008d-465f-b825-68f1ed4070f3&quot;,&quot;height&quot;:392,&quot;width&quot;:1640,&quot;currHeight&quot;:392,&quot;currWidth&quot;:1640,&quot;natrualHeight&quot;:392,&quot;natrualWidth&quot;:1640,&quot;pluginName&quot;:&quot;imageUpload&quot;,&quot;scale&quot;:1,&quot;src&quot;:&quot;https%3A%2F%2Finternal-api-drive-stream.feishu.cn%2Fspace%2Fapi%2Fbox%2Fstream%2Fdownload%2Fpreview%2FCy1Jb30zGoWSqpxBRMCcHqrDnYc%2F%3Fpreview_type%3D16&quot;,&quot;file_token&quot;:&quot;Cy1Jb30zGoWSqpxBRMCcHqrDnYc&quot;,&quot;image_type&quot;:&quot;image/png&quot;,&quot;size&quot;:72016,&quot;comments&quot;:[]}]}"><img src="https://geek.feishu.cn/space/api/box/stream/download/asynccode/?code=NWRjMDhiMzE5MDdhZjQyNzQ5ZDY2NmFkOWI0NTQ4YTdfd1ZWbGlZeGo3Sk5KaHBvZGE5VzdVZllIMVJPZHJxVktfVG9rZW46Q3kxSmIzMHpHb1dTcXB4QlJNQ2NIcXJEblljXzE3OTg0MTkzMzM6MTc5ODQyMjkzM19WNA&amp;add_watermark=true&amp;scene_type=CCM" data-single-block="true" data-snapshot="eyJ0eXBlIjoiaW1hZ2UiLCJwYXJlbnRfaWQiOiJaeDg2ZHBnbTNvQnlSenhCRDNuY2s4UUhua2UiLCJjb21tZW50cyI6W10sInJldmlzaW9ucyI6W10sImxvY2tlZCI6ZmFsc2UsImhpZGRlbiI6ZmFsc2UsImF1dGhvciI6Ijc2NzI2MDA3Nzg3NjYzMDY1MzQiLCJhbGlnbiI6ImNlbnRlciIsImltYWdlIjp7InRva2VuIjoiQ3kxSmIzMHpHb1dTcXB4QlJNQ2NIcXJEblljIiwibWltZVR5cGUiOiJpbWFnZS9wbmciLCJzaXplIjo3MjAxNiwic2NhbGUiOjEsIndpZHRoIjoxNjQwLCJoZWlnaHQiOjM5MiwibmFtZSI6IjAxIOWImuWPkeeUny5wbmciLCJjcm9wIjpbMCwwLDAsMF0sInJvdGF0aW9uIjowLCJjYXB0aW9uIjp7InRleHQiOnsiYXBvb2wiOnsibmV4dE51bSI6MCwibnVtVG9BdHRyaWIiOm51bGx9LCJpbml0aWFsQXR0cmlidXRlZFRleHRzIjp7ImF0dHJpYnMiOm51bGwsInRleHQiOm51bGx9fX19LCJhcmVhX2NvbW1lbnRzIjp7fX0=" data-suite="eyJmaWxlVG9rZW4iOiJDeTFKYjMwekdvV1NxcHhCUk1DY0hxckRuWWMiLCJvYmpUeXBlIjoiZG9jeCIsIm9ialRva2VuIjoiZG94Y253SjN2Q3piYXRKaGdzSmNKeVAzek1oIiwib3JpZ2luU3JjIjoiaHR0cHM6Ly9pbnRlcm5hbC1hcGktZHJpdmUtc3RyZWFtLmZlaXNodS5jbi9zcGFjZS9hcGkvYm94L3N0cmVhbS9kb3dubG9hZC9wcmV2aWV3L0N5MUpiMzB6R29XU3FweEJSTUNjSHFyRG5ZYy8/cHJldmlld190eXBlPTE2In0=" data-src="https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/all/Cy1Jb30zGoWSqpxBRMCcHqrDnYc/?mount_node_token=doxcnwJ3vCzbatJhgsJcJyP3zMh&amp;mount_point=docx_image" data-width="1640" data-height="392" data-lark-image-uri="drivetoken://Cy1Jb30zGoWSqpxBRMCcHqrDnYc" data-lark-image-width="1640" data-lark-image-height="392" /></div>
+<h2><strong>华为何刚谈下一个目标：手机发货量重返 2 亿台</strong></h2>
+<div data-type="image" data-ace-gallery-json="{&quot;items&quot;:[{&quot;uuid&quot;:&quot;c50955f0-ca76-41ba-b221-20e4187248ac&quot;,&quot;height&quot;:503,&quot;width&quot;:954,&quot;currHeight&quot;:503,&quot;currWidth&quot;:954,&quot;natrualHeight&quot;:503,&quot;natrualWidth&quot;:954,&quot;pluginName&quot;:&quot;imageUpload&quot;,&quot;scale&quot;:1,&quot;src&quot;:&quot;https%3A%2F%2Finternal-api-drive-stream.feishu.cn%2Fspace%2Fapi%2Fbox%2Fstream%2Fdownload%2Fpreview%2FT5MfbkTO4oxBvHxNC1PceFtenab%2F%3Fpreview_type%3D16&quot;,&quot;file_token&quot;:&quot;T5MfbkTO4oxBvHxNC1PceFtenab&quot;,&quot;image_type&quot;:&quot;image/png&quot;,&quot;size&quot;:428333,&quot;comments&quot;:[]}]}"><img src="https://geek.feishu.cn/space/api/box/stream/download/asynccode/?code=NTk2YWNmMWY5ZTkyNWIyMzhiYTJjZTJmYmY0M2IyMGVfbXhUOUVvQzVHb2pwdng4SmUxMFcwVHVTbmw5SkVqaUdfVG9rZW46VDVNZmJrVE80b3hCdkh4TkMxUGNlRnRlbmFiXzE3OTg0MTkzMzM6MTc5ODQyMjkzM19WNA&amp;add_watermark=true&amp;scene_type=CCM" data-single-block="true" data-snapshot="eyJ0eXBlIjoiaW1hZ2UiLCJjaGlsZHJlbiI6W10sImNvbW1lbnRzIjpbXSwicmV2aXNpb25zIjpbXSwiYXV0aG9yIjoiNzY3MjYwMDc3ODc2NjMwNjUzNCIsInBhcmVudF9pZCI6Ilp4ODZkcGdtM29CeVJ6eEJEM25jazhRSG5rZSIsImxvY2tlZCI6ZmFsc2UsImhpZGRlbiI6ZmFsc2UsImFsaWduIjoiY2VudGVyIiwiaW1hZ2UiOnsidG9rZW4iOiJUNU1mYmtUTzRveEJ2SHhOQzFQY2VGdGVuYWIiLCJtaW1lVHlwZSI6ImltYWdlL3BuZyIsInNpemUiOjQyODMzMywic2NhbGUiOjEsIndpZHRoIjo5NTQsImhlaWdodCI6NTAzLCJuYW1lIjoiaW1hZ2UucG5nIiwiY3JvcCI6WzAsMCwwLDBdLCJyb3RhdGlvbiI6MCwiY2FwdGlvbiI6eyJ0ZXh0Ijp7ImFwb29sIjp7Im5leHROdW0iOjAsIm51bVRvQXR0cmliIjpudWxsfSwiaW5pdGlhbEF0dHJpYnV0ZWRUZXh0cyI6eyJhdHRyaWJzIjpudWxsLCJ0ZXh0IjpudWxsfX19fSwiYXJlYV9jb21tZW50cyI6e319" data-suite="eyJmaWxlVG9rZW4iOiJUNU1mYmtUTzRveEJ2SHhOQzFQY2VGdGVuYWIiLCJvYmpUeXBlIjoiZG9jeCIsIm9ialRva2VuIjoiS0tXWWRtTWl6bzJYZDd4MWpqSmNxZHlHbnVmIiwib3JpZ2luU3JjIjoiaHR0cHM6Ly9pbnRlcm5hbC1hcGktZHJpdmUtc3RyZWFtLmZlaXNodS5jbi9zcGFjZS9hcGkvYm94L3N0cmVhbS9kb3dubG9hZC9wcmV2aWV3L1Q1TWZia1RPNG94QnZIeE5DMVBjZUZ0ZW5hYi8/cHJldmlld190eXBlPTE2In0=" data-src="https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/all/T5MfbkTO4oxBvHxNC1PceFtenab/?mount_node_token=KKWYdmMizo2Xd7x1jjJcqdyGnuf&amp;mount_point=docx_image" data-width="954" data-height="503" data-lark-image-uri="drivetoken://T5MfbkTO4oxBvHxNC1PceFtenab" data-lark-image-width="954" data-lark-image-height="503" /></div>
+<div>12 月 27 日消息，华为董事、终端 BG CEO 何刚在播客节目《长谈》中透露，自己一直希望华为手机能够重新达到年发货量 2 亿台的水平。</div>
+<div>何刚表示，近年来消费者换机周期不断拉长，加上过去一年内存价格上涨，整个手机市场的容量有所下降。在目前的市场环境下，比较现实的目标可能是年发货量达到 1 亿至 2 亿台之间，但他仍希望挑战 2 亿台。</div>
+<div>在他看来，达到这一规模意味着华为整个产业链的竞争力重新回到行业领先水平，同时也能支撑鸿蒙走向全球。要实现这一目标，华为还需要进一步完善应用生态，解决海外市场拓展问题。</div>
+<div>华为此前公布的财报显示，2019 年，其智能手机全球发货量曾超过 2.4 亿台。（来源：IT之家）</div>
+<div data-type="image" data-ace-gallery-json="{&quot;items&quot;:[{&quot;uuid&quot;:&quot;a3e62711-5a17-4bd1-a857-b23ece0fb14c&quot;,&quot;height&quot;:392,&quot;width&quot;:1640,&quot;currHeight&quot;:392,&quot;currWidth&quot;:1640,&quot;natrualHeight&quot;:392,&quot;natrualWidth&quot;:1640,&quot;pluginName&quot;:&quot;imageUpload&quot;,&quot;scale&quot;:1,&quot;src&quot;:&quot;https%3A%2F%2Finternal-api-drive-stream.feishu.cn%2Fspace%2Fapi%2Fbox%2Fstream%2Fdownload%2Fpreview%2FPsGxbLzc7o2HeZxdtZVcRKx5nec%2F%3Fpreview_type%3D16&quot;,&quot;file_token&quot;:&quot;PsGxbLzc7o2HeZxdtZVcRKx5nec&quot;,&quot;image_type&quot;:&quot;image/png&quot;,&quot;size&quot;:56974,&quot;comments&quot;:[]}]}"><img src="https://geek.feishu.cn/space/api/box/stream/download/asynccode/?code=MjIzMmM3NjUyMjEyNzk5YmFkNzkxMDdkN2Q4MGVmM2VfdldFM0k2NTF1anQ4Q2t0TGZobExlUGxIZzBiZW5HNmNfVG9rZW46UHNHeGJMemM3bzJIZVp4ZHRaVmNSS3g1bmVjXzE3OTg0MTkzMzM6MTc5ODQyMjkzM19WNA&amp;add_watermark=true&amp;scene_type=CCM" data-single-block="true" data-snapshot="eyJ0eXBlIjoiaW1hZ2UiLCJwYXJlbnRfaWQiOiJaeDg2ZHBnbTNvQnlSenhCRDNuY2s4UUhua2UiLCJjb21tZW50cyI6W10sInJldmlzaW9ucyI6W10sImxvY2tlZCI6ZmFsc2UsImhpZGRlbiI6ZmFsc2UsImF1dGhvciI6Ijc2NzI2MDA3Nzg3NjYzMDY1MzQiLCJhbGlnbiI6ImNlbnRlciIsImltYWdlIjp7InRva2VuIjoiUHNHeGJMemM3bzJIZVp4ZHRaVmNSS3g1bmVjIiwibWltZVR5cGUiOiJpbWFnZS9wbmciLCJzaXplIjo1Njk3NCwic2NhbGUiOjEsIndpZHRoIjoxNjQwLCJoZWlnaHQiOjM5MiwibmFtZSI6IjAy5aSn5YWs5Y+4LnBuZyIsImNyb3AiOlswLDAsMCwwXSwicm90YXRpb24iOjAsImNhcHRpb24iOnsidGV4dCI6eyJhcG9vbCI6eyJuZXh0TnVtIjowLCJudW1Ub0F0dHJpYiI6bnVsbH0sImluaXRpYWxBdHRyaWJ1dGVkVGV4dHMiOnsiYXR0cmlicyI6bnVsbCwidGV4dCI6bnVsbH19fX0sImFyZWFfY29tbWVudHMiOnt9fQ==" data-suite="eyJmaWxlVG9rZW4iOiJQc0d4Ykx6YzdvMkhlWnhkdFpWY1JLeDVuZWMiLCJvYmpUeXBlIjoiZG9jeCIsIm9ialRva2VuIjoiZG94Y25mT2hJYngwSlR6blRiaGJ3aDFHNlJmIiwib3JpZ2luU3JjIjoiaHR0cHM6Ly9pbnRlcm5hbC1hcGktZHJpdmUtc3RyZWFtLmZlaXNodS5jbi9zcGFjZS9hcGkvYm94L3N0cmVhbS9kb3dubG9hZC9wcmV2aWV3L1BzR3hiTHpjN28ySGVaeGR0WlZjUkt4NW5lYy8/cHJldmlld190eXBlPTE2In0=" data-src="https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/all/PsGxbLzc7o2HeZxdtZVcRKx5nec/?mount_node_token=doxcnfOhIbx0JTznTbhbwh1G6Rf&amp;mount_point=docx_image" data-width="1640" data-height="392" data-lark-image-uri="drivetoken://PsGxbLzc7o2HeZxdtZVcRKx5nec" data-lark-image-width="1640" data-lark-image-height="392" /></div>
+<h2><strong>OpenAI</strong><strong> 亲自下场造人形机器人，连电机和电池都要自己研发</strong></h2>
+<div data-type="image" data-ace-gallery-json="{&quot;items&quot;:[{&quot;uuid&quot;:&quot;c0416bc4-759f-4375-9bf6-ecff7ee4ccbf&quot;,&quot;height&quot;:443,&quot;width&quot;:600,&quot;currHeight&quot;:443,&quot;currWidth&quot;:600,&quot;natrualHeight&quot;:443,&quot;natrualWidth&quot;:600,&quot;pluginName&quot;:&quot;imageUpload&quot;,&quot;scale&quot;:1,&quot;src&quot;:&quot;https%3A%2F%2Finternal-api-drive-stream.feishu.cn%2Fspace%2Fapi%2Fbox%2Fstream%2Fdownload%2Fpreview%2FFB6gbZXcyovLlqxQcOzcYV2InZb%2F%3Fpreview_type%3D16&quot;,&quot;file_token&quot;:&quot;FB6gbZXcyovLlqxQcOzcYV2InZb&quot;,&quot;image_type&quot;:&quot;image/png&quot;,&quot;size&quot;:371401,&quot;comments&quot;:[]}]}"><img src="https://geek.feishu.cn/space/api/box/stream/download/asynccode/?code=NDgxOGQzNWUzZGFkOWNiNmRhMjRlZmNhZDNlMmNlN2RfVUdwNU1UTlZUSmxmQzExdGFkb01nOWpsWDhwekFuZk5fVG9rZW46RkI2Z2JaWGN5b3ZMbHF4UWNPemNZVjJJblpiXzE3OTg0MTkzMzM6MTc5ODQyMjkzM19WNA&amp;add_watermark=true&amp;scene_type=CCM" data-single-block="true" data-snapshot="eyJ0eXBlIjoiaW1hZ2UiLCJwYXJlbnRfaWQiOiJaeDg2ZHBnbTNvQnlSenhCRDNuY2s4UUhua2UiLCJjb21tZW50cyI6W10sInJldmlzaW9ucyI6W10sImxvY2tlZCI6ZmFsc2UsImhpZGRlbiI6ZmFsc2UsImF1dGhvciI6Ijc2NzI2MDA3Nzg3NjYzMDY1MzQiLCJhbGlnbiI6ImNlbnRlciIsImltYWdlIjp7InRva2VuIjoiRkI2Z2JaWGN5b3ZMbHF4UWNPemNZVjJJblpiIiwibWltZVR5cGUiOiJpbWFnZS9wbmciLCJzaXplIjozNzE0MDEsInNjYWxlIjoxLCJ3aWR0aCI6NjAwLCJoZWlnaHQiOjQ0MywibmFtZSI6ImltYWdlLnBuZyIsImNyb3AiOlswLDAsMCwwXSwicm90YXRpb24iOjAsImNhcHRpb24iOnsidGV4dCI6eyJhcG9vbCI6eyJuZXh0TnVtIjowLCJudW1Ub0F0dHJpYiI6bnVsbH0sImluaXRpYWxBdHRyaWJ1dGVkVGV4dHMiOnsiYXR0cmlicyI6bnVsbCwidGV4dCI6bnVsbH19fX0sImFyZWFfY29tbWVudHMiOnt9fQ==" data-suite="eyJmaWxlVG9rZW4iOiJGQjZnYlpYY3lvdkxscXhRY096Y1lWMkluWmIiLCJvYmpUeXBlIjoiZG9jeCIsIm9ialRva2VuIjoiVFJzSmRlSDlTb3BvcFN4R0tWRWNZSFFVbnplIiwib3JpZ2luU3JjIjoiaHR0cHM6Ly9pbnRlcm5hbC1hcGktZHJpdmUtc3RyZWFtLmZlaXNodS5jbi9zcGFjZS9hcGkvYm94L3N0cmVhbS9kb3dubG9hZC9wcmV2aWV3L0ZCNmdiWlhjeW92TGxxeFFjT3pjWVYySW5aYi8/cHJldmlld190eXBlPTE2In0=" data-src="https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/all/FB6gbZXcyovLlqxQcOzcYV2InZb/?mount_node_token=TRsJdeH9SopopSxGKVEcYHQUnze&amp;mount_point=docx_image" data-width="600" data-height="443" data-lark-image-uri="drivetoken://FB6gbZXcyovLlqxQcOzcYV2InZb" data-lark-image-width="600" data-lark-image-height="443" /></div>
+<div>12 月 27 日消息，OpenAI 官网近期上线多个机器人研发岗位，涵盖计算硬件、电气工程、运动控制、机械设计及制造工程等方向，工作地点主要位于美国旧金山。其中一则招聘信息明确提及，工程师将负责开发用于驱动 OpenAI 人形机器人的 AI 推理计算系统。</div>
+<div>从招聘要求来看，OpenAI 正在组建一支能够完成机器人软硬件开发的团队。除了负责 AI 推理的计算系统，公司还在招募负责电池管理、充电设备、电机和执行器研发的工程师，部分岗位要求具备机器人硬件量产经验。</div>
+<div>OpenAI 在招聘介绍中表示，团队希望让通用机器人能够在不断变化的现实环境中完成更复杂的任务，并探索不同的机器人形态。目前，公司尚未公布自研人形机器人的外观、具体产品规划及量产时间表。（来源：快科技）</div>
+<div>&nbsp;</div>
+<h2><strong>苹果手表 AI 功能再陷隐私争议，不保存录音也可能涉嫌窃听</strong></h2>
+<div data-type="image" data-ace-gallery-json="{&quot;items&quot;:[{&quot;uuid&quot;:&quot;18e2a3f6-0fdd-4030-909a-ecaab4cacedd&quot;,&quot;height&quot;:682,&quot;width&quot;:1024,&quot;currHeight&quot;:682,&quot;currWidth&quot;:1024,&quot;natrualHeight&quot;:682,&quot;natrualWidth&quot;:1024,&quot;pluginName&quot;:&quot;imageUpload&quot;,&quot;scale&quot;:1,&quot;src&quot;:&quot;https%3A%2F%2Finternal-api-drive-stream.feishu.cn%2Fspace%2Fapi%2Fbox%2Fstream%2Fdownload%2Fpreview%2FFteObIzFaonZu5xwSPBc0iFhneg%2F%3Fpreview_type%3D16&quot;,&quot;file_token&quot;:&quot;FteObIzFaonZu5xwSPBc0iFhneg&quot;,&quot;image_type&quot;:&quot;image/png&quot;,&quot;size&quot;:792011,&quot;comments&quot;:[]}]}"><img src="https://geek.feishu.cn/space/api/box/stream/download/asynccode/?code=YzkwZWU1NzE2Y2ZlODM3MjI3YzViMzBlYWM4NGEyOGRfU0d3a3NVNHY0SThXc0s2dlA5bnlFUmg2ZGd0OUp5eEtfVG9rZW46RnRlT2JJekZhb25adTV4d1NQQmMwaUZobmVnXzE3OTg0MTkzMzM6MTc5ODQyMjkzM19WNA&amp;add_watermark=true&amp;scene_type=CCM" data-single-block="true" data-snapshot="eyJ0eXBlIjoiaW1hZ2UiLCJwYXJlbnRfaWQiOiJaeDg2ZHBnbTNvQnlSenhCRDNuY2s4UUhua2UiLCJjb21tZW50cyI6W10sInJldmlzaW9ucyI6W10sImxvY2tlZCI6ZmFsc2UsImhpZGRlbiI6ZmFsc2UsImF1dGhvciI6Ijc2NzI2MDA3Nzg3NjYzMDY1MzQiLCJhbGlnbiI6ImNlbnRlciIsImltYWdlIjp7InRva2VuIjoiRnRlT2JJekZhb25adTV4d1NQQmMwaUZobmVnIiwibWltZVR5cGUiOiJpbWFnZS9wbmciLCJzaXplIjo3OTIwMTEsInNjYWxlIjoxLCJ3aWR0aCI6MTAyNCwiaGVpZ2h0Ijo2ODIsIm5hbWUiOiJpbWFnZS5wbmciLCJjcm9wIjpbMCwwLDAsMF0sInJvdGF0aW9uIjowLCJjYXB0aW9uIjp7InRleHQiOnsiYXBvb2wiOnsibmV4dE51bSI6MCwibnVtVG9BdHRyaWIiOm51bGx9LCJpbml0aWFsQXR0cmlidXRlZFRleHRzIjp7ImF0dHJpYnMiOm51bGwsInRleHQiOm51bGx9fX19LCJhcmVhX2NvbW1lbnRzIjp7fX0=" data-suite="eyJmaWxlVG9rZW4iOiJGdGVPYkl6RmFvblp1NXh3U1BCYzBpRmhuZWciLCJvYmpUeXBlIjoiZG9jeCIsIm9ialRva2VuIjoiUDJFT2RNVzFQb0dFaTB4MllkRWNPT2I1blBoIiwib3JpZ2luU3JjIjoiaHR0cHM6Ly9pbnRlcm5hbC1hcGktZHJpdmUtc3RyZWFtLmZlaXNodS5jbi9zcGFjZS9hcGkvYm94L3N0cmVhbS9kb3dubG9hZC9wcmV2aWV3L0Z0ZU9iSXpGYW9uWnU1eHdTUEJjMGlGaG5lZy8/cHJldmlld190eXBlPTE2In0=" data-src="https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/all/FteObIzFaonZu5xwSPBc0iFhneg/?mount_node_token=P2EOdMW1PoGEi0x2YdEcOOb5nPh&amp;mount_point=docx_image" data-width="1024" data-height="682" data-lark-image-uri="drivetoken://FteObIzFaonZu5xwSPBc0iFhneg" data-lark-image-width="1024" data-lark-image-height="682" /></div>
+<div>12 月 27 日消息，苹果为 Apple Watch Series 12 和 Apple Watch Ultra 4 开发的两项 AI 功能再次引发隐私争议。美国法律专家指出，即便设备不会保存录音，未经允许获取他人的私密谈话内容，也可能违反当地法律。</div>
+<div>引发争议的两项功能分别为 Siri Recap 和 Live Rewind。前者可以自动整理日常对话，生成文字摘要，后者允许用户通过双击数码表冠，将过去 15 秒内听到的语音转换成文字。</div>
+<div>苹果此前在官方支持文档中解释，原始音频会在芯片内部的独立区域完成处理，随后立即删除，用户和苹果均无法访问。不过，法律专家认为，当佩戴者并未参与谈话，手表却记录了其他人的交流内容时，隐私问题依然存在。</div>
+<div>目前，苹果已宣布推迟上述两项功能的正式发布，以进一步完善产品并处理用户反馈。两项功能初期仅支持英语，暂不在中国及欧盟市场推出。（来源：cnBeta）</div>
+<div>&nbsp;</div>
+<h2><strong>比亚迪加码投资地平线，潜在投资总额达 7.8 亿港元</strong></h2>
+<div data-type="image" data-ace-gallery-json="{&quot;items&quot;:[{&quot;uuid&quot;:&quot;14b8d19a-eec3-49aa-996e-2141f5406a32&quot;,&quot;height&quot;:446,&quot;width&quot;:660,&quot;currHeight&quot;:446,&quot;currWidth&quot;:660,&quot;natrualHeight&quot;:446,&quot;natrualWidth&quot;:660,&quot;pluginName&quot;:&quot;imageUpload&quot;,&quot;scale&quot;:1,&quot;src&quot;:&quot;https%3A%2F%2Finternal-api-drive-stream.feishu.cn%2Fspace%2Fapi%2Fbox%2Fstream%2Fdownload%2Fpreview%2FPu5abXtDJoXfYpxXYHDcjyugnGd%2F%3Fpreview_type%3D16&quot;,&quot;file_token&quot;:&quot;Pu5abXtDJoXfYpxXYHDcjyugnGd&quot;,&quot;image_type&quot;:&quot;image/png&quot;,&quot;size&quot;:255480,&quot;comments&quot;:[]}]}"><img src="https://geek.feishu.cn/space/api/box/stream/download/asynccode/?code=OTNlYTEzNTY1YTIxOThhNDAzN2MyNGFhNzNiZTU2NWRfaW5Pc04xTE4yb0VPd25qVnkyZmsyYUVDeGRYbkY3Z1NfVG9rZW46UHU1YWJYdERKb1hmWXB4WFlIRGNqeXVnbkdkXzE3OTg0MTkzMzM6MTc5ODQyMjkzM19WNA&amp;add_watermark=true&amp;scene_type=CCM" data-single-block="true" data-snapshot="eyJ0eXBlIjoiaW1hZ2UiLCJjaGlsZHJlbiI6W10sImNvbW1lbnRzIjpbXSwicmV2aXNpb25zIjpbXSwiYXV0aG9yIjoiNzY3MjYwMDc3ODc2NjMwNjUzNCIsImltYWdlIjp7InNyYyI6IiIsInRva2VuIjoiUHU1YWJYdERKb1hmWXB4WFlIRGNqeXVnbkdkIiwibWltZVR5cGUiOiJpbWFnZS9wbmciLCJzaXplIjoyNTU0ODAsIm5hbWUiOiJpbWFnZS5wbmciLCJzY2FsZSI6MSwid2lkdGgiOjY2MCwiaGVpZ2h0Ijo0NDYsImFsaWduIjoiY2VudGVyIn0sImFsaWduIjoiY2VudGVyIiwiYXJlYV9jb21tZW50cyI6e30sInBhcmVudF9pZCI6Ilp4ODZkcGdtM29CeVJ6eEJEM25jazhRSG5rZSJ9" data-suite="eyJmaWxlVG9rZW4iOiJQdTVhYlh0REpvWGZZcHhYWUhEY2p5dWduR2QiLCJvYmpUeXBlIjoiZG9jeCIsIm9ialRva2VuIjoiV2s1MmRHVnhpb2dqbmd4Mkp5ZGNkSjYzblhkIiwib3JpZ2luU3JjIjoiaHR0cHM6Ly9pbnRlcm5hbC1hcGktZHJpdmUtc3RyZWFtLmZlaXNodS5jbi9zcGFjZS9hcGkvYm94L3N0cmVhbS9kb3dubG9hZC9wcmV2aWV3L1B1NWFiWHRESm9YZllweFhZSERjanl1Z25HZC8/cHJldmlld190eXBlPTE2In0=" data-src="https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/all/Pu5abXtDJoXfYpxXYHDcjyugnGd/?mount_node_token=Wk52dGVxiogjngx2JydcdJ63nXd&amp;mount_point=docx_image" data-width="660" data-height="446" data-lark-image-uri="drivetoken://Pu5abXtDJoXfYpxXYHDcjyugnGd" data-lark-image-width="660" data-lark-image-height="446" /></div>
+<div>12 月 27 日，地平线发布公告，宣布与比亚迪签署为期五年的战略合作协议。双方将在智能驾驶、智能座舱及车规级半导体等领域进一步深化合作，比亚迪也将增加对地平线的股权投资。</div>
+<div>根据认购协议，比亚迪拟以每股 3.439 港元的价格认购地平线约 1.134 亿股 B 类普通股，认购金额约 3.9 亿港元。此外，地平线还将向比亚迪发行约 9290 万份认股权证，若全部行使，投资总额将达到约 7.8 亿港元。</div>
+<div>目前，双方已合作实现超过 30 款车型量产，比亚迪旗下的天神之眼 C 辅助驾驶系统也搭载了地平线征程 6M 芯片。未来，双方还将围绕海外产能布局、产品认证及供应链保障展开合作。（来源：cnBeta）</div>
+<div>&nbsp;</div>
+<h2><strong>法国 AI 明星公司 Mistral 遭网络攻击，用户源码及聊天记录或遭泄露</strong></h2>
+<div>12 月 28 日消息，法国人工智能公司 Mistral AI 已开始通知部分客户，其云端基础设施遭遇网络攻击，旗下 AI 助手 Vibe 的部分工作环境被未经授权的第三方访问。</div>
+<div>此次事件涉及 Vibe Code 和 Vibe Work 两款产品。用户可以通过这些工具将编程、文档处理等任务交给 AI 智能体，系统则会在独立的云端沙盒环境中执行操作。</div>
+<div>Mistral AI 在 12 月 24 日发给客户的邮件中表示，已确认部分于 11 月 3 日和 4 日创建的沙盒遭到入侵。根据用户的使用情况，可能泄露的信息包括项目源代码、上传的文档、历史聊天记录以及 API 密钥等。</div>
+<div>目前，公司尚无法确认攻击者具体获取了哪些数据，并建议受影响用户更换相关登录凭据，检查账户是否存在异常活动。（来源：IT之家）</div>
+<div data-type="image" data-ace-gallery-json="{&quot;items&quot;:[{&quot;uuid&quot;:&quot;2250f8bf-3fba-4b12-b060-e4912caeba31&quot;,&quot;height&quot;:392,&quot;width&quot;:1640,&quot;currHeight&quot;:392,&quot;currWidth&quot;:1640,&quot;natrualHeight&quot;:392,&quot;natrualWidth&quot;:1640,&quot;pluginName&quot;:&quot;imageUpload&quot;,&quot;scale&quot;:1,&quot;src&quot;:&quot;https%3A%2F%2Finternal-api-drive-stream.feishu.cn%2Fspace%2Fapi%2Fbox%2Fstream%2Fdownload%2Fpreview%2FKGFRbVJuvoshi9x2a4wcXfYvnDb%2F%3Fpreview_type%3D16&quot;,&quot;file_token&quot;:&quot;KGFRbVJuvoshi9x2a4wcXfYvnDb&quot;,&quot;image_type&quot;:&quot;image/png&quot;,&quot;size&quot;:40080,&quot;comments&quot;:[]}]}"><img src="https://geek.feishu.cn/space/api/box/stream/download/asynccode/?code=ZTI1MGI1NWZlN2IxMGQ2NGQ4NGVmY2NhOGQ4ZTRmM2VfeHBpcHZKa3d1TWRMNkFKM2lFeVdrNnpsdzVyMndmRnRfVG9rZW46S0dGUmJWSnV2b3NoaTl4MmE0d2NYZll2bkRiXzE3OTg0MTkzMzM6MTc5ODQyMjkzM19WNA&amp;add_watermark=true&amp;scene_type=CCM" data-single-block="true" data-snapshot="eyJ0eXBlIjoiaW1hZ2UiLCJwYXJlbnRfaWQiOiJaeDg2ZHBnbTNvQnlSenhCRDNuY2s4UUhua2UiLCJjb21tZW50cyI6W10sInJldmlzaW9ucyI6W10sImxvY2tlZCI6ZmFsc2UsImhpZGRlbiI6ZmFsc2UsImF1dGhvciI6Ijc2NzI2MDA3Nzg3NjYzMDY1MzQiLCJhbGlnbiI6ImNlbnRlciIsImltYWdlIjp7InRva2VuIjoiS0dGUmJWSnV2b3NoaTl4MmE0d2NYZll2bkRiIiwibWltZVR5cGUiOiJpbWFnZS9wbmciLCJzaXplIjo0MDA4MCwic2NhbGUiOjEsIndpZHRoIjoxNjQwLCJoZWlnaHQiOjM5MiwibmFtZSI6IjAz5LqS6IGU572RLnBuZyIsImNyb3AiOlswLDAsMCwwXSwicm90YXRpb24iOjAsImNhcHRpb24iOnsidGV4dCI6eyJhcG9vbCI6eyJuZXh0TnVtIjowLCJudW1Ub0F0dHJpYiI6bnVsbH0sImluaXRpYWxBdHRyaWJ1dGVkVGV4dHMiOnsiYXR0cmlicyI6bnVsbCwidGV4dCI6bnVsbH19fX0sImFyZWFfY29tbWVudHMiOnt9fQ==" data-suite="eyJmaWxlVG9rZW4iOiJLR0ZSYlZKdXZvc2hpOXgyYTR3Y1hmWXZuRGIiLCJvYmpUeXBlIjoiZG9jeCIsIm9ialRva2VuIjoiZG94Y24zdm82RnUzVHA1ajRQeHRrWjJFTkFiIiwib3JpZ2luU3JjIjoiaHR0cHM6Ly9pbnRlcm5hbC1hcGktZHJpdmUtc3RyZWFtLmZlaXNodS5jbi9zcGFjZS9hcGkvYm94L3N0cmVhbS9kb3dubG9hZC9wcmV2aWV3L0tHRlJiVkp1dm9zaGk5eDJhNHdjWGZZdm5EYi8/cHJldmlld190eXBlPTE2In0=" data-src="https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/all/KGFRbVJuvoshi9x2a4wcXfYvnDb/?mount_node_token=doxcn3vo6Fu3Tp5j4PxtkZ2ENAb&amp;mount_point=docx_image" data-width="1640" data-height="392" data-lark-image-uri="drivetoken://KGFRbVJuvoshi9x2a4wcXfYvnDb" data-lark-image-width="1640" data-lark-image-height="392" /></div>
+<h2><strong>批量生产 AI 短剧行不通了，抖音将限制同质化短剧上传数量</strong></h2>
+<div data-type="image" data-ace-gallery-json="{&quot;items&quot;:[{&quot;uuid&quot;:&quot;2f99bd9a-8819-48d7-b3a0-c34ab10d3efb&quot;,&quot;height&quot;:950,&quot;width&quot;:1440,&quot;currHeight&quot;:950,&quot;currWidth&quot;:1440,&quot;natrualHeight&quot;:950,&quot;natrualWidth&quot;:1440,&quot;pluginName&quot;:&quot;imageUpload&quot;,&quot;scale&quot;:1,&quot;src&quot;:&quot;https%3A%2F%2Finternal-api-drive-stream.feishu.cn%2Fspace%2Fapi%2Fbox%2Fstream%2Fdownload%2Fpreview%2FJ4hCbdiPgoVdVqxc7OycxvVFnah%2F%3Fpreview_type%3D16&quot;,&quot;file_token&quot;:&quot;J4hCbdiPgoVdVqxc7OycxvVFnah&quot;,&quot;image_type&quot;:&quot;image/png&quot;,&quot;size&quot;:613689,&quot;comments&quot;:[]}]}"><img src="https://geek.feishu.cn/space/api/box/stream/download/asynccode/?code=Yzk5NjEyZTlhY2FmOThlM2FlNzBiMTdkZmYyYTdiOGNfZzJrbmd4djltYVZqelpjcENWSnR2Qk9wVkZmRjV1NFFfVG9rZW46SjRoQ2JkaVBnb1ZkVnF4YzdPeWN4dlZGbmFoXzE3OTg0MTkzMzM6MTc5ODQyMjkzM19WNA&amp;add_watermark=true&amp;scene_type=CCM" data-single-block="true" data-snapshot="eyJ0eXBlIjoiaW1hZ2UiLCJwYXJlbnRfaWQiOiJaeDg2ZHBnbTNvQnlSenhCRDNuY2s4UUhua2UiLCJjb21tZW50cyI6W10sInJldmlzaW9ucyI6W10sImxvY2tlZCI6ZmFsc2UsImhpZGRlbiI6ZmFsc2UsImF1dGhvciI6Ijc2NzI2MDA3Nzg3NjYzMDY1MzQiLCJhbGlnbiI6ImNlbnRlciIsImltYWdlIjp7InRva2VuIjoiSjRoQ2JkaVBnb1ZkVnF4YzdPeWN4dlZGbmFoIiwibWltZVR5cGUiOiJpbWFnZS9wbmciLCJzaXplIjo2MTM2ODksInNjYWxlIjoxLCJ3aWR0aCI6MTQ0MCwiaGVpZ2h0Ijo5NTAsIm5hbWUiOiJpbWFnZS5wbmciLCJjcm9wIjpbMCwwLDAsMF0sInJvdGF0aW9uIjowLCJjYXB0aW9uIjp7InRleHQiOnsiYXBvb2wiOnsibmV4dE51bSI6MCwibnVtVG9BdHRyaWIiOm51bGx9LCJpbml0aWFsQXR0cmlidXRlZFRleHRzIjp7ImF0dHJpYnMiOm51bGwsInRleHQiOm51bGx9fX19LCJhcmVhX2NvbW1lbnRzIjp7fX0=" data-suite="eyJmaWxlVG9rZW4iOiJKNGhDYmRpUGdvVmRWcXhjN095Y3h2VkZuYWgiLCJvYmpUeXBlIjoiZG9jeCIsIm9ialRva2VuIjoiTkJBZmR4MzJlb3ZGUFN4emhJVmNQSlBUbk5kIiwib3JpZ2luU3JjIjoiaHR0cHM6Ly9pbnRlcm5hbC1hcGktZHJpdmUtc3RyZWFtLmZlaXNodS5jbi9zcGFjZS9hcGkvYm94L3N0cmVhbS9kb3dubG9hZC9wcmV2aWV3L0o0aENiZGlQZ29WZFZxeGM3T3ljeHZWRm5haC8/cHJldmlld190eXBlPTE2In0=" data-src="https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/all/J4hCbdiPgoVdVqxc7OycxvVFnah/?mount_node_token=NBAfdx32eovFPSxzhIVcPJPTnNd&amp;mount_point=docx_image" data-width="1440" data-height="950" data-lark-image-uri="drivetoken://J4hCbdiPgoVdVqxc7OycxvVFnah" data-lark-image-width="1440" data-lark-image-height="950" /></div>
+<div>近日，抖音集团短剧创作者中心发布同质化 AI 剧治理公告，宣布对大量发布严重同质化内容的账号实施上传数量限制。按照公告安排，首批限制通知定于 12 月 28 日通过站内信发送。</div>
+<div>平台将每月对相关账号及其关联主体进行识别。当月可上传的新剧数量，根据上月上架作品总数扣除其中严重同质化作品数量计算。例如，一个账号上个月发布了 10 部短剧，其中 6 部被认定为严重同质化，那么当月原则上只能再上传 4 部。额度用完后，创作者也不能通过更换主体、注册新账号或借用其他账号等方式继续上传。</div>
+<div>随着视频生成模型不断迭代，AI 短剧的制作成本迅速下降，但大量作品并未获得相应的流量。DataEye 数据显示，今年 10 月，抖音集团旗下平台约 23.59 万部原生 AI 短剧样本中，91.6% 的作品当月新增播放量未超过 100 万，仅有 727 部突破 1 亿。（来源：第一财经）</div>
+<div>&nbsp;</div>
+<h2><strong>韩国互联网巨头 Naver 旗下云服务遭黑客攻击，200 多家公共机构客户受影响</strong></h2>
+<div data-type="image" data-ace-gallery-json="{&quot;items&quot;:[{&quot;uuid&quot;:&quot;e6e910c9-1b94-46c0-84fd-d0a305951b19&quot;,&quot;height&quot;:683,&quot;width&quot;:1024,&quot;currHeight&quot;:683,&quot;currWidth&quot;:1024,&quot;natrualHeight&quot;:683,&quot;natrualWidth&quot;:1024,&quot;pluginName&quot;:&quot;imageUpload&quot;,&quot;scale&quot;:1,&quot;src&quot;:&quot;https%3A%2F%2Finternal-api-drive-stream.feishu.cn%2Fspace%2Fapi%2Fbox%2Fstream%2Fdownload%2Fpreview%2FEDwSbp5droF7pfxyZWzcpPXcn3f%2F%3Fpreview_type%3D16&quot;,&quot;file_token&quot;:&quot;EDwSbp5droF7pfxyZWzcpPXcn3f&quot;,&quot;image_type&quot;:&quot;image/png&quot;,&quot;size&quot;:504538,&quot;comments&quot;:[]}]}"><img src="https://geek.feishu.cn/space/api/box/stream/download/asynccode/?code=ZGJkMDgzNzEyODkxZTQxOTE5ZTk3NzhlNzhiYzk1YTJfV3N5Q2xJUFhFYTBFTU1qRFFnOW1FcWUxVEVLclY5SnBfVG9rZW46RUR3U2JwNWRyb0Y3cGZ4eVpXemNwUFhjbjNmXzE3OTg0MTkzMzM6MTc5ODQyMjkzM19WNA&amp;add_watermark=true&amp;scene_type=CCM" data-single-block="true" data-snapshot="eyJ0eXBlIjoiaW1hZ2UiLCJjaGlsZHJlbiI6W10sImNvbW1lbnRzIjpbXSwicmV2aXNpb25zIjpbXSwiYXV0aG9yIjoiNzY3MjYwMDc3ODc2NjMwNjUzNCIsImltYWdlIjp7InNyYyI6IiIsInRva2VuIjoiRUR3U2JwNWRyb0Y3cGZ4eVpXemNwUFhjbjNmIiwibWltZVR5cGUiOiJpbWFnZS9wbmciLCJzaXplIjo1MDQ1MzgsIm5hbWUiOiJpbWFnZS5wbmciLCJzY2FsZSI6MSwid2lkdGgiOjEwMjQsImhlaWdodCI6NjgzLCJhbGlnbiI6ImNlbnRlciJ9LCJhbGlnbiI6ImNlbnRlciIsImFyZWFfY29tbWVudHMiOnt9LCJwYXJlbnRfaWQiOiJaeDg2ZHBnbTNvQnlSenhCRDNuY2s4UUhua2UifQ==" data-suite="eyJmaWxlVG9rZW4iOiJFRHdTYnA1ZHJvRjdwZnh5Wld6Y3BQWGNuM2YiLCJvYmpUeXBlIjoiZG9jeCIsIm9ialRva2VuIjoiS2tsSmR6bXVub1lBOTh4eTJ2VmNLTzNoblRiIiwib3JpZ2luU3JjIjoiaHR0cHM6Ly9pbnRlcm5hbC1hcGktZHJpdmUtc3RyZWFtLmZlaXNodS5jbi9zcGFjZS9hcGkvYm94L3N0cmVhbS9kb3dubG9hZC9wcmV2aWV3L0VEd1NicDVkcm9GN3BmeHlaV3pjcFBYY24zZi8/cHJldmlld190eXBlPTE2In0=" data-src="https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/all/EDwSbp5droF7pfxyZWzcpPXcn3f/?mount_node_token=KklJdzmunoYA98xy2vVcKO3hnTb&amp;mount_point=docx_image" data-width="1024" data-height="683" data-lark-image-uri="drivetoken://EDwSbp5droF7pfxyZWzcpPXcn3f" data-lark-image-width="1024" data-lark-image-height="683" /></div>
+<div>12 月 27 日，韩国互联网巨头 Naver 旗下云计算公司 Naver Cloud 证实，其面向公共机构提供的云服务遭遇黑客攻击，已有 200 多家客户受到影响，公司计划对攻击者提起刑事控告。</div>
+<div>Naver Cloud 表示，此次事件涉及公共机构云平台旗下的托管式 Kubernetes 服务（NKS）。目前已确认，部分客户在配置服务时填写的电子邮箱地址和电话号码遭到泄露，暂未发现相关机构的终端用户受到损害。</div>
+<div>公司于 12 月 22 日下午首次发现异常访问，随后采取紧急措施，并将预防性安全措施扩大至旗下所有面向企业、金融机构及公共机构的云服务。目前，Naver Cloud 已暂时限制部分账户管理功能，此前签发的临时认证密钥也已全部停用。公司表示，将配合执法部门调查此次事件，进一步确认攻击者身份及入侵途径。（来源：IT之家）</div>
+<div>&nbsp;</div>
+<h2><strong>美国人的一天已经有 32 个小时，AI 还在抢占更多时间</strong></h2>
+<div data-type="image" data-ace-gallery-json="{&quot;items&quot;:[{&quot;uuid&quot;:&quot;e85591a0-fe1d-4d3f-b04d-b4241e56b967&quot;,&quot;height&quot;:715,&quot;width&quot;:618,&quot;currHeight&quot;:715,&quot;currWidth&quot;:618,&quot;natrualHeight&quot;:715,&quot;natrualWidth&quot;:618,&quot;pluginName&quot;:&quot;imageUpload&quot;,&quot;scale&quot;:1,&quot;src&quot;:&quot;https%3A%2F%2Finternal-api-drive-stream.feishu.cn%2Fspace%2Fapi%2Fbox%2Fstream%2Fdownload%2Fpreview%2FS9mCb86z2ohx5gxYwc7caTzvncg%2F%3Fpreview_type%3D16&quot;,&quot;file_token&quot;:&quot;S9mCb86z2ohx5gxYwc7caTzvncg&quot;,&quot;image_type&quot;:&quot;image/png&quot;,&quot;size&quot;:84258,&quot;comments&quot;:[]}]}"><img src="https://geek.feishu.cn/space/api/box/stream/download/asynccode/?code=MDJmOWEzNzY3M2UwZjc1MjhlNjZlYTVlNTBlNDNlYmJfM204MjVVcGlHYzdPemc3T0p3ZDdEd3U0ZmhoWnhIenpfVG9rZW46UzltQ2I4Nnoyb2h4NWd4WXdjN2NhVHp2bmNnXzE3OTg0MTkzMzM6MTc5ODQyMjkzM19WNA&amp;add_watermark=true&amp;scene_type=CCM" data-single-block="true" data-snapshot="eyJ0eXBlIjoiaW1hZ2UiLCJwYXJlbnRfaWQiOiJaeDg2ZHBnbTNvQnlSenhCRDNuY2s4UUhua2UiLCJjb21tZW50cyI6W10sInJldmlzaW9ucyI6W10sImxvY2tlZCI6ZmFsc2UsImhpZGRlbiI6ZmFsc2UsImF1dGhvciI6Ijc2NzI2MDA3Nzg3NjYzMDY1MzQiLCJhbGlnbiI6ImNlbnRlciIsImltYWdlIjp7InRva2VuIjoiUzltQ2I4Nnoyb2h4NWd4WXdjN2NhVHp2bmNnIiwibWltZVR5cGUiOiJpbWFnZS9wbmciLCJzaXplIjo4NDI1OCwic2NhbGUiOjEsIndpZHRoIjo2MTgsImhlaWdodCI6NzE1LCJuYW1lIjoiaW1hZ2UucG5nIiwiY3JvcCI6WzAsMCwwLDBdLCJyb3RhdGlvbiI6MCwiY2FwdGlvbiI6eyJ0ZXh0Ijp7ImFwb29sIjp7Im5leHROdW0iOjAsIm51bVRvQXR0cmliIjpudWxsfSwiaW5pdGlhbEF0dHJpYnV0ZWRUZXh0cyI6eyJhdHRyaWJzIjpudWxsLCJ0ZXh0IjpudWxsfX19fSwiYXJlYV9jb21tZW50cyI6e319" data-suite="eyJmaWxlVG9rZW4iOiJTOW1DYjg2ejJvaHg1Z3hZd2M3Y2FUenZuY2ciLCJvYmpUeXBlIjoiZG9jeCIsIm9ialRva2VuIjoiU2pKRWRwdkF6b0NMV2l4Y3RyYWM0eElybmJmIiwib3JpZ2luU3JjIjoiaHR0cHM6Ly9pbnRlcm5hbC1hcGktZHJpdmUtc3RyZWFtLmZlaXNodS5jbi9zcGFjZS9hcGkvYm94L3N0cmVhbS9kb3dubG9hZC9wcmV2aWV3L1M5bUNiODZ6Mm9oeDVneFl3YzdjYVR6dm5jZy8/cHJldmlld190eXBlPTE2In0=" data-src="https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/all/S9mCb86z2ohx5gxYwc7caTzvncg/?mount_node_token=SjJEdpvAzoCLWixctrac4xIrnbf&amp;mount_point=docx_image" data-width="618" data-height="715" data-lark-image-uri="drivetoken://S9mCb86z2ohx5gxYwc7caTzvncg" data-lark-image-width="618" data-lark-image-height="715" /></div>
+<div>12 月 27 日消息，美国咨询机构 Activate Consulting 发布的年度报告显示，由于人们越来越习惯同时进行多项活动，美国成年人每天花在工作、睡眠、娱乐和其他事务上的时间，累计已达到 32 小时。一边看 Netflix 一边刷 Instagram，或者一边听音乐一边与 Claude 聊天，这些原本需要分别进行的活动，如今可以占用同一段时间。</div>
+<div>报告预计，2026 年美国成年人每天使用科技产品及媒体的时间将达到 13 小时 32 分钟，较去年增加 8 分钟。其中，生成式 AI 的日均使用时间恰好也从 13 分钟增加至 21 分钟，增幅超过 60%。</div>
+<div>不过，与听音乐不同，持续和 AI 聊天往往需要用户投入更多注意力。研究人员指出，仅凭使用时长的增长，还很难判断 AI 究竟增加了人们的负担，还是为他们节省了时间。毕竟，一次耗时 30 秒的 AI 对话，也可能帮人省下一个小时的工作。（来源：cnBeta）</div>
+<div>&nbsp;</div>
+<h2><strong>腾讯网盘开始发放内测名额，免费提供 5GB 存储空间，支持多个 AI 智能体调用</strong></h2>
+<div data-type="image" data-ace-gallery-json="{&quot;items&quot;:[{&quot;uuid&quot;:&quot;ac7bf407-7d9a-47bd-bf1e-4c542c005b47&quot;,&quot;height&quot;:1422,&quot;width&quot;:1080,&quot;currHeight&quot;:1422,&quot;currWidth&quot;:1080,&quot;natrualHeight&quot;:1422,&quot;natrualWidth&quot;:1080,&quot;pluginName&quot;:&quot;imageUpload&quot;,&quot;scale&quot;:1,&quot;src&quot;:&quot;https%3A%2F%2Finternal-api-drive-stream.feishu.cn%2Fspace%2Fapi%2Fbox%2Fstream%2Fdownload%2Fpreview%2FUqEObPwbxoIXUzxS2C5chLlHndg%2F%3Fpreview_type%3D16&quot;,&quot;file_token&quot;:&quot;UqEObPwbxoIXUzxS2C5chLlHndg&quot;,&quot;image_type&quot;:&quot;image/jpeg&quot;,&quot;size&quot;:360565,&quot;comments&quot;:[]}]}"><img src="https://geek.feishu.cn/space/api/box/stream/download/asynccode/?code=ZDU5ODVlMGQ1MTIxOTQzZTNlZmJiYTUzYTk1MDhkZGVfWkxNQjdxeE5xRXR6dFEwOTVveG1yWENUZFJQaW5XNlFfVG9rZW46VXFFT2JQd2J4b0lYVXp4UzJDNWNoTGxIbmRnXzE3OTg0MTkzMzM6MTc5ODQyMjkzM19WNA&amp;add_watermark=true&amp;scene_type=CCM" data-single-block="true" data-snapshot="eyJ0eXBlIjoiaW1hZ2UiLCJjaGlsZHJlbiI6W10sImNvbW1lbnRzIjpbXSwicmV2aXNpb25zIjpbXSwiYXV0aG9yIjoiNzY3MjYwMDc3ODc2NjMwNjUzNCIsImltYWdlIjp7InNyYyI6IiIsInRva2VuIjoiVXFFT2JQd2J4b0lYVXp4UzJDNWNoTGxIbmRnIiwibWltZVR5cGUiOiJpbWFnZS9qcGVnIiwic2l6ZSI6MzYwNTY1LCJuYW1lIjoiZDE3MDBlZWVjNzQ5MmIyM2Y3ODRlN2U1ODBlMGE1N2MuanBnIiwic2NhbGUiOjEsIndpZHRoIjoxMDgwLCJoZWlnaHQiOjE0MjIsImFsaWduIjoiY2VudGVyIn0sImFsaWduIjoiY2VudGVyIiwiYXJlYV9jb21tZW50cyI6e30sInBhcmVudF9pZCI6Ilp4ODZkcGdtM29CeVJ6eEJEM25jazhRSG5rZSJ9" data-suite="eyJmaWxlVG9rZW4iOiJVcUVPYlB3YnhvSVhVenhTMkM1Y2hMbEhuZGciLCJvYmpUeXBlIjoiZG9jeCIsIm9ialRva2VuIjoiWHoxWmRORXpMb0xPajN4SXdYMWM3aVVWbldkIiwib3JpZ2luU3JjIjoiaHR0cHM6Ly9pbnRlcm5hbC1hcGktZHJpdmUtc3RyZWFtLmZlaXNodS5jbi9zcGFjZS9hcGkvYm94L3N0cmVhbS9kb3dubG9hZC9wcmV2aWV3L1VxRU9iUHdieG9JWFV6eFMyQzVjaExsSG5kZy8/cHJldmlld190eXBlPTE2In0=" data-src="https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/all/UqEObPwbxoIXUzxS2C5chLlHndg/?mount_node_token=Xz1ZdNEzLoLOj3xIwX1c7iUVnWd&amp;mount_point=docx_image" data-width="1080" data-height="1422" data-lark-image-uri="drivetoken://UqEObPwbxoIXUzxS2C5chLlHndg" data-lark-image-width="1080" data-lark-image-height="1422" /></div>
+<div>12 月 27 日消息，据用户反馈，腾讯网盘已开始发放内测名额，普通用户可获得 5GB 免费存储空间，升级为 Buddy One 会员后，容量将提升至 1024GB。</div>
+<div>腾讯此次推出的网盘主要面向 AI 智能体，作为旗下 WorkBuddy 套件统一的存储平台，可以集中整理用户分散在不同设备和应用中的文件及上下文信息，供 AI 在执行任务时调用。</div>
+<div>根据产品页面介绍，腾讯网盘目前能够连接腾讯文档、WorkBuddy 资料库等服务，同时支持 WorkBuddy 桌面版、DeepSeek Harness 和 OpenClaw 等智能体。用户还可以通过 MCP 协议接入更多工具，自行添加连接器。此前，腾讯网盘已于今年 10 月 29 日开放内测申请（来源：IT之家）</div>
+<div data-type="image" data-ace-gallery-json="{&quot;items&quot;:[{&quot;uuid&quot;:&quot;f8490f66-9898-41df-b6ef-137540276096&quot;,&quot;height&quot;:392,&quot;width&quot;:1640,&quot;currHeight&quot;:392,&quot;currWidth&quot;:1640,&quot;natrualHeight&quot;:392,&quot;natrualWidth&quot;:1640,&quot;pluginName&quot;:&quot;imageUpload&quot;,&quot;scale&quot;:1,&quot;src&quot;:&quot;https%3A%2F%2Finternal-api-drive-stream.feishu.cn%2Fspace%2Fapi%2Fbox%2Fstream%2Fdownload%2Fpreview%2FUoJBbTgBioiFC1xQETLcwBYbnxh%2F%3Fpreview_type%3D16&quot;,&quot;file_token&quot;:&quot;UoJBbTgBioiFC1xQETLcwBYbnxh&quot;,&quot;image_type&quot;:&quot;image/png&quot;,&quot;size&quot;:57447,&quot;comments&quot;:[]}]}"><img src="https://geek.feishu.cn/space/api/box/stream/download/asynccode/?code=N2M2ZTJkZWQ1ZjIwMzI5MDVmMzQyMzQyM2E0MWM2MGJfODZTblhOSzNRZ3pJUVRxVmR0Nzhkc2ZTdHo4ZE00b2RfVG9rZW46VW9KQmJUZ0Jpb2lGQzF4UUVUTGN3QllibnhoXzE3OTg0MTkzMzM6MTc5ODQyMjkzM19WNA&amp;add_watermark=true&amp;scene_type=CCM" data-single-block="true" data-snapshot="eyJ0eXBlIjoiaW1hZ2UiLCJwYXJlbnRfaWQiOiJaeDg2ZHBnbTNvQnlSenhCRDNuY2s4UUhua2UiLCJjb21tZW50cyI6W10sInJldmlzaW9ucyI6W10sImxvY2tlZCI6ZmFsc2UsImhpZGRlbiI6ZmFsc2UsImF1dGhvciI6Ijc2NzI2MDA3Nzg3NjYzMDY1MzQiLCJhbGlnbiI6ImNlbnRlciIsImltYWdlIjp7InRva2VuIjoiVW9KQmJUZ0Jpb2lGQzF4UUVUTGN3QllibnhoIiwibWltZVR5cGUiOiJpbWFnZS9wbmciLCJzaXplIjo1NzQ0Nywic2NhbGUiOjEsIndpZHRoIjoxNjQwLCJoZWlnaHQiOjM5MiwibmFtZSI6IjA05paw5Lqn5ZOBLnBuZyIsImNyb3AiOlswLDAsMCwwXSwicm90YXRpb24iOjAsImNhcHRpb24iOnsidGV4dCI6eyJhcG9vbCI6eyJuZXh0TnVtIjowLCJudW1Ub0F0dHJpYiI6bnVsbH0sImluaXRpYWxBdHRyaWJ1dGVkVGV4dHMiOnsiYXR0cmlicyI6bnVsbCwidGV4dCI6bnVsbH19fX0sImFyZWFfY29tbWVudHMiOnt9fQ==" data-suite="eyJmaWxlVG9rZW4iOiJVb0pCYlRnQmlvaUZDMXhRRVRMY3dCWWJueGgiLCJvYmpUeXBlIjoiZG9jeCIsIm9ialRva2VuIjoiZG94Y254TTVIQXhVcENhQm9sQXBFVkduc3RmIiwib3JpZ2luU3JjIjoiaHR0cHM6Ly9pbnRlcm5hbC1hcGktZHJpdmUtc3RyZWFtLmZlaXNodS5jbi9zcGFjZS9hcGkvYm94L3N0cmVhbS9kb3dubG9hZC9wcmV2aWV3L1VvSkJiVGdCaW9pRkMxeFFFVExjd0JZYm54aC8/cHJldmlld190eXBlPTE2In0=" data-src="https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/all/UoJBbTgBioiFC1xQETLcwBYbnxh/?mount_node_token=doxcnxM5HAxUpCaBolApEVGnstf&amp;mount_point=docx_image" data-width="1640" data-height="392" data-lark-image-uri="drivetoken://UoJBbTgBioiFC1xQETLcwBYbnxh" data-lark-image-width="1640" data-lark-image-height="392" /></div>
+<h2><strong>智元机器人将推出「具身偶像」NORA，机器人也要出道了</strong></h2>
+<div data-type="image" data-ace-gallery-json="{&quot;items&quot;:[{&quot;uuid&quot;:&quot;29b4ec53-183b-4807-8971-2331c09d6fd1&quot;,&quot;height&quot;:429,&quot;width&quot;:600,&quot;currHeight&quot;:429,&quot;currWidth&quot;:600,&quot;natrualHeight&quot;:429,&quot;natrualWidth&quot;:600,&quot;pluginName&quot;:&quot;imageUpload&quot;,&quot;scale&quot;:1,&quot;src&quot;:&quot;https%3A%2F%2Finternal-api-drive-stream.feishu.cn%2Fspace%2Fapi%2Fbox%2Fstream%2Fdownload%2Fpreview%2FH24ib1iR9owgMRxYTLpcWELAnjh%2F%3Fpreview_type%3D16&quot;,&quot;file_token&quot;:&quot;H24ib1iR9owgMRxYTLpcWELAnjh&quot;,&quot;image_type&quot;:&quot;image/png&quot;,&quot;size&quot;:254275,&quot;comments&quot;:[]}]}"><img src="https://geek.feishu.cn/space/api/box/stream/download/asynccode/?code=YWNmNTFiZDFmN2M3MTY4MWQ5NjE4MGY2Yzk0MWIxMGNfeW5rYXR0S013R3dFS255VDNJMzVHMmQ2ekhVb0VJWFpfVG9rZW46SDI0aWIxaVI5b3dnTVJ4WVRMcGNXRUxBbmpoXzE3OTg0MTkzMzM6MTc5ODQyMjkzM19WNA&amp;add_watermark=true&amp;scene_type=CCM" data-single-block="true" data-snapshot="eyJ0eXBlIjoiaW1hZ2UiLCJwYXJlbnRfaWQiOiJaeDg2ZHBnbTNvQnlSenhCRDNuY2s4UUhua2UiLCJjb21tZW50cyI6W10sInJldmlzaW9ucyI6W10sImxvY2tlZCI6ZmFsc2UsImhpZGRlbiI6ZmFsc2UsImF1dGhvciI6Ijc2NzI2MDA3Nzg3NjYzMDY1MzQiLCJhbGlnbiI6ImNlbnRlciIsImltYWdlIjp7InRva2VuIjoiSDI0aWIxaVI5b3dnTVJ4WVRMcGNXRUxBbmpoIiwibWltZVR5cGUiOiJpbWFnZS9wbmciLCJzaXplIjoyNTQyNzUsInNjYWxlIjoxLCJ3aWR0aCI6NjAwLCJoZWlnaHQiOjQyOSwibmFtZSI6ImltYWdlLnBuZyIsImNyb3AiOlswLDAsMCwwXSwicm90YXRpb24iOjAsImNhcHRpb24iOnsidGV4dCI6eyJhcG9vbCI6eyJuZXh0TnVtIjowLCJudW1Ub0F0dHJpYiI6bnVsbH0sImluaXRpYWxBdHRyaWJ1dGVkVGV4dHMiOnsiYXR0cmlicyI6bnVsbCwidGV4dCI6bnVsbH19fX0sImFyZWFfY29tbWVudHMiOnt9fQ==" data-suite="eyJmaWxlVG9rZW4iOiJIMjRpYjFpUjlvd2dNUnhZVExwY1dFTEFuamgiLCJvYmpUeXBlIjoiZG9jeCIsIm9ialRva2VuIjoiUU9TUWRHdnowb0xGM2J4WksyQWNhREo4bmVTIiwib3JpZ2luU3JjIjoiaHR0cHM6Ly9pbnRlcm5hbC1hcGktZHJpdmUtc3RyZWFtLmZlaXNodS5jbi9zcGFjZS9hcGkvYm94L3N0cmVhbS9kb3dubG9hZC9wcmV2aWV3L0gyNGliMWlSOW93Z01SeFlUTHBjV0VMQW5qaC8/cHJldmlld190eXBlPTE2In0=" data-src="https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/all/H24ib1iR9owgMRxYTLpcWELAnjh/?mount_node_token=QOSQdGvz0oLF3bxZK2AcaDJ8neS&amp;mount_point=docx_image" data-width="600" data-height="429" data-lark-image-uri="drivetoken://H24ib1iR9owgMRxYTLpcWELAnjh" data-lark-image-width="600" data-lark-image-height="429" /></div>
+<div>12 月 27 日，智元机器人发布新品预告，宣布将于 12 月 29 日下午 2 点 30 分正式发布超拟人智能机器人 NORA，并将其定位为全球首个「具身偶像」。</div>
+<div>从目前公布的信息来看，NORA 将重点探索机器人的拟人化外观、动作表现和人机互动能力，进一步拓展人形机器人在文化娱乐领域的应用。</div>
+<div>此前，智元已经多次尝试让机器人登上舞台。今年 2 月，智元举办《机器人奇妙夜》，超过 200 台机器人参与演出，完成舞蹈、小品、魔术、武术等节目。其中，24 台灵犀 X2 机器人通过群控技术共同完成了开场舞。</div>
+<div>智元现有的商演机器人已经支持自定义形象、唤醒词和音色。此次 NORA 如何塑造自己的个性，以及能否与观众进行更加自然、持续的互动，将成为发布会的一大看点。（来源：快科技）</div>
+<div>&nbsp;</div>
+<h2><strong>Retroid 发布新款翻盖掌机，配备 120Hz AMOLED 屏幕，约 1933 元起</strong></h2>
+<div data-type="image" data-ace-gallery-json="{&quot;items&quot;:[{&quot;uuid&quot;:&quot;10ef08f9-008c-4160-b634-ebd0a9991a2c&quot;,&quot;height&quot;:1080,&quot;width&quot;:1440,&quot;currHeight&quot;:1080,&quot;currWidth&quot;:1440,&quot;natrualHeight&quot;:1080,&quot;natrualWidth&quot;:1440,&quot;pluginName&quot;:&quot;imageUpload&quot;,&quot;scale&quot;:1,&quot;src&quot;:&quot;https%3A%2F%2Finternal-api-drive-stream.feishu.cn%2Fspace%2Fapi%2Fbox%2Fstream%2Fdownload%2Fpreview%2FO4vGbV7GEoiU5lxC8K7cPsVjnEd%2F%3Fpreview_type%3D16&quot;,&quot;file_token&quot;:&quot;O4vGbV7GEoiU5lxC8K7cPsVjnEd&quot;,&quot;image_type&quot;:&quot;image/png&quot;,&quot;size&quot;:796299,&quot;comments&quot;:[]}]}"><img src="https://geek.feishu.cn/space/api/box/stream/download/asynccode/?code=ZjM3ZDUzZjk0NzMzZjA5OTViMWU0MGM5YjBiZmZjZmNfelhURzJUYnNHallVYjdsUE1tRXZmWW9tNENLSFFxRWpfVG9rZW46TzR2R2JWN0dFb2lVNWx4QzhLN2NQc1ZqbkVkXzE3OTg0MTkzMzM6MTc5ODQyMjkzM19WNA&amp;add_watermark=true&amp;scene_type=CCM" data-single-block="true" data-snapshot="eyJ0eXBlIjoiaW1hZ2UiLCJwYXJlbnRfaWQiOiJaeDg2ZHBnbTNvQnlSenhCRDNuY2s4UUhua2UiLCJjb21tZW50cyI6W10sInJldmlzaW9ucyI6W10sImxvY2tlZCI6ZmFsc2UsImhpZGRlbiI6ZmFsc2UsImF1dGhvciI6Ijc2NzI2MDA3Nzg3NjYzMDY1MzQiLCJhbGlnbiI6ImNlbnRlciIsImltYWdlIjp7InRva2VuIjoiTzR2R2JWN0dFb2lVNWx4QzhLN2NQc1ZqbkVkIiwibWltZVR5cGUiOiJpbWFnZS9wbmciLCJzaXplIjo3OTYyOTksInNjYWxlIjoxLCJ3aWR0aCI6MTQ0MCwiaGVpZ2h0IjoxMDgwLCJuYW1lIjoiaW1hZ2UucG5nIiwiY3JvcCI6WzAsMCwwLDBdLCJyb3RhdGlvbiI6MCwiY2FwdGlvbiI6eyJ0ZXh0Ijp7ImFwb29sIjp7Im5leHROdW0iOjAsIm51bVRvQXR0cmliIjpudWxsfSwiaW5pdGlhbEF0dHJpYnV0ZWRUZXh0cyI6eyJhdHRyaWJzIjpudWxsLCJ0ZXh0IjpudWxsfX19fSwiYXJlYV9jb21tZW50cyI6e319" data-suite="eyJmaWxlVG9rZW4iOiJPNHZHYlY3R0VvaVU1bHhDOEs3Y1BzVmpuRWQiLCJvYmpUeXBlIjoiZG9jeCIsIm9ialRva2VuIjoiTDdCQmQ1czRCb0t3eTh4bm9tZGNJVEVzbmRmIiwib3JpZ2luU3JjIjoiaHR0cHM6Ly9pbnRlcm5hbC1hcGktZHJpdmUtc3RyZWFtLmZlaXNodS5jbi9zcGFjZS9hcGkvYm94L3N0cmVhbS9kb3dubG9hZC9wcmV2aWV3L080dkdiVjdHRW9pVTVseEM4SzdjUHNWam5FZC8/cHJldmlld190eXBlPTE2In0=" data-src="https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/all/O4vGbV7GEoiU5lxC8K7cPsVjnEd/?mount_node_token=L7BBd5s4BoKwy8xnomdcITEsndf&amp;mount_point=docx_image" data-width="1440" data-height="1080" data-lark-image-uri="drivetoken://O4vGbV7GEoiU5lxC8K7cPsVjnEd" data-lark-image-width="1440" data-lark-image-height="1080" /></div>
+<div>12 月 27 日，复古掌机厂商 Retroid 公布了新款翻盖安卓掌机 Pocket Flip 3 的完整配置与售价。该产品将于北京时间 12 月 29 日上午 9 点 30 分开启预订，预计明年 1 月下旬开始发货。</div>
+<div>新机延续了单屏翻盖设计，屏幕由上一代的 5.5 英寸升级至 6 英寸，刷新率从 60Hz 提升至 120Hz，并新增了半透明紫色外壳。整机重量约 345 克，较上一代增加了 43 克。</div>
+<div>Pocket Flip 3 全系搭载高通 QCS8550 处理器及 12GB 内存，配备霍尔摇杆和可自行更换的 ABXY 按键，内置 5500mAh 电池，还支持通过 USB-C 接口向外接显示器输出 4K 60Hz 画面。新机提供三种存储规格，售价分别为 289 美元、329 美元和 369 美元，起售价约合人民币 1933 元。（来源：IT之家）</div>
+<div>&nbsp;</div>
+<h2><strong>九号发布 M5 100 Mk2 电摩，最高时速 75 公里，支持一键倒车</strong></h2>
+<div data-type="image" data-ace-gallery-json="{&quot;items&quot;:[{&quot;uuid&quot;:&quot;dd10c182-d37f-43e0-982a-4b9b15e9a244&quot;,&quot;height&quot;:336,&quot;width&quot;:600,&quot;currHeight&quot;:336,&quot;currWidth&quot;:600,&quot;natrualHeight&quot;:336,&quot;natrualWidth&quot;:600,&quot;pluginName&quot;:&quot;imageUpload&quot;,&quot;scale&quot;:1,&quot;src&quot;:&quot;https%3A%2F%2Finternal-api-drive-stream.feishu.cn%2Fspace%2Fapi%2Fbox%2Fstream%2Fdownload%2Fpreview%2FEUEibiTY1oAU8uxWEM9cKK8onIq%2F%3Fpreview_type%3D16&quot;,&quot;file_token&quot;:&quot;EUEibiTY1oAU8uxWEM9cKK8onIq&quot;,&quot;image_type&quot;:&quot;image/png&quot;,&quot;size&quot;:344451,&quot;comments&quot;:[]}]}"><img src="https://geek.feishu.cn/space/api/box/stream/download/asynccode/?code=YjM1YTQwNGQyYjIyMjdkMzk2YzM5NjVmZGRlYzA3NzNfbXplalB3MU94SnExYVp5WndvSTRjVnBMUWxnc3hNWTBfVG9rZW46RVVFaWJpVFkxb0FVOHV4V0VNOWNLSzhvbklxXzE3OTg0MTkzMzM6MTc5ODQyMjkzM19WNA&amp;add_watermark=true&amp;scene_type=CCM" data-single-block="true" data-snapshot="eyJ0eXBlIjoiaW1hZ2UiLCJjaGlsZHJlbiI6W10sImNvbW1lbnRzIjpbXSwicmV2aXNpb25zIjpbXSwiYXV0aG9yIjoiNzY3MjYwMDc3ODc2NjMwNjUzNCIsInBhcmVudF9pZCI6Ilp4ODZkcGdtM29CeVJ6eEJEM25jazhRSG5rZSIsImxvY2tlZCI6ZmFsc2UsImhpZGRlbiI6ZmFsc2UsImFsaWduIjoiY2VudGVyIiwiaW1hZ2UiOnsidG9rZW4iOiJFVUVpYmlUWTFvQVU4dXhXRU05Y0tLOG9uSXEiLCJtaW1lVHlwZSI6ImltYWdlL3BuZyIsInNpemUiOjM0NDQ1MSwic2NhbGUiOjEsIndpZHRoIjo2MDAsImhlaWdodCI6MzM2LCJuYW1lIjoiaW1hZ2UucG5nIiwiY3JvcCI6WzAsMCwwLDBdLCJyb3RhdGlvbiI6MCwiY2FwdGlvbiI6eyJ0ZXh0Ijp7ImFwb29sIjp7Im5leHROdW0iOjAsIm51bVRvQXR0cmliIjpudWxsfSwiaW5pdGlhbEF0dHJpYnV0ZWRUZXh0cyI6eyJhdHRyaWJzIjpudWxsLCJ0ZXh0IjpudWxsfX19fSwiYXJlYV9jb21tZW50cyI6e319" data-suite="eyJmaWxlVG9rZW4iOiJFVUVpYmlUWTFvQVU4dXhXRU05Y0tLOG9uSXEiLCJvYmpUeXBlIjoiZG9jeCIsIm9ialRva2VuIjoiVjd0VWRmRGVub3prazJ4aXFKemNjY2pnbmVmIiwib3JpZ2luU3JjIjoiaHR0cHM6Ly9pbnRlcm5hbC1hcGktZHJpdmUtc3RyZWFtLmZlaXNodS5jbi9zcGFjZS9hcGkvYm94L3N0cmVhbS9kb3dubG9hZC9wcmV2aWV3L0VVRWliaVRZMW9BVTh1eFdFTTljS0s4b25JcS8/cHJldmlld190eXBlPTE2In0=" data-src="https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/all/EUEibiTY1oAU8uxWEM9cKK8onIq/?mount_node_token=V7tUdfDenozkk2xiqJzcccjgnef&amp;mount_point=docx_image" data-width="600" data-height="336" data-lark-image-uri="drivetoken://EUEibiTY1oAU8uxWEM9cKK8onIq" data-lark-image-width="600" data-lark-image-height="336" /></div>
+<div>12 月 27 日，九号公司举行 2027 新品发布会，集中更新 N3、N3 闪骑、N5 和 M5 四条产品线，共推出七款电动摩托车。</div>
+<div>其中，面向日常通勤的 N3 90 闪骑首发价为 4299 元，最高时速 65 公里，配备 46L 储物座桶。主打长续航的 N5 125 远征版则搭载 74V 50Ah 锂电池，官方公布的工况续航达到 119 公里，最高时速 80 公里，首发价 8699 元。两款车型均将于明年 1 月 15 日开售。</div>
+<div>定位运动骑行的 M5 100 Mk2 也迎来升级，电机额定功率由 2.7kW 提升至 4kW，仪表尺寸增加到 7 英寸，并新增内置胎压监测和双向转把，计划于明年 2 月 26 日上市。（来源：IT之家）</div>
+<div data-type="image" data-ace-gallery-json="{&quot;items&quot;:[{&quot;uuid&quot;:&quot;7431cf7a-cc14-4e4f-b584-36af11b8edf1&quot;,&quot;height&quot;:392,&quot;width&quot;:1640,&quot;currHeight&quot;:392,&quot;currWidth&quot;:1640,&quot;natrualHeight&quot;:392,&quot;natrualWidth&quot;:1640,&quot;pluginName&quot;:&quot;imageUpload&quot;,&quot;scale&quot;:1,&quot;src&quot;:&quot;https%3A%2F%2Finternal-api-drive-stream.feishu.cn%2Fspace%2Fapi%2Fbox%2Fstream%2Fdownload%2Fpreview%2FJsIObQMERoW3FGxftGkcamzunCJ%2F%3Fpreview_type%3D16&quot;,&quot;file_token&quot;:&quot;JsIObQMERoW3FGxftGkcamzunCJ&quot;,&quot;image_type&quot;:&quot;image/png&quot;,&quot;size&quot;:60307,&quot;comments&quot;:[]}]}"><img src="https://geek.feishu.cn/space/api/box/stream/download/asynccode/?code=MjUxYjNjNTI1NDI3MDcyYzUxYmQzNmQyZGQ1YTkzZWFfTXZXMUVlTHJtSHRNR0Z0N3Q5UnNoOTY5bHRCQ28yTWFfVG9rZW46SnNJT2JRTUVSb1czRkd4ZnRHa2NhbXp1bkNKXzE3OTg0MTkzMzM6MTc5ODQyMjkzM19WNA&amp;add_watermark=true&amp;scene_type=CCM" data-single-block="true" data-snapshot="eyJ0eXBlIjoiaW1hZ2UiLCJwYXJlbnRfaWQiOiJaeDg2ZHBnbTNvQnlSenhCRDNuY2s4UUhua2UiLCJjb21tZW50cyI6W10sInJldmlzaW9ucyI6W10sImxvY2tlZCI6ZmFsc2UsImhpZGRlbiI6ZmFsc2UsImF1dGhvciI6Ijc2NzI2MDA3Nzg3NjYzMDY1MzQiLCJhbGlnbiI6ImNlbnRlciIsImltYWdlIjp7InRva2VuIjoiSnNJT2JRTUVSb1czRkd4ZnRHa2NhbXp1bkNKIiwibWltZVR5cGUiOiJpbWFnZS9wbmciLCJzaXplIjo2MDMwNywic2NhbGUiOjEsIndpZHRoIjoxNjQwLCJoZWlnaHQiOjM5MiwibmFtZSI6IjA25b2p6JuLLnBuZyIsImNyb3AiOlswLDAsMCwwXSwicm90YXRpb24iOjAsImNhcHRpb24iOnsidGV4dCI6eyJhcG9vbCI6eyJuZXh0TnVtIjowLCJudW1Ub0F0dHJpYiI6bnVsbH0sImluaXRpYWxBdHRyaWJ1dGVkVGV4dHMiOnsiYXR0cmlicyI6bnVsbCwidGV4dCI6bnVsbH19fX0sImFyZWFfY29tbWVudHMiOnt9fQ==" data-suite="eyJmaWxlVG9rZW4iOiJKc0lPYlFNRVJvVzNGR3hmdEdrY2FtenVuQ0oiLCJvYmpUeXBlIjoiZG9jeCIsIm9ialRva2VuIjoiZG94Y25abEJ3bm1iTjlueHdSR1dITml0N2JiIiwib3JpZ2luU3JjIjoiaHR0cHM6Ly9pbnRlcm5hbC1hcGktZHJpdmUtc3RyZWFtLmZlaXNodS5jbi9zcGFjZS9hcGkvYm94L3N0cmVhbS9kb3dubG9hZC9wcmV2aWV3L0pzSU9iUU1FUm9XM0ZHeGZ0R2tjYW16dW5DSi8/cHJldmlld190eXBlPTE2In0=" data-src="https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/all/JsIObQMERoW3FGxftGkcamzunCJ/?mount_node_token=doxcnZlBwnmbN9nxwRGWHNit7bb&amp;mount_point=docx_image" data-width="1640" data-height="392" data-lark-image-uri="drivetoken://JsIObQMERoW3FGxftGkcamzunCJ" data-lark-image-width="1640" data-lark-image-height="392" /></div>
+<h2><strong>AI 能让人们过上更好的生活吗？微软 </strong><strong>CEO</strong><strong> 纳德拉也说不准</strong></h2>
+<div data-type="image" data-ace-gallery-json="{&quot;items&quot;:[{&quot;uuid&quot;:&quot;dac73c32-cebc-4a0c-b441-513c3ec59486&quot;,&quot;height&quot;:1121,&quot;width&quot;:880,&quot;currHeight&quot;:1121,&quot;currWidth&quot;:880,&quot;natrualHeight&quot;:1121,&quot;natrualWidth&quot;:880,&quot;pluginName&quot;:&quot;imageUpload&quot;,&quot;scale&quot;:1,&quot;src&quot;:&quot;https%3A%2F%2Finternal-api-drive-stream.feishu.cn%2Fspace%2Fapi%2Fbox%2Fstream%2Fdownload%2Fpreview%2FVjx9be6inoEH40xCMnTcthCZnLf%2F%3Fpreview_type%3D16&quot;,&quot;file_token&quot;:&quot;Vjx9be6inoEH40xCMnTcthCZnLf&quot;,&quot;image_type&quot;:&quot;image/png&quot;,&quot;size&quot;:267345,&quot;comments&quot;:[]}]}"><img src="https://geek.feishu.cn/space/api/box/stream/download/asynccode/?code=MThkZWVjY2E3Mjk0MjQ1ZDQzYzZmMjc2ZmI2NzY1MTVfTU1FTnZ6S2FpMHJrRXJIb1FIT1pTcU9VRWw1VE5lTTZfVG9rZW46Vmp4OWJlNmlub0VINDB4Q01uVGN0aENabkxmXzE3OTg0MTkzMzM6MTc5ODQyMjkzM19WNA&amp;add_watermark=true&amp;scene_type=CCM" data-single-block="true" data-snapshot="eyJ0eXBlIjoiaW1hZ2UiLCJjaGlsZHJlbiI6W10sImNvbW1lbnRzIjpbXSwicmV2aXNpb25zIjpbXSwiYXV0aG9yIjoiNzY3MjYwMDc3ODc2NjMwNjUzNCIsImltYWdlIjp7InNyYyI6IiIsInRva2VuIjoiVmp4OWJlNmlub0VINDB4Q01uVGN0aENabkxmIiwibWltZVR5cGUiOiJpbWFnZS9wbmciLCJzaXplIjoyNjczNDUsIm5hbWUiOiJpbWFnZS5wbmciLCJzY2FsZSI6MSwid2lkdGgiOjg4MCwiaGVpZ2h0IjoxMTIxLCJhbGlnbiI6ImNlbnRlciJ9LCJhbGlnbiI6ImNlbnRlciIsImFyZWFfY29tbWVudHMiOnt9LCJwYXJlbnRfaWQiOiJaeDg2ZHBnbTNvQnlSenhCRDNuY2s4UUhua2UifQ==" data-suite="eyJmaWxlVG9rZW4iOiJWang5YmU2aW5vRUg0MHhDTW5UY3RoQ1puTGYiLCJvYmpUeXBlIjoiZG9jeCIsIm9ialRva2VuIjoiT1ZDcWRTTlM0b1duWUt4ZktFc2MzaEpjbk9jIiwib3JpZ2luU3JjIjoiaHR0cHM6Ly9pbnRlcm5hbC1hcGktZHJpdmUtc3RyZWFtLmZlaXNodS5jbi9zcGFjZS9hcGkvYm94L3N0cmVhbS9kb3dubG9hZC9wcmV2aWV3L1ZqeDliZTZpbm9FSDQweENNblRjdGhDWm5MZi8/cHJldmlld190eXBlPTE2In0=" data-src="https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/all/Vjx9be6inoEH40xCMnTcthCZnLf/?mount_node_token=OVCqdSNS4oWnYKxfKEsc3hJcnOc&amp;mount_point=docx_image" data-width="880" data-height="1121" data-lark-image-uri="drivetoken://Vjx9be6inoEH40xCMnTcthCZnLf" data-lark-image-width="880" data-lark-image-height="1121" /></div>
+<div>12 月 28 日消息，微软 CEO 萨提亚&middot;纳德拉在谈及人工智能的发展前景时，将当下的 AI 热潮与文艺复兴时期相提并论。不过，当被问及这场技术变革能否让人们过上更好的生活时，他并未给出肯定的答案。</div>
+<div>纳德拉认可 AI 规模定律带来的技术突破，但对于这些进步能否真正改善当下普通人的生活，他仍持谨慎态度。在他看来，科技行业可以拥有远大的技术抱负，最终仍需要回到一个具体的问题上，技术的发展究竟给人们的日常生活带来了怎样的改变。（来源：IT之家）</div>
+</div>]]></description>
+</item>
 <item>
 <title><![CDATA[玩了这个「千禧年模型」，治愈了我的 AI 焦虑]]></title>
 <link>http://www.geekpark.net/news/375976</link>
@@ -2487,354 +3014,6 @@
 <p style="text-align: left;">谢谢大家！</p>
 <p style="text-align: left;"><span style="color: #bbbfc4;">*头图来源： 极客公园</span></p>
 <p style="text-align: left;"><span style="color: #bbbfc4;">本文为极客公园原创文章，转载请联系极客君微信 geekparkGO</span></p>]]></description>
-</item>
-<item>
-<title><![CDATA[太空算力，是泡沫，还是下一个超级共识？]]></title>
-<link>http://www.geekpark.net/news/375698</link>
-<guid isPermaLink="true">http://www.geekpark.net/news/375698</guid>
-<pubDate>Mon, 21 Dec 2026 13:42:19 +0800</pubDate>
-<description><![CDATA[<p style="text-align: left;"><span style="font-weight: bold; color: #9ebbfe;">作者｜汤一涛</span></p>
-<p style="text-align: left;"><span style="font-weight: bold; color: #9ebbfe;">编辑｜靖宇</span></p>
-<p style="text-align: left;">2026 年，「太空算力」从一个边缘概念，变成了科技圈和资本市场最热的话题之一。</p>
-<p style="text-align: left;">1 月，SpaceX 向美国 FCC 申请部署最多 100 万颗轨道数据中心卫星；11 月 25 日，FCC 批准了这份申请；一周后，英伟达和 SpaceX 联合发布了专为太空设计的算力机柜 Kyber Galaxy。</p>
-<p style="text-align: left;">把数据中心搬上天，正在从效果图变成工程计划。</p>
-<p style="text-align: left;">但同样是太空算力，中美两国关心的东西并不一样。</p>
-<p style="text-align: left;">在太空绽放投资人翟光龙看来，美国做太空算力，关键词是「算力」：AI 需求爆发，地面数据中心却被电力和社区反对卡住，只能往天上找出路。中国的关键词是「太空」： <span style="font-weight: bold;">如果 SpaceX 真要把数百万吨载荷送入轨道，中美入轨能力的差距会从 5 倍拉大到两三个数量级 </span>，而轨道是有限的物理空间，别人占了，你就没有了。</p>
-<p style="text-align: left;">在极客公园创新大会 2027 的演讲中，翟光龙估算了一颗算力卫星的成本账；也畅想了太空算力成立之后，人类会怎样重新看待月球、探索宇宙，以及太空绽放在这个进程中能做什么。</p>
-<p style="text-align: left;"><span style="font-weight: bold;">以下为演讲实录，经极客公园整理 </span>：</p>
-<p style="text-align: left;">我是翟光龙，是一个资深的航天迷。所以半年前，我投资和孵化了一家公司叫做太空绽放。</p>
-<p style="text-align: left;">今天的分享有三部分：</p>
-<p style="text-align: left;">第一，为什么太空算力现在是一个可以被认真讨论的话题。第二，如果太空算力这件事情成立，它会怎么影响人类看待宇宙、探索宇宙。最后我会花一两分钟，简单介绍讲一下太空绽放在做什么。</p>
-<h1 style="text-align: center;">&nbsp;</h1>
-<h1 style="text-align: center;"><span style="font-weight: bold; font-style: italic; color: #9ebbfe;">01</span></h1>
-<p style="text-align: center;"><span style="font-weight: bold;">中美太空算力：</span></p>
-<p style="text-align: center;"><span style="font-weight: bold;">一个缺算力，一个争太空</span></p>
-<p style="text-align: center;">&nbsp;</p>
-<p style="text-align: left;">太空算力是一个非常前沿的概念，可以从不同视角来看。凡是和太空相关的事情，都离不开一个特别重要的视角 <span style="font-weight: bold;">：大国竞争。 </span>60 多年前，人类历史上第一次太空竞赛就起源于美苏争霸，今天谈到太空算力也离不开太空，大国竞争永远是在这个宏大主题下特别重要的视角。</p>
-<p style="text-align: left;">但这次不一样，太空算力更多是一个商业问题。我们认为中美两个国家对太空算力的看法是不太一样的，战略定位也不太一样，我们总结下来就是一句话：</p>
-<p style="text-align: left;"><span style="font-weight: bold;">对美国来说，太空算力的关键词是算力；对于中国来讲，太空算力的关键词是太空。</span></p>
-<p style="text-align: left;">第二个视角是 <span style="font-weight: bold;">产业发展视角 </span>。在新闻里，太空算力常常被默认等同于太空算力中心，也就是把地面的机房、地面的算力搬到天上去。但是这个认知不一定对。</p>
-<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/8d/11/8d1199ec90ad8d4c3aeb7e0338c4b08d.png?imageView2/2/w/800/format/webp" height="514" /></p>
-<p style="text-align: left;"><span style="color: #bbbfc4;">太空算力=太空数据中心+太空算力单元｜图片来源：太空绽放</span></p>
-<p style="text-align: left;">理解太空算力，可以拆分成两个概念理解，一个就是太空的 AIDC，一个是太空的 GPU 封装单元。前者可以做预训练、推演；后者可以做边缘计算。这两者看上去是化整为零的关系，但是会引导出不一样的商业路线，所以还是有必要把这两件事情分开来看。</p>
-<p style="text-align: left;">谈到算力，先从美国说起。美国是 AI 的发源地，过去几年 AI 需求持续爆发。与此同时，我们也看到大量新闻说，美国建地面算力中心非常困难，既有电力问题，也有社区居民的抗议。</p>
-<p style="text-align: left;">新闻里经常出现一个词： <span style="font-weight: bold;">NIMBY（Not in my backyard） </span>。意思是，你的故事讲得再好听，也不要建在我家后院。数据中心一是噪音大，二是会抬高电价，所以大部分美国居民都不愿意让它建在附近。这件事甚至影响了上个月美国的中期选举。民主党大胜，共和党大败，数据中心问题起了很大的作用。</p>
-<p style="text-align: left;">一边是 AI 需求爆发，一边是地面算力建设困难，总得找一个解决方案，太空算力就这样被提了出来。</p>
-<p style="text-align: left;"><span style="font-weight: bold;">任何一个替代方案的提出，都得想清楚一个问题：这个替代方案的前置条件成不成立。太空算力作为一个替代方案，它的前置条件就是大运载能力的可回收的火箭。 </span>过去几年，SpaceX 在这件事上花了非常多的精力。</p>
-<p style="text-align: left;">大概三四年前，我去了 SpaceX 位于美国德州博卡奇卡、紧挨墨西哥边境的 Starbase 基地。SpaceX 星舰载重非常高，大概一两百吨，还可以重复回收；同时 SpaceX 又有非常强的生产能力可以制造出很多个火箭。当时我就有一个非常大的疑问：那么大的运载能力可以用来做什么呢？火箭本身是一个运载工具，就跟火车、大巴一样，它总得运点儿东西。今年这个就有答案了：运太空算力卫星。</p>
-<p style="text-align: left;">接下来快速介绍一下在美国三家有代表性的太空算力公司&mdash;&mdash;SpaceX、谷歌和 Starcloud。</p>
-<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/c0/55/c055092f73edc813341b6db3c9645cf6.png?imageView2/2/w/800/format/webp" height="455" /></p>
-<p style="text-align: left;"><span style="color: #bbbfc4;">美国三家有代表性的太空算力公司｜图片来源：太空绽放</span></p>
-<p style="text-align: left;">SpaceX 是其中最接近全栈能力的公司，因为它既有火箭，也有卫星，已经在天上部署了一万多颗通信卫星。它目前还没有自己的芯片，用的是英伟达的 Vera Rubin 机柜，但是自研芯片也已经在研发中。</p>
-<p style="text-align: left;">第二家是谷歌。谷歌和 SpaceX 正好相反，它有芯片，但是没有火箭和卫星。不过这不重要，在美国，这些能力是可以凑齐的。</p>
-<p style="text-align: left;">最后一个是 Starcloud。它其实是一个创业公司，没有自己的火箭，用的也是英伟达的芯片，但它自己有做卫星的经验。</p>
-<p style="text-align: left;">可以看到，不同的公司有自己的能力栈，也有不同的生态位。</p>
-<p style="text-align: left;">接下来进入正题，介绍一下一颗太空算力卫星的构型、成本、重量，以及和地面算力中心相比有哪些优劣势。</p>
-<p style="text-align: left;">这张图是 SpaceX 半年前公布的一张图，当然它的构型还在不断迭代，所以我们以这张图为例，来给大家介绍一下一个太空算力卫星大概是怎么组成的。</p>
-<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/8d/73/8d73eefa933e9d10b8415632865b6ba1.png?imageView2/2/w/800/format/webp" height="618" /></p>
-<p style="text-align: left;"><span style="color: #bbbfc4;">SpaceX 官方公布的 AI1 算力卫星概念图｜图片来源：SpaceX</span></p>
-<p style="text-align: left;">首先两边最大淡蓝色的板子是太阳能板，在这个版本大概六、七百平米，差不多相当于 1.5 个篮球场。中间银白色竖的是它的散热片，大概相当于半个网球场大小，比太阳能板小 80% 左右。再中间那一条是它的机柜。此外还应该有一个卫星平台，在效果图里省略了。</p>
-<p style="text-align: left;">所以基本上整个算力卫星可以理解为四部分，一个算力载荷，一个太阳能板，一个散热器再加上一个卫星平台。</p>
-<p style="text-align: left;">造这样一颗卫星要多少钱？我们基于 SpaceX 半年前公布的构型做了一个推演，属于情景预测，仅供大家参考。目前测算，一颗算力卫星的计算载荷大约是 500 万美元，太阳能板 700 万，散热板大约 300&mdash;400 万，再加上一个卫星平台可能稍微贵一点，2300 万美元。加起来，一颗算力卫星的 BOM 成本约 3800 万美元。</p>
-<p style="text-align: left;">然后是运力成本。在 SpaceX 提交给美国 FCC 的文件显示，一颗算力卫星的重量不超过 4 吨。因为现在 Starship 的运力成本并没有公布，所以我们先以 Falcon 9 的运力成本为参考。每公斤大约是 2000 美元。按 4 吨计算，发射成本约 800 万美元，加起来总成本约 4600 万美元。</p>
-<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/65/f0/65f0ab910a715e33799de820e70f9ff2.png?imageView2/2/w/800/format/webp" height="510" /></p>
-<p style="text-align: left;"><span style="color: #bbbfc4;">一颗太空算力卫星的成本估算｜图片来源：太空绽放</span></p>
-<p style="text-align: left;">再和地面算力中心对比。在地面部署同样一台 Vera Rubin NVL72 机柜，投入约 1100 万美元。也就是说，送上天的成本大约是地面的 4 倍。</p>
-<p style="text-align: left;">4 倍多吗？其实不算太多。这也是为什么之前 SpaceX 的股价表现不错的原因，因为大家突然发现在美国建地面算力中心的回本周期从之前的一年半、两年现在缩短为一年，甚至更短。这意味着，即便以 4 倍的资本性支出，因为运营支出可能更低，所以这个账可以理性来计算。因此，在美国地面算力中心的建设阻挠越多，大家对太空算力的期望就越高。</p>
-<p style="text-align: left;">所以回到最早的观点，太空算力对美国来讲，关键是算力，因为美国真的缺算力。对中国来讲关键是太空。</p>
-<p style="text-align: left;">上周 FCC 批准了 SpaceX 部署 100 万颗算力卫星。每一颗 4 吨，100 万颗是 400 万吨。计划多久能把那么多卫星打上去呢？差不多五年时间。</p>
-<p style="text-align: left;">再看一组数据。2025 年，SpaceX 一家公司的入轨重量大概是 2500 到 3000 吨，占美国总量的 80%-90%；而中国约为 500 吨。</p>
-<p style="text-align: left;">两者相差约 5 倍，看起来很大，其实也不算太大。但如果马斯克要在五年内发射 400 万吨，也就是每年 80 万吨。从 3000 吨到 80 万吨，差两到三个数量级。意味着，如果有一天中美之间的入轨能力差距不再是 5 倍，而是几千吨和一百万吨的区别，那就完全不可同日而语了。</p>
-<p style="text-align: left;"><span style="font-weight: bold;">在这样的竞争态势下面，要知道太空是有限物理空间，别人占了，你就没有了。所以从太空竞争上来讲，太空算力对中国来讲，核心关键词是太空。</span></p>
-<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/31/b1/31b1b4ce2a16a08a40982daaeda6a31c.png?imageView2/2/w/800/format/webp" height="426" /></p>
-<p style="text-align: left;"><span style="color: #bbbfc4;">太空算力，对美国关键词是「算力」，对中国关键词是「太空」｜图片来源：太空绽放</span></p>
-<h1 style="text-align: center;">&nbsp;</h1>
-<h1 style="text-align: center;"><span style="font-weight: bold; font-style: italic; color: #9ebbfe;">02</span></h1>
-<p style="text-align: center;"><span style="font-weight: bold;">太空算力会如何改变探索宇宙的方式</span></p>
-<p style="text-align: center;">&nbsp;</p>
-<p style="text-align: left;">如果太空算力这件事势在必行，它会怎样系统性地改变人类看待宇宙、探索宇宙的方式呢？</p>
-<p style="text-align: left;">首先，我们想象一下，未来会形成 <span style="font-weight: bold;">地球、近地轨道、月球三层工业基地。</span></p>
-<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/fb/5b/fb5bfdf7e7aaa61980ec78ce6941f68d.png?imageView2/2/w/800/format/webp" height="486" /></p>
-<p style="text-align: left;"><span style="color: #bbbfc4;">地球、近地轨道、月球三层工业基地｜图片来源：太空绽放</span></p>
-<p style="text-align: left;">我们所有的工业都在地球表面。如果接下来 5-10 年，每年有几十万吨、上百万吨的近地轨道入轨能力，我们不仅能够把算力打上去，还可以把很多的工厂都打上去。在离人类居住 500 到 1000 公里的区间，形成第二工业基地。因为在近地轨道是低重力，有很多环境是地球表面不具备的。</p>
-<p style="text-align: left;">如果算力卫星的功率达到 GW（10^9 W）至 TW（10^12 W），最好的发射地点就会从地球切换到月球。在我们的观念里，月球只是地球的一个卫星。但事实上月球有两个非常好的特质，是地球不具备的。 <span style="font-weight: bold;">第一个，它的重力只有地球六分之一；第二，它是没有大气的。</span></p>
-<p style="text-align: left;">这两点对于人类生存来说是灾难，但是对于建工业基地而言，反而是最好的自然条件。</p>
-<p style="text-align: left;">人类要离开地球表面，必须克服两样东西：地球引力和大气层。所以只能依靠大推力火箭。而月球上这两个障碍都不存在，根本不需要火箭。可 <span style="font-weight: bold;">以想象一台发牌机：用质量 加速器 把卫星像发牌一样「发」进太空，成本只有地球上火箭发射的千分之一到百分之一。</span></p>
-<p style="text-align: left;">所以未来可能会出现这样的场景：今天我们跟同事说「下周我要去美国出差」，未来可能会说「下周我要去月球出差」。</p>
-<p style="text-align: left;">第二，如果太空算力成立，探索宇宙的方式也会被系统性地改变。我们听过「100 万人移民火星」的说法，但其实花 10 秒钟想一想，就知道这个想法不靠谱。因为人是地球的 PMF。不管哪个民族、哪个国家、哪种肤色，人类的身高基本都在 1.5 到 2 米，体重在 50 到 100 公斤。我们的骨骼、皮肤、血肉都是地球的产物：正因为地球有这样的重力环境、这样的大气，还有水，人的身体才会长成现在的样子。</p>
-<p style="text-align: left;">在宇宙里面任何一个其他地方，哪怕是月球，它的环境都跟地球是完全不一样，所以人本体这个 PMF 是无法迁移到或者很轻易地迁移到宇宙其他地方的。</p>
-<p style="text-align: left;">但是机器人是可以的。机器人既可以拥有为不同星球专门设计的身体，又可以拥有太空算力提供的智力。两者加在一起，由机器人代替人类探索宇宙，是更合理的方式。所以，多星文明不一定意味着人类亲身走出去。</p>
-<p style="text-align: left;">第三，太空算力让人类利用能源的能力大幅提高。这里引入一个概念&mdash;&mdash; <span style="font-weight: bold;">卡尔达肖夫文明指数 </span>。卡尔达肖夫是前苏联的一位科学家，他当时提出了一个非常棒的问题：我们怎么去评价一个文明的能力？是以这个文明的繁衍数量，还是以这个文明去掳掠另外一个文明的能力？</p>
-<p style="text-align: left;">他给出的答案是一个非常漂亮的指标：这个文明利用能源的能力。按照这个指标，一类文明对应约 10^16 瓦，也叫行星文明，指能够利用所在行星上的全部能源；二类文明是恒星文明；三类文明是星系文明。</p>
-<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/2b/90/2b908bd96691e471add53e20cd39db31.png?imageView2/2/w/800/format/webp" height="523" /></p>
-<p style="text-align: left;"><span style="color: #bbbfc4;">卡尔达肖夫文明指数｜图片来源：太空绽放</span></p>
-<p style="text-align: left;">目前人类处于什么位置呢？ <span style="font-weight: bold;">人类在一类文明的千分之一到万分之一之间 </span>，离卡尔达肖夫一类文明还有非常非常多的路要走。</p>
-<p style="text-align: left;">而太空算力卫星依赖的，正是大面积的太阳能板，用来吸收太阳能。所以太空算力的发展，可以让人类更快地向卡尔达肖夫一类文明迈进。</p>
-<h1 style="text-align: center;">&nbsp;</h1>
-<h1 style="text-align: center;"><span style="font-weight: bold; font-style: italic; color: #9ebbfe;">03</span></h1>
-<p style="text-align: center;"><span style="font-weight: bold;">因为相信，所以看见</span></p>
-<p style="text-align: center;">&nbsp;</p>
-<p style="text-align: left;">最后，我个人是很喜欢太空算力这个概念的。因为它一肩挑两头，左边是 AI 算力，右边是太空产业，这两个都是非常庞大的产业。</p>
-<p style="text-align: left;">原来两个没有什么交集，但是现在有了非常大的交集。而且太空算力可以系统性地改变我们探索太空的方式。未来我们看待月球、看待火星，完全可以用不同的视角来看。</p>
-<p style="text-align: left;">在这场有趣又意义重大的人类探索太空过程中，中国的创业者和企业家们应该深度参与，这也是我自己投资并孵化太空绽放的原因。</p>
-<p style="text-align: left;">在介绍太空绽放之前，先给大家补一个概念： <span style="font-weight: bold;">凯斯勒效应 </span>。凯斯勒是 NASA 的科学家，1978 年他提出了一个观点： <span style="font-weight: bold;">如果地球近地轨道的垃圾越来越多，且互相碰撞，就会导致不可逆的一个效应，导致最后人类会被困在地球上面 </span>。美国电影《地心引力》讲的就是这个事情。</p>
-<p style="text-align: left;">想象一下，随着太空算力卫星越来越多，近地轨道的太空垃圾也越来越多，数据也越来越多，如何保障整个地球近地可以被很好地监控，同时不会发生系统性风险？这就是太空绽放想做的事情。</p>
-<p style="text-align: left;">最后回到我们的主题，太空算力到底是泡沫还是下一个超级共识？我想借用 150 多年前大家看待门捷列夫元素周期表的方式来回答。当元素周期表刚出来的时候，没有人知道它对不对。因为它一半反映了事实，另一半还没有被事实证明。</p>
-<p style="text-align: left;">那为什么很多人接受它？因为它实在太美了，你内心有一个非常强烈的声音：We want to make it real！150 年以后，元素周期表已经被一格一格填满了。所以也许这才是我们看待太空算力最好的方式，因为相信，所以看见。</p>
-<p style="text-align: left;">谢谢大家！</p>
-<p style="text-align: left;"><span style="color: #bbbfc4;">*头图来源：极客公园</span></p>
-<p style="text-align: left;"><span style="color: #bbbfc4;">本文为极客公园原创文章，转载请联系极客君微信 geekparkGO</span></p>]]></description>
-</item>
-<item>
-<title><![CDATA[疑似燃料泄漏，SpaceX 星舰试飞取消；英伟达重新供应 3070 Ti，3649 元起；《沙丘 3》导演：AI 不能取代人类｜极客早知道]]></title>
-<link>http://www.geekpark.net/news/375661</link>
-<guid isPermaLink="true">http://www.geekpark.net/news/375661</guid>
-<pubDate>Mon, 21 Dec 2026 08:00:58 +0800</pubDate>
-<description><![CDATA[<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/1e/f2/1ef273fa77257064862cf45066286088.png?imageView2/2/w/800/format/webp" /></p>
-<h2>发射前约 20 分钟紧急叫停，SpaceX 星舰第 16 次试飞因发射台燃料泄漏推迟</h2>
-<p>12 月 21 日，SpaceX 星舰第 16 次试飞在距离发射约 20 分钟时被紧急取消，原因是地面推进剂加注系统出现泄漏。SpaceX 计划完成维修后再次尝试发射，新的发射窗口为北京时间 12 月 22 日凌晨 5 时至 6 时 15 分。</p>
-<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/6f/22/6f22b77447e1723e00851bdf1ba8e84d.png?imageView2/2/w/800/format/webp" /></p>
-<p>此次试飞计划在升空约 6 分半钟后回收超级重型助推器，并在约 22.5 小时后回收星舰飞船，两次回收均由发射塔上的「筷子」机械臂完成。</p>
-<p>该 SpaceX 当天在 X 平台上发文称：「我们预计很快就能完成维修，计划明天再次尝试发射。」</p>
-<p>如果成功，这将是 SpaceX 首次在同一次任务中实现两级火箭回收。此外，星舰还计划将 24 颗新一代星链 V3 卫星送入近地轨道。（来源：IT 之家）</p>
-<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/52/9c/529ce65681d7ed3ce86c28454e4e24a3.png?imageView2/2/w/800/format/webp" /></p>
-<h2>OpenAI 推出 GPT-Live-1.2 支持实时视频对话</h2>
-<p>12 月 20 日，OpenAI 正式发布 GPT-Live-1.2 语音模型，并称这是其迄今智能水平最高、声音最自然的语音模型。该模型原生支持全双工视频交互，用户与 ChatGPT 交流时可获得接近真人视频通话的体验。</p>
-<p>GPT-Live-1.2 在原有全双工音频架构基础上加入实时视频处理能力。对话过程中，模型能持续处理用户的声音，以及手机摄像头或共享屏幕传来的画面，同时自主判断何时开口，较复杂的推理任务则交给旗舰模型完成。</p>
-<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/3f/b5/3fb56e8d6e6a92d145c881140a4f02fa.jpg?imageView2/2/w/800/format/webp" /></p>
-<p>除视频理解外，GPT-Live-1.2 支持实时翻译菜单、路牌等文字，也能通过屏幕共享指导用户使用陌生 App、更改手机设置。语音交互方面，新模型提升了推理和指令遵循能力，能更准确区分用户说话声与背景噪声，接话时机更加自然。</p>
-<p>ChatGPT 此次新增 15 种可选语音，目前共提供覆盖 11 种语言的 41 种语音选项，普通话等多种语言发音更加自然。GPT-Live-1.2 已成为 ChatGPT Plus、Pro、Business 和 Enterprise 用户的默认语音模型，这些用户可在 iOS 和 Android 客户端体验实时视频及屏幕共享功能。</p>
-<p>Free 和 Go 用户则默认使用轻量版 GPT-Live-1.2 Quip；开发者也可通过 OpenAI API 调用 GPT-Live-1.2，构建具备实时视听能力的 AI 智能体。OpenAI 同时提醒，新模型仍可能遗漏快速动作、误读小字，实时视频理解能力尚有局限。（来源：ITBears）</p>
-<p>&nbsp;</p>
-<h2>英伟达董事会解释黄仁勋复职：评估过其他人选，曾征询美政府意见</h2>
-<p>12 月 20 日，英伟达董事会在致美国参议员科里&middot;布克的回信中表示，黄仁勋辞任 CEO 后，董事会评估了其他人选，最终认为由他继续领导公司最符合股东利益。</p>
-<p>回信披露，董事会代表曾于 11 月 12 日至 16 日与美国政府官员讨论英伟达在国家及经济安全中的角色；11 月 22 日，副总统万斯的国家安全顾问表示，黄仁勋复职不会构成国家安全风险，董事会当天作出复职决定。布克随后指出，回信仍未充分解释决策过程，要求英伟达进一步答复。（来源：IT 之家）</p>
-<p style="text-align: center;">&nbsp;</p>
-<h2>OpenAI 声称再解一道千禧年数学难题，证明尚待独立验证</h2>
-<p>12 月 20 日，OpenAI 公开一篇由其内部 AI 模型生成的预印本论文，声称证明了伯奇和斯温纳顿-戴尔猜想（BSD 猜想）中关于秩的部分，且适用于有理数域上的所有椭圆曲线。</p>
-<p>该猜想是克雷数学研究所设立的七大千禧年数学难题之一，悬赏金额为 100 万美元。一周前，OpenAI 还公布了一篇声称证明黎曼猜想的论文。</p>
-<p>目前，OpenAI 尚未公布相关成果的独立验证或同行评审结果，克雷数学研究所仍将该问题列为未解决状态。（来源：IT 之家）</p>
-<p>&nbsp;</p>
-<h2>Meta 智能体 Muse 共享兴趣摘要，广告定向获得新依据</h2>
-<p>12 月 20 日，meta 宣布其 AI 智能体 Muse 新增「兴趣」连接器。该连接器可将用户的兴趣和购物偏好整理成摘要，分享给 Facebook 与 Instagram，以配合精准广告投放。</p>
-<p>权限设置上，已有用户可以自行选择是否开启；新注册且已经拥有 meta 个人资料的用户，则会默认启用。开启之后，系统能够回溯使用过往对话数据；关闭时只停止新增数据共享，之前取得的信息还会继续被使用。</p>
-<p>目前，meta 并未给出这项功能的具体上线时间。同时，meta 表示在 2027 年 3 月 31 日之前，不会利用这些数据投放个性化广告。（来源：ITBears）<img src="https://imgslim.geekpark.net/uploads/image/file/b5/67/b56736158199124a8481a825b67ab13a.png?imageView2/2/w/800/format/webp" /></p>
-<h2>a16z：美国家庭 AI 付费占比年内翻倍至 6.1%，ChatGPT 占付费家庭超三分之二</h2>
-<p>12 月 20 日，据 a16z《Charts of the Break: Peering Into The Data Behind Paid Consumer AI》报告，截至 2026 年 11 月底，PNC Economics 样本数据显示，6.1% 的美国家庭正在为 AI 服务付费，较年初水平翻了一倍多。付费家庭的平均月支出已稳定在约 30 美元；若计入未付费家庭，每 100 户家庭的月均支出略低于 180 美元，约为年初的 2.5 倍。增长主要由付费家庭占比上升驱动，渗透率在 2025 年 7 月至 2026 年 3 月几乎同比翻倍，此后增速放缓至 82.5% 但仍可观，7 月起再次加速；每户付费家庭的年度支出增长率则从接近 30% 的峰值降至约 18%。</p>
-<p>报告指出，ChatGPT 占据超过三分之二的付费家庭份额，是近期增长加速的主要驱动力，其家庭渗透率在 7 月后数月内从约 2.5% 升至 4.4%。过去 12 个月，略多于一半的新增消费支出流向 ChatGPT。Claude、Gemini 和 Grok 的渗透率也较年初有所上升，其中 Claude 在 1 月至 5 月期间占据增量支出的最大份额。Grok 每个付费家庭的平均月支出是 ChatGPT 和 Gemini 的两倍多。（来源：Blockbeats）</p>
-<p>&nbsp;</p>
-<h2>马斯克回应 Grok Bot 额度限制：要么覆盖成本，要么允许使用数据训练 AI</h2>
-<p>12 月 20 日，马斯克在社交平台 X 上回应 Grok Bot 的使用额度问题，表示公司遵循的原则是，服务收入至少能够覆盖成本，或者用户允许 Grok 使用相关数据进行模型训练。</p>
-<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/b8/14/b814f5e8876d62e6378bef5171d805fa.png?imageView2/2/w/800/format/webp" /></p>
-<p>目前，Grok Bot 与 Grok、Grok Build 共享每周使用额度，用户在额度耗尽后可以额外付费购买。马斯克暂未透露具体的额度调整方案。（来源：IT 之家）</p>
-<p>&nbsp;</p>
-<h2>蔚来李斌回应智驾收费话题：本质是一种商业决策和商业取舍</h2>
-<p>12 月 20 日，在 NIO DAY 2026 媒体沟通会上，蔚来李斌回应「智驾收费」话题。他认为，这个问题本身是一种商业决策；智驾收费是否包含在车价内，是不同的商业取舍。</p>
-<p>「就像去电信运营商开户手机卡，按需使用可能是更好的方式。这种模式可以让车企的研发团队和后续维护更有保障。」</p>
-<p>李斌还表示，电池、芯片等与智能电动汽车发展趋势相关的「强势供应链」信息化程度较高，盈利表现突出；其中电池厂赚钱不少，芯片价格数倍上涨，车企还需感谢供应商供货。与此同时，部分相对传统的供应链企业承压更明显，尤其是原本更多依赖燃油车市场、转型较慢的供应商。（来源：证券时报）</p>
-<p>&nbsp;</p>
-<h2>比亚迪杨冬生：预判在 2028 年 L3 能上路</h2>
-<p>12 月 20 日，据报道在 2026 地平线技术生态大会上，比亚迪集团高级副总裁、汽车新技术研究院院长杨冬生与地平线创始人兼 CEO 余凯对话。</p>
-<p>双方谈到 L3 级自动驾驶，杨冬生表示，L3 它不光是一个技术（问题），它还有很多法规。</p>
-<p>杨冬生表示：「L3 出台你上路，车辆要有公告。我们预判是在 28 年，L3 能够上路。</p>
-<p>为什么我们这样预判？它技术成熟，那像我们也好，行业的主流的这个技术路线好，大家可能是在 27 年在技术上已经做好了准备。但为什么是 28 年呢？因为国家的法律法规。</p>
-<p>比亚迪深度参加了国内法律法规的一些制定，像工信部的关于自动驾驶产品的准入，产品的法规就要 2027 年 7 月 1 日（正式实施）。」</p>
-<p>杨冬生预判，像自动驾驶的 L3，在 28 年可能是国家层面、法律法规层面才会全套准备好。只有当车企的技术和法规配套全部准备好，才能 L3 推向市场。（来源：IT 之家）</p>
-<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/87/ec/87ec223fb00749f4db57b5830306e4f0.png?imageView2/2/w/800/format/webp" /></p>
-<h2>比亚迪方程豹钛 6 最新测试车谍照曝光，预计明年上半年推出</h2>
-<p>12 月 20 日，公众号「迪粉之家」分享了比亚迪方程豹钛 6 最新测试车谍照，新车预计明年上半年推出。</p>
-<p>从照片来看，新车延续方盒子外观设计，继续走硬派路线，搭载方正车身、贯穿式 LED 灯带、粗壮前杠，车顶还能看到激光雷达，预计支持高阶辅助驾驶。</p>
-<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/4a/c5/4ac50f3e4a318fc9ce5847deb8369215.png?imageView2/2/w/800/format/webp" /></p>
-<p>比亚迪方程豹总经理熊甜波在 2026 广州车展期间接受采访时透露，方程豹旗下钛 6 与方程 SL 两款新车计划于 2027 年上半年正式推出，「这两款车也是我们打磨了很久」。</p>
-<p>据介绍，钛 6 定位介于钛 3 与钛 7 之间，主打城市轻越野。结合此前曝光的谍照，新车采用全新前大灯样式，取消了钛 7 标志性的分体式车灯，同时尾部取消外挂式储物箱，牌照框整体上移至尾门，车顶依旧配备激光雷达。</p>
-<p>作为参考，方程豹钛 7 EV 闪充版于今年 4 月正式上市，提供 675km 后驱闪充版、755km 后驱闪充版等车型，售价 19.98 万元起。从产品定位来看，方程豹钛 6 车型的售价预计将有望进一步降低。（来源：IT 之家）</p>
-<p>&nbsp;</p>
-<h2>英伟达重新供应 RTX 3070 Ti 显卡，国内售价 3649 元起</h2>
-<p>12 月 20 日，英伟达重新面向中国大陆市场供应 RTX 3070 Ti 显卡，首批供货涉及技嘉、微星和同德三家厂商。其中，耕升推出的 RTX 3070 Ti 追风 X3 OC 已正式开售，售价 3649 元。</p>
-<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/01/a0/01a037c2fd590a2610a7686fdb34e4a3.png?imageView2/2/w/800/format/webp" /></p>
-<p>值得关注的是，这批显卡采用此前用于 RTX 3080 Ti 的库存 GPU 芯片改造而成，并未重新投产晶圆。（来源：快科技）</p>
-<p>&nbsp;</p>
-<h2>任天堂新专利曝光：用神经网络无损压缩游戏数据，有望缓解卡带成本压力</h2>
-<p>12 月 20 日，据科技媒体 TechPower Up 报道，美国专利商标局（USPTO）近日公布一份任天堂的专利申请。这份文件描述了一种神经网络无损压缩方法，为游戏中的每个文件或数据块单独训练小型专用神经网络。</p>
-<p>据介绍，该神经网络会逐个预测未来出现的字节，再由熵编码器记录预测值与实际值之间的偏差。然后解码器根据已储存的权重重建相同模型，一字不差地还原初始数据。</p>
-<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/31/01/310142f44a42ae9591937ad5a42b1c5a.png?imageView2/2/w/800/format/webp" /></p>
-<p>任天堂的这份专利并没有详细描述真实技术流程，但其核心原理在于：借助微型模型（1KB-40KB 之间）压缩游戏数据，进而将较大的数据压缩进容量较小的卡带。</p>
-<p>此前曾有传闻称，发行商每采购一张 64GB 容量的任天堂 Switch 2 游戏卡带，就要支付 17 至 20 美元（现汇率约合 114.1 至 134.3 元人民币）成本。理论上这种高效的无损压缩系统，能让任天堂和发行商在内存不断涨价的今天受益。不过截至目前，该专利仍在审查中，未来是否能落地并不明确。（来源：IT 之家）</p>
-<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/16/15/1615b26a632e89c152a096b6131ed1eb.png?imageView2/2/w/800/format/webp" /></p>
-<h2>AI 不能取代人类：《沙丘 3》导演维伦纽瓦表态电影「零 AI 制作」，强调不反对其他同行使用</h2>
-<p>12 月 21 日，电影《沙丘 3（Dune：Part Three）》导演丹尼斯 &middot; 维伦纽瓦（Denis Villeneuve）近日接受《洛杉矶时报》采访时表示，影片制作过程中没有使用 AI 技术。</p>
-<p>维伦纽瓦明确表示，虽然电影中包含大量计算机生成图像（CGI），但并未使用 AI。他同时强调，自己并不反对其他电影制作人使用 AI，也不会简单地将这项技术划分为好与坏，关键在于如何使用。</p>
-<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/14/2c/142cb23f212b4f0aca4df36d3f509c42.png?imageView2/2/w/800/format/webp" /></p>
-<p>维伦纽瓦认为，AI 应当被视为一种工具，成为人类创造力的延伸，而不是取代人类创造力。他表示，如果 AI 最终取代了人类的创作过程，就会产生问题。</p>
-<p>谈及生成式 AI 的创作方式时，维伦纽瓦指出，如果创作者只是坐在电脑前输入提示词，让 AI 自动生成内容，那么整个过程中便缺少学习、知识积累和生活经验。他认为，这种方式本质上只是对既有作品的重新拼接和重复，而非真正意义上的创造。（来源：IT 之家）</p>]]></description>
-</item>
-<item>
-<title><![CDATA[尊界刹车踏板断裂调查结果公布，江汽集团发表声明致歉；Anthropic 扩大对 Claude 安全限制措施；Kimi 首款 Flash 模型曝光]]></title>
-<link>http://www.geekpark.net/news/375659</link>
-<guid isPermaLink="true">http://www.geekpark.net/news/375659</guid>
-<pubDate>Sun, 20 Dec 2026 08:32:31 +0800</pubDate>
-<description><![CDATA[<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/d6/8d/d68d3019dab7e24da9cec06f3d307fb5.png?imageView2/2/w/800/format/webp" /></p>
-<h2>尊界 V800 刹车踏板总成支架断裂调查结果公布，江汽集团发表声明致歉</h2>
-<p>12 月 19 日消息，工业和信息化部、中央网信办、市场监管总局联合调查组 19 日通报关于尊界 V800 汽车制动踏板总成支架断裂问题调查情况。</p>
-<p>随后，江汽集团发表声明称，诚恳接受调查结论，认真抓好整改落实，立即启动召回工作。</p>
-<p>声明全文如下：</p>
-<p>声明</p>
-<p>联合调查组关于尊界 V800 汽车制动踏板总成支架断裂问题调查情况的通报已发布，我们诚恳接受调查结论，认真抓好整改落实，立即启动召回工作。</p>
-<p>我们将以更严格的要求，持续为用户提供更加安全优质的产品和服务。我们对由此给广大用户和社会各界带来的困扰深表歉意，同时对大家的关注和监督表示衷心感谢！</p>
-<p>安徽江淮汽车集团股份有限公司</p>
-<p>2026 年 12 月 19 日（来源：IT 之家）</p>
-<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/fe/22/fe2250dd4738be79cd9d0f3b0145d9d5.png?imageView2/2/w/800/format/webp" /></p>
-<h2>Anthropic 宣布进一步扩大对 Claude 安全限制措施</h2>
-<p>12 月 19 日讯 Anthropic 今日宣布进一步扩大对 Claude 安全限制措施。公司联合创始人兼负责任扩展官（RSO）Sam McCandlish 发表署名文章《扩大我们对 AI 研究的安全防护》解释了具体内容。</p>
-<p>从下一代 Opus 模型开始，Anthropic 将禁止用户利用自家模型开展有关大模型预训练的研究。在应用中，一旦某项工作触发限制，系统将自动切换至更早版本的 Claude 模型继续处理。API 开发者可以自行选择是否启用这一回退机制。</p>
-<p>本次 Anthropic 的安全限制措施在社交平台引发了广泛讨论。</p>
-<p>马斯克回复 Sam McCandlish 称，「过去，这些『安全防护措施』的影响范围实在过于宽泛，甚至给那些与 Anthropic 不存在直接竞争关系的 AI 项目或其他工作也带来了麻烦。例如，Tim Sweeney（Epic 游戏创始人、CEO）就曾因为开展数学研究而被暂停账号！未来，几乎所有涉及软件的工作都将同时涉及 AI。因此，如果这项政策管理不当，就可能对所有从事技术开发的人产生负面影响。」（来源：财联社）</p>
-<p>&nbsp;</p>
-<h2>OpenAI 联手 Etched，AI 数小时内为陌生芯片开发高效推理软件</h2>
-<p>据 cnBeta 报道，OpenAI 与 AI 芯片公司 Etched 展开合作，验证 AI 模型针对陌生芯片架构开发及优化推理软件的能力。</p>
-<p>相关实验据称显示，AI 模型能够在数小时内完成针对新硬件架构的推理软件开发及性能优化。</p>
-<p>如果相关实验得到确认，这意味着 AI Coding 的应用范围正在从通用应用软件扩展至硬件相关的底层软件开发。对于新兴 AI 芯片公司而言，软件生态建设及算子适配一直是挑战成熟 GPU 平台的重要障碍。（来源：cnBETA）</p>
-<p>&nbsp;</p>
-<h2>美国《新闻周刊》起诉 OpenAI 擅用其数万篇文章训练 ChatGPT，每篇最高索赔 15 万美元</h2>
-<p>据路透社报道，美国《新闻周刊》（Newsweek）当地时间周四在曼哈顿联邦法院对 OpenAI 提起拟议集体诉讼，指控该公司未经授权使用其新闻作品训练大语言模型。</p>
-<p>围绕 AI 模型训练使用受版权保护的内容这一问题，版权所有者已发起数十起诉讼，而本案是首起由新闻机构针对 AI 训练提起的集体诉讼。如果法院批准其集体诉讼资格，多家媒体的索赔请求有望合并审理，赔偿金额也可能随之大幅增加。</p>
-<p>针对《新闻周刊》的诉讼，OpenAI 发言人周四回应称：「我们的模型使用公开可获取的数据进行训练，符合合理使用原则。这些模型帮助数亿人改善日常生活，还为人类的创造力、科学探索和医学研究等领域带来了诸多益处。」</p>
-<p>《新闻周刊》在起诉书中称，OpenAI 抓取了该刊数万篇文章，用于训练聊天机器人 ChatGPT 背后的模型。该刊要求 OpenAI 为每篇涉案作品支付最高 15 万美元（现汇率约合 100.7 万元人民币）的赔偿金。</p>
-<p>《新闻周刊》总编辑詹妮弗 &middot; 坎宁安（Jennifer Cunningham）表示：「我们之所以提起这场诉讼，是因为我们认为，无论是我们还是同行，都应该为自己的劳动获得相应的报酬。」（来源：IT 之家）</p>
-<p>&nbsp;</p>
-<h2>马斯克：二手特斯拉价格正上涨，已停产的 Model S/X 未来或比新车还贵</h2>
-<p>当地时间 12 月 18 日，马斯克在社交平台 X 上发文称二手特斯拉价格正在快速上涨，他预测配备 AI4 硬件的 Model S 和 Model X 未来的二手售价可能会超过当初的新车售价。</p>
-<p>他举例称车况良好的初代特斯拉 Roadster 如今售价已超过当年的新车价格。Model S 和 Model X 是特斯拉旗下两款旗舰车型，5 月 10 日两款车的最后一辆车在美国弗里蒙特工厂下线，正式宣告停产，5 月 20 日特斯拉为这两款车型举办了最后一批签名版车型的交付仪式。</p>
-<p>初代 Roadster2008 年量产，2012 年 1 月停产，2023 年 5 月 31 日曾有低里程初代签名版 Roadster 拍出 21 万美元，远超当年新车售价。（来源：快科技）</p>
-<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/78/ac/78acc79bdf02cc4145bf3676a61eaa38.png?imageView2/2/w/800/format/webp" /></p>
-<h2>苹果为 Siri 智能体招兵买马，进一步探索 AI 智能体布局</h2>
-<p>12 月 20 日消息，苹果位于美国加利福尼亚州库比蒂诺的 Siri 团队本周发布一则招聘信息截图，显示苹果公司正在寻求「机器学习研究工程师：Siri 智能体建模」（Machine Learning Research Engineer, Siri Agent Modeling）。</p>
-<p>苹果在招聘介绍中表示，入职人员将参与定义 AI 模型如何理解用户请求、进行推理并完成任务，为全球数十亿用户提供服务。相关工作不仅涉及训练能够执行任务的大语言模型，还需要进一步优化模型的运行速度和效率，使其能够直接在设备本地运行。</p>
-<p>从招聘描述来看，这似乎是一项面向未来的技术研发项目，并非苹果目前已经公开推出的功能。招聘信息也没有透露具体发布时间或详细功能规划。（来源：IT 之家）</p>
-<p>&nbsp;</p>
-<h2>谷歌 DeepMind 研究员辞职：呼吁放缓 AI 研发，警告行业或酿成「AI 版切尔诺贝利事故」</h2>
-<p>DeepMind 可解释性研究团队的成员尼尔 &middot; 南达已辞去职务，希望借此唤起外界对 AI 技术日益加剧的风险的关注。</p>
-<p>南达在当地时间 12 月 18 日在《卫报》撰文称：「AI 发展得太快了。我认为，可解释性技术恐怕来不及成熟。我们迫切需要放缓 AI 的发展步伐，因此我决定将工作重心转向为全世界争取时间&hellip;&hellip; 如果我们不放慢脚步，我没有把握能在为时已晚之前察觉危险。」</p>
-<p>南达认为，要保护人类免受自己创造的 AI 的伤害，就需要加强监管，AI 开发者自身也必须承担相应的责任。</p>
-<p>不过，南达表示，自己并不属于所谓的「AI 末日论者」，他并不认为 AI 很可能会给人类带来灭顶之灾。他在文章中写道，自己认识的那些从事 AI 模型研发的人员「并非坏人」，但走捷径的做法、急于取得成功的压力以及不合理的激励机制，共同导致了 AI 发展速度过快。（来源：IT 之家）</p>
-<p>&nbsp;</p>
-<h2>索尼新专利曝光：PS6 或借云端 AI 训练主机端降噪模型 对标英伟达 DLSS 光线重建</h2>
-<p>索尼近期在美国提交了一项专利，描述了一种渲染技术：由云端 AI 训练另一个 AI，使其在游戏运行时为画面降噪。索尼和 AMD 此前的公开表态显示，这项技术与英伟达的 DLSS 光线重建（Ray Reconstruction）类似。</p>
-<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/41/79/417947d0c2621ab145e16900f657407c.jpg?imageView2/2/w/800/format/webp" /></p>
-<p>降噪是近期 DLSS 更新中最重要的改进之一。这种由 AI 驱动的降噪器，大幅提升了光线追踪密集型 PC 游戏的画质，而这类游戏正变得越来越常见。业界预计，索尼和微软都会研究如何把这项技术带到各自即将推出的、基于 AMD 硬件的新一代主机上。</p>
-<p>在降噪和光线追踪之外，索尼和微软想要追赶英伟达的领域还有很多。通过各自的技术加上 AMD 的 FSR Redstone 套件，PS6 和 Helix 将采用高质量的 AI 超分辨率、神经纹理压缩等技术。另外，任天堂的一项新专利提到，利用基于 AI 的压缩技术，在不损失画质的前提下大幅缩小游戏文件体积。</p>
-<p>新一代主机的发布日期目前仍不明确。索尼首席执行官十时裕树近日表示，公司并不急于推出 PS6。硬件价格上涨很可能是最主要的原因，但索尼和微软的新设备预计会在 2028 年底之前问世。（来源：cnBeta）</p>
-<p>&nbsp;</p>
-<h2>月之暗面首款 Flash 级模型：Kimi K3.2 Flash 曝光，保留百万上下文</h2>
-<p>12 月 19 日消息，X 平台博主 @lyraxana 爆料称，Kimi K3.2 Flash 已经部署，目前正由早期测试者进行测试。</p>
-<p>据悉，这是月之暗面推出的首款 Flash 级模型，在保留 1M 完整上下文窗口的同时，具备了视觉、视频处理及推理能力。</p>
-<p>博主此前还表示，Kimi K3.2 在内部完成了最后一个关键节点，预计于本月发布。（来源：IT 之家）</p>
-<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/61/e0/61e0b9cfe4c357321544bbfa51fc0e74.png?imageView2/2/w/800/format/webp" /></p>
-<h2>全球首例！众擎量产版人形机器人 T800 完成三周空翻特技</h2>
-<p>12 月 19 日消息，众擎机器人今日宣布，量产版人形机器人 T800 成功完成全球首例三周空翻特技。</p>
-<p>众擎机器人创始人兼 CEO 赵同阳也在朋友圈转发了这段视频，并配文称：「又一个记录哈，众擎 T800 1.73 米，75-80 公斤，原地空翻三圈！1080 度，全球无第二家。比液压强悍多了，人类是不可能做到滴，颤抖吧人类！」</p>
-<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/ed/24/ed242eda054785a151a2de13d3af4ad0.jpg?imageView2/2/w/800/format/webp" /></p>
-<p>众擎 T800 人形机器人于 2025 年 12 月发布，定价 18 万元起。</p>
-<p>众擎 T800 基于人体工程学原理与多场景作业需求，采用 1.73m 成人身高、75kg 优化自重。众擎 T800 的流线型机身采用航空级高强度镁铝合金一体压铸成型工艺，官方宣称抗冲击性能、耐候性及长期运行耐用性均达到「行业领先水平」。</p>
-<p>通过搭载全栈一体化高爆发关节模组，众擎 T800 的协同输出可实现 450N・m 峰值扭矩，以及瞬间关节 14000W 峰值功率，配合颈、腰、手等关键部位多个高自由度关节设计，赋予机器人高度拟人化的姿态。</p>
-<p>同时，众擎 T800 融合自研微型关节机电技术与 360&deg; 全向激光雷达感知系统，搭载全栈自研多维度感知灵巧手。（来源：IT 之家）</p>
-<p>&nbsp;</p>
-<h2>对 21 世纪一无所知，复古 AI 聊天机器人 ChatY2K 亮相</h2>
-<p>当地时间 2026 年 12 月 17 日，General Reasoning 公司发布了一款复古风格的 AI 聊天演示应用 ChatY2K。该应用采用一个拥有 200 亿参数的模型，据该公司介绍，其知识截止日期为 1999 年 12 月 31 日。按设计，它对 21 世纪发生的事情应该一无所知。</p>
-<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/b6/f8/b6f84d5513d24cf3d7a090fcd9032eb0.jpg?imageView2/2/w/800/format/webp" /></p>
-<p>ChatY2K 的底层模型名为 Relic-Y2K-20B-Chat，隶属于该公司全新推出的 Relic 系列。</p>
-<p>ChatY2K 演示网站也将复古风格贯彻到底。页面横幅上赫然写着「建议使用网景浏览器 4.7，以 800&times;600 分辨率浏览，效果最佳」和「请在我的留言簿上留言」。</p>
-<p>据网站介绍，该模型使用 2000 年以前的文本进行训练，演示应用也仅检索 2000 年以前的网页。</p>
-<p>网站还提醒用户，ChatY2K 的回答反映的是当时的社会观念，并不代表 General Reasoning 的立场。</p>
-<p>罗斯 &middot; 泰勒（Ross Taylor，账号 @rosstaylor90）在一系列介绍新模型的帖子中表示，未来版本的这类模型有望用于测试 AI 的科学发现和长期预测能力。</p>
-<p>之所以将知识截止日期定在 1999 年底，是因为这一时间点既足够近，能够涵盖人们熟悉的科学和计算机技术知识，又足够久远，可以开展具有实际意义的长期预测测试。（来源：IT 之家）</p>
-<p>&nbsp;</p>
-<h2>迄今最强国产旅行车！全新蔚来 ET5T 正式发布</h2>
-<p>12 月 19 日，蔚来 NIO Day 2026 在武汉举行，蔚来创始人、董事长、CEO 李斌登台介绍全新一代 ET5T，并宣布新车正式开启预订。</p>
-<p>该车型从中型升级为中大型旅行轿车，共推出长续航豪华版、高性能签名版、等高线特别版三个版本，整车购买起售价区间为 27.88 万至 31.88 万元，采用 BaaS 电池租用方案后起售价区间为 17.08 万至 21.08 万元。</p>
-<p>用户支付 5000 元预订金可享 10000 元权益，新车计划 2027 年 3 月到店、4 月上旬按预订顺序交付，升级全域 900V 高压架构，CLTC 最高续航 805 公里，配备多屏互联、激光雷达及蔚来自研智驾芯片等配置。（来源：快科技）</p>
-<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/fd/e2/fde2699b2e0c1ac23b038dc38d0ce474.png?imageView2/2/w/800/format/webp" /></p>
-<h2>微软 IIS 漏洞惹祸：美国司法部确认警报系统遭黑客入侵、国务院关停多套系统火速打补丁</h2>
-<p>12 月 20 日消息，综合路透社及福克斯新闻报道，美国司法部于当地时间周三证实，一个正在逐步淘汰的旧版紧急警报系统遭到黑客入侵，目前已经将该系统关闭。</p>
-<p>据报道，安全研究机构 Gambit Security 最先发现此次入侵事件，攻击者在使用一款名为 ARTEX 的 AI 测试工具时，意外将相关日志暴露在互联网上。这些日志显示，攻击者可能访问了包含政府雇员电话号码和短信内容的数据库。不过，美国司法部尚未证实个人数据已经泄露。</p>
-<p>除了美国司法部外，路透社在当地时间周四又发现一份美国国务院内部备忘录。文件显示，该部门「在调查一起可能与同一微软漏洞有关的安全事件期间，关闭了多个系统」。</p>
-<p>对此，美国国务院发言人 Tommy Pigott 表示，相关团队已「迅速采取行动，为系统安装安全补丁并加强防护」，但并未确认发生了实际入侵。</p>
-<p>上述事件只是近期攻击行动的一部分。据路透社报道，近期约有 80 个美国联邦机构成为黑客攻击目标，其中包括美国国家航空航天局（NASA）、美国能源部等。</p>
-<p>尽管微软已于 12 月 8 日发布修复补丁，但在系统管理员完成更新之前，黑客已经迅速对全球数千台服务器发起攻击，黑客们借助自动化工具发现目标、利用漏洞并扩大入侵范围，进一步压缩了安全人员部署补丁和排查风险的时间。（来源：IT 之家）</p>
-<p>&nbsp;</p>]]></description>
-</item>
-<item>
-<title><![CDATA[德勤数据泄漏波及 39 万名员工；追觅突发退出 CES，主办方紧急调整展位；特朗普吐槽 AI 造富：盖一辈子楼不如鼓捣破芯片 | 极客早知道]]></title>
-<link>http://www.geekpark.net/news/375656</link>
-<guid isPermaLink="true">http://www.geekpark.net/news/375656</guid>
-<pubDate>Sat, 19 Dec 2026 08:52:43 +0800</pubDate>
-<description><![CDATA[<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/c6/80/c6805b052f4efc09872e82cadd868a5e.png?imageView2/2/w/800/format/webp" /></p>
-<h1>谷歌发布 Gemini Helium 模型：比 Hydrogen 更快更省，xhigh 编程速度最快达 2 倍</h1>
-<p>12 月 19 日消息，谷歌推出<strong>Gemini Helium</strong>模型，主打高并发工作流、并行子智能体、日常复杂任务提供顶级智能水平，同时兼顾速度与效率。</p>
-<p>Gemini Helium 拥有 100 万 Tokens 的上下文窗口。与上一代 Gemini Hydrogen 相比，Helium<strong>性能更强、延迟更低、成本更优</strong>：在默认思考档位下，Helium 达到了 Hydrogen 的最高智能评分，同时输出 Tokens 消耗减少 40% 以上。</p>
-<p>Gemini Helium 主要面向高频、重复性的工作，例如修复程序漏洞和处理多步骤办公任务。Google 表示，在内部对比测试中，Helium 完成编程任务的速度最高可达现有日常模型 Gemini Hydrogen 的两倍。上述节省比例来自 Google 自身的估算，基于两款模型的内部测试结果。</p>
-<p>Google 将 Helium 定位为一款可与其更强大模型协同工作的「主力」模型。在 Google 的 AI 编程平台 Antigravity 中，较大的模型可以负责规划复杂项目，而多个 Helium 实例则可同时处理修复漏洞、审查代码等较小任务。Helium 还被设计为尽量减少对代码的不必要改动，并在指令不清晰时主动请求澄清。</p>
-<p><strong>目前 Gemini Helium 已全球推送</strong>：开发者可通过 Gemini API、Google AI Studio、Google Antigravity 调用。（消息来源：IT 之家、cnBeta）</p>
-<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/19/16/1916f142776b16a72e1ea4d23e49c539.png?imageView2/2/w/800/format/webp" /></p>
-<h1>Robinhood 开放约 3000 万美国用户通过 ChatGPT、Muse 与 Grok Bot 交易，Grok Bot 支持免确认下单</h1>
-<p>12 月 19 日消息，美国互联网券商 Robinhood 正式扩展其智能体交易（agentic trading）功能，向约 3000 万名美国客户开放通过 OpenAI 的 ChatGPT、Meta 的 Muse 以及 xAI 的 Grok Bot 插件或连接器进行金融交易。用户可在手机端或桌面端完成授权，将偏好的 AI 助手直接接入 Robinhood 的交易 MCP（Model Context Protocol）服务器。</p>
-<p>接入后，AI 智能体可协助用户调研资产、分析投资组合表现与资金支出，并直接发起股票、期权及加密货币的交易指令。据《金融时报》披露，自初期测试启动以来，已有超过 25 万名客户开通了相关账户，目前这些账户背后的智能体每天在 Robinhood 平台上产生超过 1 亿次工具调用。</p>
-<p>在订单审批机制上，不同 AI 助手的权限存在明显差异。通过 ChatGPT 和 Meta Muse 发起的交易目前仍强制要求「人工在环」，必须由用户逐笔手动确认后才能执行；而 Grok Bot 用户则可选择关闭人工审批，允许 Grok Bot 在无需本人确认的情况下全自动下单。</p>
-<p>为隔离风险，Robinhood 并未向 AI 开放用户的主投资组合权限，而是要求用户单独设立并注资一个独立的「隔离（walled-off）」智能体交易账户，将潜在亏损上限锁定在转入该专用账户的资金范围内。同时，相关风险提示也明确指出，自主 AI 交易伴随较高的资金风险，极端情况下可能损失全部本金，且高频运行的智能体可能在用户来不及实时监控或中止时就已完成市场操作。（消息来源：金融时报、Robinhood 官方）</p>
-<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/05/1d/051dfda966bbaf19a718cee55b73ebba.png?imageView2/2/w/800/format/webp" /></p>
-<h1>美国商务部将 47 家实体列入贸易黑名单，含 Megaspeed 印尼子公司及 3 家中国企业</h1>
-<p>12 月 19 日消息，美国商务部工业与安全局（BIS）在《联邦公报》（文件编号 2026-26009）发布最终规则，以国家安全和先进计算产品转移风险为由，将横跨 12 个国家与地区的 47 家实体列入出口管制「实体清单」（贸易黑名单），规则自当地时间 12 月 18 日起生效。</p>
-<p>公告显示，此次新增实体中有 43 家直指先进 AI 芯片、高性能服务器及算力资源的转运网络，其中包括新加坡云计算公司 Megaspeed 旗下的印度尼西亚子公司 Megaspeed International Indonesia，以及归属中国名下的 3 家企业：Alprotek Technology Limited（阿普洛科技有限公司）、Global Chip Limited 和 Wild Bidder Limited。</p>
-<p>美方指出，此次被列入清单的多家地区性云服务商与贸易中间商存在「重大风险」，可能已经或将要参与将美国先进计算产品转移至「令人担忧的最终用途和最终用户」，其中包括向远程最终用户提供大规模算力。被纳入实体清单后，上述企业获取受《出口管理条例》（EAR）管辖的美国技术均须申请许可，审查采取「推定拒绝」原则，部分主体并适用脚注 4 外国直接产品规则。</p>
-<p>受美方出口管制持续收紧波及，东南亚算力供应链同步出现调整。据彭博社援引知情人士称，贝恩资本旗下数据中心运营商 Bridge Data Centres 为遵守美国限制，已终止其马来西亚数据中心与美国转租商 Zenlayer 的合同，而 Zenlayer 正是今年 2 月接替 Megaspeed 入驻该设施的租户。（消息来源：路透社、美国《联邦公报》、cnBeta、彭博社）</p>
-<h1>曝英伟达提出新商业模式：每块 GPU 每小时租金先拿走约 5 美元</h1>
-<p>12 月 18 日消息，英伟达开始向云服务商<strong>提出新商业模式的定价方案及其他具体条款</strong>。按照新方案，英伟达将<strong>保留美国境外数据中心服务器的所有权</strong>，与云服务商按收入分成。</p>
-<p>据知情人士透露，英伟达希望云服务商承诺，未来数年按新模式使用英伟达最新的 Vera Rubin 200 芯片。双方如何分成，取决于云服务商向客户收多少钱，通常以 GPU 的每小时租金为准。</p>
-<p>按照英伟达的提议，每小时的租金收入由英伟达先拿走约 5 美元（IT 之家注：现汇率约合 33.6 元人民币），约 5 美元至 8 美元（现汇率约合 33.6 元至 53.7 元人民币）之间的部分归云服务商。若每小时租金高于约 8 美元（现汇率约合 53.7 元人民币），超出部分再由双方分成。</p>
-<p>部分了解方案的知情人士透露，英伟达尚未敲定新商业模式的具体条款，后续仍有调整的可能。新模式将适用于销往美国境外的 Vera Rubin 芯片，英伟达也在考虑<strong>对美国境内的部分部署项目采用同样的模式</strong>。（消息来源：IT 之家）</p>
-<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/36/98/36987685569da48f9e1c3444b333165c.png?imageView2/2/w/800/format/webp" /></p>
-<h1>德勤数据泄露事件波及近 39 万名员工</h1>
-<p>全球最大会计师事务所之一德勤近日披露，公司在一起发生于 2026 年 9 月的黑客攻击中，被窃取了近 39 万名员工的薪资数据。德勤已于周五向受影响员工发送数据泄露通知函，称公司于 9 月 21 日发现此次事件，目前被盗数据尚未被滥用，也未在网上泄露。</p>
-<p>在提交给得克萨斯州总检察长办公室的文件中，德勤表示此次泄露影响 389450 人，其中 37296 人为得克萨斯州居民。泄露的信息包括受影响员工的姓名、社会安全号码、出生日期、薪酬信息，以及金融账户和银行路由号码，或公司信用卡号码，但不包含有效期或安全码。（消息来源：cnBeta）</p>
-<h1>消息称小鹏已成立图灵芯片独立公司，拓展智驾、座舱等外供业务</h1>
-<p>12 月 18 日消息，<strong>小鹏汽车正将其自研的图灵芯片拆分，并计划引入外部融资</strong>，但小鹏现尚未大范围接触投资人。目前图灵芯片业务已有公司实体，公司名为极睿智芯。</p>
-<p>此前小鹏汽车总裁顾宏地在接受 CNBC 采访时表示，小鹏在售车型都已搭载自家图灵自研芯片；该公司还打算把这项技术对外供给汽车、机器人行业的同行。</p>
-<p>目前，小鹏的人形机器人 IRON、大众旗下的与众 09 同样搭载了图灵芯片。另有小鹏人士透露，除了大众，小鹏也一直在寻找其他的外部客户，<strong>车企、具身智能公司都是它的目标客户</strong>。（消息来源：IT 之家）</p>
-<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/b2/1b/b21b4c562cad70f8ccbe8af2335c1cfd.jpg?imageView2/2/w/800/format/webp" /></p>
-<h1>追觅突发退出 CES 2027 致主办方紧急重排展位，国内总部被曝工位空置、拖欠货款</h1>
-<p>12 月 18 日消息，据 The Verge 报道，曾高调宣称将租用 CES 史上最大规模展位的追觅（Dreame），近日突然宣布调整参展计划并确认退出 2027 年国际消费电子展（CES 2027）。值得注意的是，就在上周，追觅仍在对外宣传此次参展事宜。</p>
-<p>追觅原计划在拉斯维加斯会议中心中央展厅（Central Hall）占据一处大型展位。由于其临展前突然退出，主办方美国消费技术协会（CTA）不得不紧急重新调整展厅布局，以填补大面积空缺、避免核心展区出现明显空置；据称多家参展企业的中央展厅展位编号已发生变化，部分企业被要求临时更换展位位置。</p>
-<p>对此，追觅公关团队成员 Iris Liu 向 The Verge 发表声明回应称，此次变动是「根据公司年度产品及市场营销计划」作出的参展安排调整，未来仍将继续深耕全球市场，通过产品创新、本地化运营与用户服务推动国际业务发展。</p>
-<p>不过，追觅近期的经营与资金状况正引发外界密集关注。（消息来源：The Verge、界面新闻、IT 之家）</p>
-<h1>米哈游「无用」AI 大模型官网 完成备案，曾称三年最多投入 1000 亿元</h1>
-<p>12 月 18 日消息，工信部 ICP 备案系统公示显示，上海米哈游喧哗尘世科技有限公司旗下域名已于 12 月 16 日通过审核，指向米哈游自研 AI 大模型「无用」的官方网站。此前，「无用」大模型已于今年 5 月完成生成式人工智能服务备案，下半年米哈游亦围绕该名称密集提交了「米哈游无用模型」「HoYoWuyong」「HoYoUseless」等多项商标申请，合规与品牌筹备工作已推进近半年。</p>
-<p>米哈游在 AI 赛道投入力度颇大。今年 5 月，米哈游联合创始人、总裁刘伟曾表示，未来三年公司计划在 AI 领域最多投入 1000 亿元，「就算最终没做出来也认了，就当放一场大烟花」；9 月，刘伟进一步提出目标，希望米哈游在 2 至 3 年内进入国产大模型第一梯队。（消息来源：IT 之家）</p>
-<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/65/69/6569c324290659d8a922f85aabfe77ad.png?imageView2/2/w/800/format/webp" /></p>
-<h1>可以同时听、说、看！OpenAI GPT-Live-1.2 语音模型上线</h1>
-<p>12 月 19 日凌晨消息，OpenAI 正式推出 GPT-Live-1.2，这是 OpenAI<strong>迄今最智能、声音最自然</strong>的语音模型，原生支持全双工视频。</p>
-<p>借助 GPT‑Live‑1.2，ChatGPT 可以同时听、说、看，与用户一来一往地自然交流，延续在早期 GPT‑Live 模型上熟悉的对话体验。实时视频特别适合提供分步指导、根据画面给出反馈，以及翻译书面文字。例如，<strong>你可以把摄像头对准正在组装的家具，每一步都能获得实时提示；也可以在出国旅行时翻译路牌上的文字</strong>。</p>
-<p>ChatGPT 能看到什么，始终由用户掌控。只有当开启实时视频、就身边的事物提问时，摄像头才会启用。</p>
-<p>用户还可以与 ChatGPT 共享手机屏幕，和它一起讨论屏幕上显示的内容，比如如何填写眼前的保险表格，或如何上手一款新应用。</p>
-<p>GPT‑Live‑1.2 在 ChatGPT 中新增了 15 种可选语音，英语（英国、印度、澳大利亚、爱尔兰）、埃及阿拉伯语、普通话、西班牙语（西班牙）和土耳其语的口音也更加自然。</p>
-<p>GPT‑Live‑1.2 现已成为<strong>Plus、Pro、Business 和 Enterprise 用户在 ChatGPT 和 Codex 中的默认语音模型</strong>。用户与 dot 的语音通话也由同一模型提供支持，有权使用 GPT‑Live‑1.2 的用户可以在 iOS 和 Android 版 ChatGPT 应用中使用实时视频和屏幕共享功能。（消息来源：IT 之家）</p>
-<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/d9/ff/d9ffb28c7fd3341771bf3f3e69c7a24d.png?imageView2/2/w/800/format/webp" /></p>
-<h1>新一代梅赛德斯-奔驰 S 级上市：Momenta R7 世界模型，101.60 万元起</h1>
-<p>12 月 18 日消息，新一代梅赛德斯 - 奔驰 S 级轿车正式上市，共推出新一代 S 400 L 鎏金版与新一代 S 450 L 4MATIC 星铂版两款车型，厂商建议零售价分别为<strong>101.60 万元</strong>和<strong>120.50 万元</strong>。</p>
-<p>座舱方面，新车标配由 14.4 英寸中央触控屏与 12.3 英寸前排乘客显示屏组成的超级屏，基于 MB.OS 架构打通智能座舱、辅助驾驶与车辆功能域，并支持 OTA 升级。依托豆包 AI 大模型，奔驰虚拟助手升级为专属 AI 管家。</p>
-<p>智能驾驶辅助方面，新车标配城区 + 高速领航辅助，<strong>交付即搭载 Momenta R7 世界模型</strong>，配备 254 TOPS 英伟达 Orin-X 芯片、10 颗摄像头、5 个雷达、12 个超声波传感器。支持车位到车位全链路辅助、全速域 0-130km/h 人机共驾。</p>
-<p>动力方面，新车搭载 M 256 Evo 3.0 升直列六缸发动机、ISG 智能电机及 48 伏轻混系统，匹配 9 速自动变速箱。ISG 智能电机可提供最高 17 千瓦额外功率及 205 牛・米额外扭矩。两款车型动力参数不同：鎏金版最大功率 230 千瓦，峰值扭矩 450 牛・米；星铂版最大功率 280 千瓦、峰值扭矩 560 牛・米，百公里加速 5.3 秒。电动辅助增压器功率提升 50% 至 7.5 千瓦。（消息来源：IT 之家）</p>
-<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/64/c2/64c291a9c14a8c24cfe9dc772e22a6de.png?imageView2/2/w/800/format/webp" /></p>
-<h1>OPPO A7 Ultra 官宣 12 月 24 日发布：内置 12000mAh 超大电池，万米高空跌落无损获吉尼斯世界纪录认证</h1>
-<p>12 月 18 日消息，OPPO 正式宣布推出 A 系列首款 Ultra 机型&mdash;&mdash;OPPO A7 Ultra，定档 12 月 24 日发布，号称「全新耐用传奇」。根据官方预热，新机将核心聚焦于「万次超耐摔、万米也抗摔、万级大电池」三大卖点。</p>
-<p>在极限抗摔表现上，OPPO A7 Ultra 在特定条件下完成了 29820.58 米高空跌落无损测试，相关挑战已正式获得吉尼斯世界纪录认证。</p>
-<p>续航方面，新机内置 12000mAh 单电芯超大电池（额定容量为 11640mAh），成为 OPPO 迄今电池容量最大的智能手机，相比今年 8 月发布、内置 10000mAh 冰川电池的 OPPO A7 Pro Max 容量再度提升 20%。据数码博主「数码闲聊站」爆料，该机还将搭载 OPPO 自研冰川电池聚能芯片，可做到几乎不锁容，日常使用能够实现两天一充，并在低温环境下保持稳定续航表现。</p>
-<p>目前，OPPO A7 Ultra 已开启预约，用户可支付 1 元锁定 2 年电池保，首销期购机还可享受多项官方权益。（消息来源：快科技）</p>
-<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/2f/c5/2fc5739ff6e54fc2a622b0d3474b148d.png?imageView2/2/w/800/format/webp" /></p>
-<h1>Anthropic 市值真冲破 2 万亿美元大关，特朗普此前吐槽：盖一辈子楼不如鼓捣一块破芯片来钱快</h1>
-<p>12 月 19 日消息，美东时间周五收盘，AI 公司 Anthropic 股价单日大涨 12.78%，报收 155.07 美元创下新高，完成连续六个交易日上涨。公司总市值随之达到 2.03 万亿美元，上市仅一个月便首次跨过 2 万亿美元门槛，超越 Meta、博通与台积电跻身全球市值第七大上市公司（紧随 SpaceX 之后），并将于下周一正式加入纳斯达克 100 指数。</p>
-<p>巧合的是，就在不久前（12 月 14 日）于佛罗里达州海湖庄园举行的 G20 晚宴上，美国总统特朗普刚刚当着 Anthropic CEO 达里奥&middot;阿莫迪，以及马斯克、谢尔盖&middot;布林、萨姆&middot;奥尔特曼等硅谷科技大佬的面，狠狠调侃了一番 AI 行业的造富速度。</p>
-<p>特朗普当时把自己的房地产老本行拿来和 Anthropic 对比，感叹这家「五年前创立的小公司，如今值两万亿美元，我从没见过这么疯狂的事」。他吐槽自己辛辛苦苦干了一辈子，不停地盖楼，还得应付工会、黑帮并和政客周旋拿规划许可，拼死拼活到头来就挣了几个钱。</p>
-<p>「而这些人鼓捣出一块破芯片，身家就有几十亿美元了，我一直想不明白，可现实就是这样」。特朗普还顺带打趣称，看到阿莫迪当选《时代》杂志 2026 年度人物后，自己对他感到「非常愤怒」。（消息来源：CNBC、南华早报、IT 之家）</p>]]></description>
 </item>
 </channel>
 </rss>
