@@ -6,8 +6,66 @@
 <atom:link href="https://dafei-python.github.io/sspai-weekly/geekpark.xml" rel="self" type="application/rss+xml"/>
 <description>极客公园（全文，图片为 800px webp 缩略图）</description>
 <language>zh-CN</language>
-<lastBuildDate>Mon, 28 Dec 2026 18:43:24 +0800</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 00:34:27 +0800</lastBuildDate>
 <ttl>60</ttl>
+<item>
+<title><![CDATA[把用户当贼防的 Claude，开始偷偷对你的电脑「搜身」]]></title>
+<link>http://www.geekpark.net/news/376057</link>
+<guid isPermaLink="true">http://www.geekpark.net/news/376057</guid>
+<pubDate>Tue, 29 Dec 2026 00:34:27 +0800</pubDate>
+<description><![CDATA[<p>虽然经过最近一系列闹剧，大家对「A 畜」Anthropic 的下限已经有了心理准备，但如果 Claude 本身就是那个间谍软件呢？</p>
+<p>近日，一位国内开发者订了五个月的 Claude Ultra 会员，12 月 16 日晚改代码时账户突然被冻结，申诉无门；次日重开 Pro 账号只活了三天又被封，走谷歌申请退款也被拒。</p>
+<p>这名开发者干脆把 Claude Desktop 客户端拆开逆向，写出开源反检测框架 LiteLoaderCC，顺带在 GitHub 上把桌面端、命令行和安卓端的三端风控机制完整摊开。</p>
+<p>12 月 27 日中午，博主将这份技术拆解整理发上 X 平台，单帖浏览量很快冲过 150 万。</p>
+<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/3c/9a/3c9a437127a5a805641b353fd43def02.png?imageView2/2/w/800/format/webp" /></p>
+<p>逆向曝光帖浏览量迅速突破 150 万｜图片来源：X</p>
+<p>真正引爆众怒的，是安装包里翻出来的一个隐藏设备检查模块，内部代号<strong>「umber-finch」</strong>。</p>
+<p>这个模块平时处于加密休眠状态，像块石头一样躺在本地目录里；一旦用户登录并命中远程开关，服务器就会悄悄下发临时密钥将它解锁，背着机主把电脑从硬件公钥到开放端口摸个底朝天。</p>
+<p>北京时间 12 月 28 日凌晨 3 点 55 分，Claude Code 团队成员 Addy Osmani 在原帖下认领，称这只是针对部分桌面账号抓「账号农场」和转卖的测试，「没读聊天内容，目前已关闭」。整段回应没有半句道歉。</p>
+<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/62/b8/62b8e947a317214c2a64dfc7deb524b7.png?imageView2/2/w/800/format/webp" /></p>
+<p>官方员工凌晨出面认领并称已关停测试｜图片来源：X</p>
+<p>但这个回复并没有平息用户的怒火。今天上午 9 点 37 分，「野生变量」追查发现 Mac 版同样内置了哈希值一模一样的加密模块，质疑无需更新就能远程重开；仅隔 37 分钟，Anthropic 就在后台紧急编译了 20.3155.2 新版。</p>
+<p>今天下午 1 点 41 分，我自己之前测试 Opus 5.6 的 Claude Max 的 Mac 客户端在后台完成静默更新。拆开主程序包核对，那个加密载荷与整套调用代码已经被连根抹掉，官方全程没有发半个字的更新说明。</p>
+<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/7b/8f/7b8fb877c44d2939512a955f0c70fb14.png?imageView2/2/w/800/format/webp" /></p>
+<p>本机 13:41 静默更新后，加密载荷已被抹除｜图片来源：作者截图</p>
+<p>为抓号商就往付费用户的电脑里预埋暗桩，被抓现行后先零道歉回一句「没看聊天记录，已经关了」，再悄悄发热修抹掉痕迹。拿着「反滥用」当尚方宝剑，把所有交着月费的用户默认当成嫌疑人来「搜身」，比误封账号更让人脊背发凉。</p>
+<p><strong>背着用户做「安检」</strong></p>
+<p>据 LiteLoaderCC 公开的可复核载荷，热修前的客户端安装资源里打包了一个约 255 KB 的 umber-finch.bin 文件，内含 4 个互斥的 AES-256-GCM 加密槽位，本地无密钥，常规杀毒软件与静态审计根本看不穿。</p>
+<p>第一方账号登录约 30 秒后，若命中远程开关，服务端会下发点名册和 670 字节的临时凭证。客户端取前 32 字节当密钥，解开第 1 号槽位里约 61 KB 的 WebAssembly 程序执行，再用公钥锁成 8291 字节密文回传。</p>
+<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/b7/96/b79636c090f3cfb97a9da6f7c72393a5.png?imageView2/2/w/800/format/webp" /></p>
+<p>服务端临时发钥匙，本地解锁执行后加密回传｜图片来源：GitHub</p>
+<p>这套双层盲盒直接堵死了外部监督：用户抓包只能看到密文，且截获的密钥仅解开了 4 个槽位中的一个，其余 3 个槽位藏着什么代码，至今无从查验。</p>
+<p>更危险的是，同一把密钥也能解开旧版载荷，服务端握着跨版本唤醒的主动权；而代码启动前会专门跳过受 HIPAA 监管或配了自管密钥的大企业客户，专挑个人订户与普通团队下手，设置里也没有关闭开关。</p>
+<p>在 Windows 离线测试环境里运行已解开的程序，组件共向系统发起 153 次原生查询，生成含 136 个字段的报告。逆向团队也注明这是组件的完整查询能力，单次线上实抓外层点名了 26 项并回传内层密文；热修前的 Mac 版则额外调用了苹果 DeviceCheck 与 App Attest 硬件证明接口。</p>
+<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/ba/60/ba603a51d23a0331463ca8417733ad36.png?imageView2/2/w/800/format/webp" /></p>
+<p>离线测试还原的外层采集与内层原生查询范围｜图片来源：GitHub</p>
+<p>这份清单远超单纯的软件服务商识别设备型号的边界。硬件层除处理器与显卡外，还会提取主板 BIOS、Windows 机器标识 MachineGuid 乃至安全芯片的 TPM 公钥，给主机拓下一套即使重装系统都洗不掉的「身份识别码」。</p>
+<p>网络层同样粗暴：程序会扫描本机所有监听的 TCP 端口，规则写死只要占着 7890 端口就贴上「clash」标签，不管跑的是不是本地开发服务。</p>
+<p>同时它还会枚举进程动态链接库，比对 Frida、Sandboxie 等调试沙箱工具，并统计主窗口 5 秒内的键鼠动作次数来判断屏幕前是不是真人（未记录按键字符与坐标）。</p>
+<p>在这些问题中，最让用户坐不住的是安防与内网刺探：BitLocker 加密、Defender 防护状态、本机与管理员账户名、SSH 与远程桌面，乃至电脑是否加入公司 Windows 域控或 Azure AD 全在列表里。</p>
+<p>如今，大量开发者在公司办公电脑上登个人付费 Claude 写代码。一个 AI 软件无弹窗、无明示清单就在后台盘点企业域控与开放端口，遮掉商标让安全团队盲审，和内网木马的前期侦察几乎没有分别。</p>
+<p>Anthropic 为了防止其他用户用 AI 抓到这些细节，还在外层脚本 wrapper.js 里塞了一段英文声明，宣称撰写相关分析等同于编写「欺诈规避指南」，解密代码属于撞库所用的「防御规避」。</p>
+<p>自己塞暗桩不叫越界，用户查自家硬盘反倒被扣上黑产帽子；况且这段话堆满了触发护栏的敏感词，开发者若顺手把代码丢给 Claude 审查，大概率还会被当场拒答。</p>
+<p><strong>越界的私设公堂</strong></p>
+<p>Claude 团队那条傲慢的回应很快冲过 150 万浏览，英文评论区一边倒翻车。</p>
+<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/84/23/8423afc51f63f102c521d7cac2588f5b.png?imageView2/2/w/800/format/webp" /></p>
+<p>「就像为抓骗子未经授权给手机装了窃听器，但现在停了。」｜图片来源：X</p>
+<p>风波随后登顶硅谷社区 Hacker News，热帖直接打出「Anthropic 工程师确认在 Claude 桌面版植入木马」的标题，涌入超 800 分和两百多条长评。</p>
+<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/75/66/756637edc60997dc5e48f81b262b6a30.png?imageView2/2/w/800/format/webp" /></p>
+<p>讨论帖冲上热榜第一，直指木马行为｜图片来源：Hacker News</p>
+<p>虽然也不乏辩护者称这只是类似游戏反作弊的「设备指纹」，但反驳者指出：游戏反作弊安装时明牌告知且多在娱乐机；Claude 桌面端却靠静默更新铺进程序员生产机，与核心源码、密码管理器同处一个用户空间。</p>
+<p>有开发者把采集清单匿名替换成「某桌面 AI 软件」喂给 Opus 5.6 评估，连它自家旗舰模型都判定，未经专项明示同意读取这类终端数据，在欧盟 GDPR 等法规下存在实质越界风险。</p>
+<p>直到今天下午悄悄推送更新删掉文件之后，官方仍未回答三个基本问题：多少正常付费账号被卷入测试、已上传的机器指纹是否销毁，以及谁给了它「被抓包后再说下次提前讲」的特权。</p>
+<p>回看近一个月，这种做派早有征兆：6 月启用未告知的「不可见护栏」，12 月中旬封号潮误伤大批付费程序员；上周 Opus 5.6 上线，既拦截预训练提问、半词截断基础序列打包讨论，又取消结构化输出格式兜底却让废单照常扣费。</p>
+<p>这种把自身置于「执法者」位置的傲慢甚至溢出了产品边界：本月新版 Claude「宪法」因只写「不得杀害很大一部分人类」遭学者质疑时，一名 Anthropic 工程师竟在社交平台上公开辩称「某些情况下应允许 Claude 杀人，就像允许军队和警察持枪」，引发众怒后才删帖称仅代表个人。</p>
+<p>Hacker News 一条高热评论是：一旦一家公司发自内心地说服自己「我们是守护安全的正义一方」，它就会觉得自己做的任何事都是为了更大的善，哪怕绕过用户授权塞一段加密代码进来，也理直气壮地要你「相信我们，我们是好人」。</p>
+<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/d5/1e/d51e7af4a59239031163d9c960e01564.png?imageView2/2/w/800/format/webp" /></p>
+<p>「自诩好人即可越界」的危险心态｜图片来源：Hacker News</p>
+<p>这种「以安全之名的道德特权」最缺制衡。合规企业大客户是座上宾，普通付费开发者却被当成潜在的蒸馏者或号商：要求用户的硬件底牌与端口对它单向透明，自己的封号判据与热修动作却保持彻底黑箱。</p>
+<p>反黑产的底线是在自家服务器上查异常，而不是撬开付费用户的家门翻抽屉；况且桌面 AI 握着高权限与自动更新通道，「云端发钥匙、本地静默跑未知二进制」本身就是极危险的供应链暗门。</p>
+<p>一个天天处理核心代码的生产力工具，靠暗桩摸用户内网、被抓包后零道歉再偷偷抹掉痕迹，这种行为已经触及到互联网服务安全最核心的底线。</p>
+<p>这早已与某代模型的口碑无关，而是在彻底摧毁用户继续把它留在电脑上、留在自己工作流里的最后一点信任。</p>]]></description>
+</item>
 <item>
 <title><![CDATA[自变量，要给造机器人的同行卖「大脑」了]]></title>
 <link>http://www.geekpark.net/news/376052</link>
@@ -2989,101 +3047,6 @@
 <p style="text-align: left;"><span style="font-weight: bold; color: #9ebbfe;">王淮： </span><span style="font-weight: bold;">而且我也跟万亿美元公司的老板聊过，他们在关键时刻还是蛮感性的，没有哪个纯理性的创业者能把事情做得很大。</span></p>
 <p style="text-align: left;">现实社会里有太多不确定的「量子态」。我跟你聊天的时候，只有在那一刻才知道你下一句会说出什么。有时候我对你了解得很多，但知人知面不知心。喝酒有时能让人的本色显露出来，但只有真到难处的时候，你才知道他在那一刻「量子态坍缩」，选择了 A 还是 B。在那之前，你只能通过很多事情，加深对这件事概率的理解，再基于此做出自己的选择。</p>
 <p style="text-align: left;">最终的选择是非常难的，充满不确定性，每个创业者最后靠的都是感觉。</p>
-<p style="text-align: left;"><span style="color: #bbbfc4;">*头图来源：极客公园</span></p>
-<p style="text-align: left;"><span style="color: #bbbfc4;">本文为极客公园原创文章，转载请联系极客君微信 geekparkGO</span></p>]]></description>
-</item>
-<item>
-<title><![CDATA[一家 20 亿体量的服务公司，如何转型 AI native]]></title>
-<link>http://www.geekpark.net/news/375702</link>
-<guid isPermaLink="true">http://www.geekpark.net/news/375702</guid>
-<pubDate>Mon, 21 Dec 2026 13:52:59 +0800</pubDate>
-<description><![CDATA[<p style="text-align: left;"><span style="font-weight: bold; color: #9ebbfe;">作者｜汤一涛</span></p>
-<p style="text-align: left;"><span style="font-weight: bold; color: #9ebbfe;">编辑｜靖宇</span></p>
-<p style="text-align: left;">&nbsp;</p>
-<p style="text-align: left;">如果你在 Kickstarter 上见过那些动辄筹到上千万美元的中国硬件众筹项目，它们背后很可能都有出海一叮（Global OneClick，GOC）的身影。</p>
-<p style="text-align: left;">这家 2018 年成立的公司，为 eufyMake、Bambu lab、Oladance、Plaud、Lymow 等硬件品牌做众筹首发、代运营和海外广告投放，年业务体量已经超过 20 亿元。</p>
-<p style="text-align: left;">但服务公司在 AI 时代有一个躲不开的问题： <span style="font-weight: bold;">当执行越来越自动化，客户为什么还需要你 </span>？</p>
-<p style="text-align: left;">这份焦虑推着出海一叮开始转型。今年，公司约 20% 的净收入来自 AI 技术服务， 业务体量新增约 10 亿元，同时只扩招了 50 人，总人数不到 300。转型路上他们也踩了不少坑：投入大量研发和 token 的 AI 客服系统最后被砍掉，强推全员考试转型 AI native 也适得其反。</p>
-<p style="text-align: left;">最后他们发现，最会做 AI 工具的人，往往是一线的业务同学。</p>
-<p style="text-align: left;"><span style="font-weight: bold;">以下是易宛尧在极客公园创新大会 2027 的演讲实录，经极客公园整理：</span></p>
-<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/53/5a/535a3ced501028ba65943c3c353f1299.png?imageView2/2/w/800/format/webp" height="720" /></p>
-<p style="text-align: left;"><span style="color: #bbbfc4;">易宛尧分享一家服务公司商业在 AI 时代转型｜图片来源：极客公园</span></p>
-<h1 style="text-align: center;">&nbsp;</h1>
-<h1 style="text-align: center;"><span style="font-weight: bold; font-style: italic; color: #9ebbfe;">01</span></h1>
-<p style="text-align: center;"><span style="font-weight: bold;">客户的 Agent，</span></p>
-<p style="text-align: center;"><span style="font-weight: bold;">开始给服务公司挑错</span></p>
-<p style="text-align: center;">&nbsp;</p>
-<p style="text-align: left;">大家好！我是易宛尧，非常感谢极客公园的邀请。去年我们还是一家服务公司，产品刚要出来；今年，AI 软件和技术服务业务有了突破性的增长，海外客户已经超过国内客户数量，AI 软件和技术服务营收也占了净收入 20%左右。</p>
-<p style="text-align: left;">所以今天我来分享一下： <span style="font-weight: bold;">一家服务公司，为什么向 AI 方向上的转型，中间走了哪些弯路，以及有什么思考，希望对大家有所帮助。</span></p>
-<p style="text-align: left;">先简单介绍一下我自己和公司。我 14 年前在美国的车库里开始卖货，跟安克（Anker）一起卖过空明灯，最早在 eBay 和亚马逊上卖。后来我到北京，在一家 AI 公司「出门问问」负责海外整体营销。</p>
-<p style="text-align: left;">所以在我的背景里，从 0 到 1、从 1 到 10、从 10 到 30、50，都亲自做过。当时我们看到的机会是：中国出海的底层红利，在于硬件和供应链上的创新。所以我们当时的判断叫做： <span style="font-weight: bold;">带电就有变化，有变化就有创新，有创新才有机会。</span></p>
-<p style="text-align: left;">于是我们团队从北京来到深圳，做了这家公司：Global OneClick（出海一叮），简称 GOC。我们的切入点是把以前的服务能力开源，服务包括众筹、代运营和广告。</p>
-<p style="text-align: left;">众筹方面，我们目前算行业最头部的一家，做了 90 多个百万美元级项目、6 个千万美元级项目，包括最大的 eufyMake，筹了 4600 万美元；楼下展区我还看到了我们众筹客户清闲，筹了 1000 多万美元；还有刚刚结束的黑格，筹了 1800 万美元。</p>
-<p style="text-align: left;">代运营方面，我们做过 Oladance、Lymow、HoverAir 等品牌，平均月销售额在 200 万美元左右。广告方面，我们做的客户比较大，比如 OPPO、小米。从广告业务里，我们开始做一些 AI 软件技术服务，目前集中在数据增强和流量归因上。现在客户画像也从过去的 3C 硬件变成了吉利，以及海外的阿迪达斯、彪马，因为他们的流量更大，更有数据归因的需求。</p>
-<p style="text-align: left;">整个公司今年出现了一些阶段性的变化：20% 的净收入来自 AI 技术服务。整个公司目前大约是 20 亿元的体量，今年增长了 10 亿。比较可喜的是，人效也在增长。以前多做 10 亿，可能要扩招 100 人，今年只扩了 50 人。 <span style="font-weight: bold;">在我们的理解里，AI 提效 的价值一个是效果，一个是效率。效果的核心是公司能不能通过 AI 赚到钱；效率，是能不能把同学们的时间更多地释放出来，让他们早点下班。</span></p>
-<p style="text-align: left;">这一切来自我们深深的焦虑。四年前，ChatGPT 出来之后，我们发现出海行业越来越自动化了。比如以前要写一段文案，以前我们可能要找 native speaker（母语者），但现在的 ChatGPT 已经超过了 95% 的母语者。无论是数据清洗还是报告生成，AI 都完成得非常溜。</p>
-<p style="text-align: left;">今天我们内部甚至能做到广告自动上线、自动检查，以及用自然语言筛选网红。 <span style="font-weight: bold;">整个执行方式变了，我们作为服务公司，交互方式也一定会变，不然客户还要我们干什么？客户完全可以自己干了。</span></p>
-<p style="text-align: left;">我经常在内部讲一个鬼故事：我们跟客户合作，客户拉了一个飞书群，我们把广告计划发到群里，这时客户的 Agent 回复说：「你的广告计划可能没有考虑到 1、2、3，你们投的广告下面还有 4122 条留言没有回复，请全部先回复。」这是很可怕的事情。更可怕的是，那个 Agent 还不是我们做的。</p>
-<p style="text-align: left;">基于这样的焦虑，我们在 4年前开始投资硅谷的 AI 公司，比如 Mobagel。大家用 Ticketmaster 订 NBA 球票，背后就有这家公司的算法技术。 <span style="font-weight: bold;">当执行越来越不值钱的时候，服务公司需要重新回答：如何持续交付商业结果和价值。在用 AI 做交付的前提下，我们要想清楚服务怎么交付。</span></p>
-<p style="text-align: left;"><span style="font-weight: bold;">在服务模式下，我们把自己比作一家律师事务所，把能力分成四层，分别是执行、经验、策略和经营。</span></p>
-<p style="text-align: left;">执行，是上一条广告、上一条产品链接。经验，是我做过割草机器人、做过耳机，知道耳机的演进方向、续航和蓝牙功能是怎么迭代的。策略，是判断应不应该上众筹、冷启动是上众筹还是上独立站、线下应该怎么做。最后是经营。我们为什么会做投资？因为我们会像律师一样考虑：如果给一家公司两三千万投资，它能不能做起来；做起来之后，我能否像律师打赢官司一样参与分润。</p>
-<p style="text-align: left;">这就是我们五年前投资 Oladance 的原因，它后来被字节跳动收购。刚才提到的 Lymow，还有 Velotric 和 AWOL（Valerion 为 AWOL 子品牌），我们都有投资。我们目前投了 6 家公司，其中 5 家销售额基本在 5 亿到 10 亿人民币之间。</p>
-<p style="text-align: left;">AI 的竞争，在我们看来是高维打低维，你也可以理解为高智能打低智能。什么意思？我很喜欢看科幻片，未来是 L3 打 L1，你开着宇宙飞船，打拿着枪的土著。如果我只做一个自动上线的机器人，或者只做客服、回答某一个细分板块的问题，远不如从预算分配规划、策略建议、流量分配、网红自动查询，一路做到客服有价值。因为只做低维，很容易被做全域的高维产品吞掉。所以在我们看来，未来应该是市场运营的 AI 自动化和战略决策的高质量化相结合。</p>
-<h1 style="text-align: center;">&nbsp;</h1>
-<h1 style="text-align: center;"><span style="font-weight: bold; font-style: italic; color: #9ebbfe;">02</span></h1>
-<p style="text-align: center;"><span style="font-weight: bold;">踩过的坑：</span></p>
-<p style="text-align: center;"><span style="font-weight: bold;">AI 给的「完美答案」，也是一种幻觉</span></p>
-<p style="text-align: center;">&nbsp;</p>
-<p style="text-align: left;">我们做了特别多错的东西。</p>
-<p style="text-align: left;">因为前期规划得很好，觉得我们的服务能力不错，业务一直在涨，做 AI 也是顺理成章。 <span style="font-weight: bold;">但即便我们是从 AI 公司出来的，做出来的很多东西也都是错的。</span></p>
-<p style="text-align: left;">第一，我们一开始搞不清楚需求边界。我们是从 AI 公司出来的，反而太相信模型能力了，总觉得模型可以攻克一切，甚至有的同学把判断都交给了模型。</p>
-<p style="text-align: left;">第二，我们低估了一线运营同事的经验，比如 CPM 多少算好，这个品类怎么看，这些是模型没有的数据，是客户的上下文。</p>
-<p style="text-align: left;">再比如单点提效：一个人的效率可以提升，组织的效率却很难提升。我们用了一个半导体行业常用的公式：1/(1&minus;P)。它原本用来衡量芯片性能，我们用它来衡量组织提效。永远卡住的不是单点的人，而是上下游。</p>
-<p style="text-align: left;">举一个例子，我们做建站的时候，工程师可以在前端建一个很漂亮的站。但是往往上面的功能，市场同学会不会参与？市场同学会拖慢我的速度；设计要不要做改图？设计会拖慢我的前端速度；而这些东西是不是要给甲方看？甲方的反馈也在拖慢我的反馈速度。</p>
-<p style="text-align: left;">这就是我想表达的： <span style="font-weight: bold;">很多时候不卡在单点，而卡在上下文衔接。 </span>这里面怎么走，都是我们一步一步踩过的坑。</p>
-<p style="text-align: left;">具体看我们踩过的坑。最大的一个，是昨天晚上我跟一位研发 leader 复盘时聊到的：今年消耗 token 最多、投入不少人力，但效果最差的项目，就是一套 AI 客服系统。这套系统两个月就被砍掉了。AI 给了我们一个看似漂亮而完美的答案，但执行起来是错的，而我花了六个月才知道。这里面投入了很多研发和 token，最主要的是消耗了大量业务 leader 的时间给反馈，而他们本可以用这些时间提高更多的人效。</p>
-<p style="text-align: left;"><span style="font-weight: bold;">所以 AI 留给我们的一个很大的坑是幻觉。这个幻觉不是模型幻觉，而是它给的答案让人觉得很完美、可以执行。 </span>甚至有些同学直接用 AI 替换了自己的脑子，直接让 AI 帮自己做判断。这是我们做得非常不好的一点。</p>
-<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/cf/30/cf30f9f9b7c922e801769f2607676670.png?imageView2/2/w/800/format/webp" height="720" /></p>
-<p style="text-align: left;"><span style="color: #bbbfc4;">易宛尧分享 AI 转型过程中踩过的坑｜图片来源：极客公园</span></p>
-<p style="text-align: left;">第二，很多公司还跟以前一样：业务提需求，产品经理接住，再交给研发。我是个情绪比较稳定的 CEO，但每次跟产品经理开会，我都容易丢失平常心。因为我是做业务出身的，很清楚每一处业务细节，当我给他们做翻译的时候，他们往往会拖慢速度。</p>
-<p style="text-align: left;">反而是业务一线同事做出来的工具用得非常好。比如有些业务同事用两个月时间，几乎把整个众筹业务重新做了一套工具，从数据的分析，查某个众筹项目有没有刷单，是不是真数据，到后续的项目排期跟衔接，全部是由业务自己做。而他们才入职两年到三年。我现在甚至考虑让所有工程师，以及所有想做 AI builder 的同学，先在业务一线干半年，再来做产品。</p>
-<p style="text-align: left;"><span style="font-weight: bold;">这是我们走过的弯路：过于依赖传统的方式，因为我们之前并不是 AI native 的公司。</span></p>
-<p style="text-align: left;">第三，我当时太想转成 AI native 了。为了让同学变成 AI native，我们在内部组织了考试，token 随便报销，搞得自己好像很 AI native，但效果很差。参加考试的人根本不想学，我相信背后有很多同事骂我傻：我明明不是干这个的，为什么要学这个？那个时候我才知道，不是所有人都应该做 AI builder。</p>
-<p style="text-align: left;">现在我把人分成三层。第一层叫 AI innovator。我的合伙人每天早上八点到十点在咖啡厅读 paper，看最前沿的东西，我们公司大部分创新都是他做的，我也完全依赖他的技术判断，他发给我的 paper 我也看不懂。这一层负责探索模型的最前沿和可能性。</p>
-<p style="text-align: left;">第二层叫 AI builder。这一层是我之前想让很多同学转型去做的，但目前来看，反而从业务同学转型过来会更简单一点。</p>
-<p style="text-align: left;">第三层叫 AI adopter，builder 做出工具之后，他们负责学习和使用。</p>
-<p style="text-align: left;">所以到今天，我再也不强求同学必须通过 AI native 考试，反而让他们主动宣传：「我做了一个广告上线功能，每天少加班了多少小时，能早一点回去遛狗。」这样做的效果比以前强硬地组织考试要好得多。我当时太想把中国的应试教育搬进去了。</p>
-<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/5d/6d/5d6d5c372d4ebe29396744a4a6e32dc2.png?imageView2/2/w/800/format/webp" height="719" /></p>
-<p style="text-align: left;"><span style="color: #bbbfc4;">易宛尧分享，AI 工具的使用开始改变组织的分工｜图片来源：极客公园</span></p>
-<h1 style="text-align: center;">&nbsp;</h1>
-<h1 style="text-align: center;"><span style="font-weight: bold; font-style: italic; color: #9ebbfe;">03</span></h1>
-<p style="text-align: center;"><span style="font-weight: bold;">最懂业务的人，</span></p>
-<p style="text-align: center;"><span style="font-weight: bold;">才是最好的 AI builder</span></p>
-<p style="text-align: center;">&nbsp;</p>
-<p style="text-align: left;">走了这些弯路之后，我们做了很多复盘，尝试从更真实的业务切入。第一个，我们最先接住的是广告业务。</p>
-<p style="text-align: left;">之前我们看到，一些手机公司预算很高，新品发布往往一个月就投入几千万到一个亿人民币。这就意味着我们以前的同事要大量加班，因为就那么几天要疯狂上线素材。</p>
-<p style="text-align: left;">又比如我们刚刚结束的黑格项目筹了 1800 万美元，在 30 天左右的时间里投了 9000 多条广告。以前没有这套自动上线工具的时候，同学们统计过，两个同学每天要额外加班 8 小时，相当于一天工作 16 个小时，这是很可怕的。现在基本上都是自动上线，再自动检查错误。</p>
-<p style="text-align: left;">有意思的是，这些工具都不是产品经理做的，而是业务同学做的。而且做自动检查工具的，正是平时犯错最多的人，因为他最知道自己哪里粗心容易错，所以他最清楚业务的边界在哪里。</p>
-<p style="text-align: left;">这样做的最大好处是，让同学们更多地从执行工作中脱离出来，不再加班上线广告，把精力更多放在预算分配、策略和经营上。广告同事的能力，应该外溢到做网红、PR、首发策略，甚至线下经营。</p>
-<p style="text-align: left;">第二，随着我们一些能力的形成，尤其是拿到了平台更多的 API（我们拿到了 YouTube 在亚太地区第一个全域 API），我们能做别人做不了的东西。</p>
-<p style="text-align: left;">比如我们的工具能够看到每个网红粉丝的真实国家分布，而以前没有 API 时，大部分只能靠爬虫。比如海外一个 100 万粉丝的网红，粉丝里多少是美国人，多少是印度人。这个影响是非常大的，因为美国用户价值更高。以前是看不出来的，现在通过工具能看出来。</p>
-<p style="text-align: left;">这些工具还极大地节约了时间。比如通过自然语言搜索，我就可以只找养大狗的网红，因为有些产品只适合大狗，一搜就能直接找出所有养大狗的网红，不用一个个点开看视频，节约了大量时间。</p>
-<p style="text-align: left;">这些工具全部都是业务同学做的。</p>
-<p style="text-align: left;">再比如查刷单的工具。总是有投资人发项目给我，问他们项目做得怎么样，我就直接用内部工具截个图给他：「尽调的时候留意一下这几个指标。你看看品牌方怎么回复你」过两天他告诉我，对方真刷了，那你就别投了。我只能做到自己不去刷单，不能控制别人刷单，但起码能知道谁刷了，能有更真实的数据、更真实的反馈。</p>
-<p style="text-align: left;">当工具开始更多地被应用之后，我们发现组织分工的方式也变了。以前的组织是一个科层式的组织：CEO、总监、经理、普通员工。有了这些工具之后，我们内部的真人员工从 G0 到 G5 分级，同时我们内部做的大量 skill 和 Agent，也划分成 L0 到 L5，因为数字员工同样需要被管理。你要知道哪些 skill 好，哪些 skill 应该迭代，就像你招一个人过来一样。我们的判断标准是看 skill 被调用的量、节约的工时，甚至尝试衡量它对营收做出多少贡献。</p>
-<p style="text-align: left;">做出越高级别工具的同学，我们会给他们升职，让能做产品的业务同学也能参与到真实的分享里。而且我们不会再把这些东西交给产品经理迭代，谁研发谁负责，一直跟下去，因为这跟他的晋升体系息息相关。</p>
-<p style="text-align: left;">我觉得 AI native 的公司并不是看用了多少 AI 工具，真正的 AI native 需要从组织架构、招聘流程到管理全部改造。我们到今天也还在逐渐尝试从一家 AI first 的公司向 AI native 转型。这些转型最终会形成一定的竞争力。</p>
-<p style="text-align: left;">很多人问我：「宛尧，你们的竞争力是不是来自和平台的关系好？你们拿了那么多 API，有那么多数据。」其实不是，这只是我们做这块业务的入场券而已，入场券能给我们一些时间去修更多的壁垒。真正的竞争力首先来自平台数据、客户的上下文和私有领域的经验判断，这些是模型拿不到的，所以我们内部非常反对做模型的脚手架功能，因为一个模型迭代就没了。</p>
-<p style="text-align: left;">第二，是对业务的判断：这个行业是什么样，竞争对手是什么样，行业 CPM 大概是多少，单个邮箱成本是多少，NPS 值多少合适。</p>
-<p style="text-align: left;">然后，也是最关键的，是形成一个 learning loop。今天我们很多东西也还是靠人参与到 learning loop 当中，并没有很好地实现 AI 自动迭代。这一点我们其实挺痛苦的，因为 skill 太多了，靠人迭代已经很慢了。</p>
-<p style="text-align: left;">最终，把数据、流程、判断、结果形成越来越多的反馈闭环，这才是 AI 时代竞争力的来源。</p>
-<p style="text-align: left;">我们的交付方式也在慢慢变化：以前是真人同学带着 Agent 交付；在海外，客户数量越来越多之后，我们发现客户直接用我们的工具就能完成交付。我们的合伙人判断，明年 AI 技术软件服务的整体净收入有可能会超过服务净收入，因为这块工具的天花板更大，但凡含人，人一定会最终成为瓶颈。</p>
-<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/cc/9a/cc9a049080c2c64f622e3e0f5da51764.png?imageView2/2/w/800/format/webp" height="719" /></p>
-<p style="text-align: left;"><span style="color: #bbbfc4;">易宛尧给出 AI 破局的具体建议｜图片来源：极客公园</span></p>
-<p style="text-align: left;">来参会的同学和朋友们，肯定也想通过 AI 破局。我个人有几条建议。第一，不要有心理包袱，不要觉得非得搞一个石破天惊的东西。找一个痛点就行。我们内部做得最多的一个小工具，是提醒你每两个小时喝一次水：做一个飞书 CLI 插进去，让 bot 定时提醒。做一个简单的尝试就可以了。</p>
-<p style="text-align: left;">第二，老话说「七步之内必有解药」：被毒蛇咬了，解药就在七步之内。你最好的解药是你身边那个最懂业务的同学。你没有必要舍近求远找 AI 专家，业务同学反而是最容易帮你推动内部组织 AI 改革的人。以及，按结果迭代，不要一上来就花特别多的钱，有效果就用，没效果再调整。</p>
-<p style="text-align: left;">最后，我们内部有句话：与谁同行，比要去的远方更重要。我最大的成就感来自于跟身边的合伙人一起工作了超过十年，很多同学从应届毕业生一直做到公司中高层，在我们的理解里，十年以后回头看，今天做 AI 的没有谁特别厉害，就像我十多年以前在车库里用 eBay 卖货，那个时候也没有人做跨境电商做得特别厉害。所以我们能做的是在未来的十年里，每一天比昨天的自己进步一丢丢。我觉得这样就够了。</p>
-<p style="text-align: left;">对出海营销和 AI 感兴趣的朋友们有机会多交流。我们也在开放招聘，希望大家在未来都能通过 AI 拿到一定的结果。</p>
 <p style="text-align: left;"><span style="color: #bbbfc4;">*头图来源：极客公园</span></p>
 <p style="text-align: left;"><span style="color: #bbbfc4;">本文为极客公园原创文章，转载请联系极客君微信 geekparkGO</span></p>]]></description>
 </item>
