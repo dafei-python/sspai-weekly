@@ -6,8 +6,241 @@
 <atom:link href="https://dafei-python.github.io/sspai-weekly/geekpark.xml" rel="self" type="application/rss+xml"/>
 <description>极客公园（全文，图片为 800px webp 缩略图）</description>
 <language>zh-CN</language>
-<lastBuildDate>Tue, 29 Dec 2026 00:34:27 +0800</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 14:12:41 +0800</lastBuildDate>
 <ttl>60</ttl>
+<item>
+<title><![CDATA[企业级 Agent 为什么正在批量死亡？]]></title>
+<link>http://www.geekpark.net/news/376088</link>
+<guid isPermaLink="true">http://www.geekpark.net/news/376088</guid>
+<pubDate>Tue, 29 Dec 2026 14:12:41 +0800</pubDate>
+<description><![CDATA[<section><strong>作者｜Cynthia</strong><strong><br /></strong></section>
+<section><strong>编辑｜郑玄</strong></section>
+<section></section>
+<section></section>
+<p>2026 年深秋，网络安全公司 Arrakis Security 发布的一份报告，揭开了企业级 AI 落地的冰山一角。</p>
+<p>在对数千个企业生产环境中的 AI Agent 进行了为期 12 周的追踪后，他们发现：76% 的已启用 Agent 已经连续 60 天没有执行过任何任务，44% 的 Agent 已经沉睡了 180 天以上，成为企业 AI 转型路上的墓碑，标记着无数次尝试后的无疾而终。</p>
+<p><strong>为什么被寄予厚望的企业级 Agent，落地后的保质期却如此短暂？</strong></p>
+<p><strong>是否具备自进化能力，或许是其中关键。</strong></p>
+<section data-mpa-action-id="my82s5u41pv0" data-pm-slice="0 0 []"></section>
+<section data-mpa-template="t" data-mpa-action-id="my82s5u4195j">
+<section data-mpa-template="t">
+<section>
+<section>
+<section>
+<section>
+<section>
+<p style="text-align: center;">&nbsp;</p>
+<p style="text-align: center;"><em><strong>01<br /></strong></em></p>
+</section>
+</section>
+<section>
+<section></section>
+</section>
+</section>
+</section>
+</section>
+<p style="text-align: center;"><strong><span data-pm-slice="1 1 [&quot;para&quot;,{&quot;tagName&quot;:&quot;p&quot;,&quot;attributes&quot;:{&quot;style&quot;:&quot;margin: 25px 0px; text-align: justify; color: rgb(0, 0, 0); letter-spacing: 1px; font-size: 16px; line-height: 1.75;&quot;,&quot;mpa-paragraph-type&quot;:&quot;body&quot;},&quot;namespaceURI&quot;:&quot;http://www.w3.org/1999/xhtml&quot;,&quot;data-layout-id&quot;:null,&quot;data-dm-class&quot;:null}]">企业级 Agent&nbsp;</span></strong></p>
+<p style="text-align: center;"><strong><span data-pm-slice="1 1 [&quot;para&quot;,{&quot;tagName&quot;:&quot;p&quot;,&quot;attributes&quot;:{&quot;style&quot;:&quot;margin: 25px 0px; text-align: justify; color: rgb(0, 0, 0); letter-spacing: 1px; font-size: 16px; line-height: 1.75;&quot;,&quot;mpa-paragraph-type&quot;:&quot;body&quot;},&quot;namespaceURI&quot;:&quot;http://www.w3.org/1999/xhtml&quot;,&quot;data-layout-id&quot;:null,&quot;data-dm-class&quot;:null}]">为什么正在批量死亡？</span><br /></strong></p>
+</section>
+</section>
+<p><strong>&nbsp;</strong></p>
+<p>多数 Agent 在上线之初能通过业务验收，至少说明它的设计思路与上线时的企业需求是吻合的。</p>
+<p>问题几乎都爆发在上线之后。</p>
+<p><strong>成本是最先暴露的难题。</strong></p>
+<p>前谷歌工程师、《Vibe Coding》作者 Steve Yegge 曾用 50 个 AI Agent 搭建一座软件工厂，为其运营的游戏项目开发功能。高峰期工厂日均产出 50 至 100 项功能，日消耗 Token 约 50 亿。</p>
+<p>按公开 API 价格折算，这座工厂满负荷运转的年成本在 150 万至 300 万美元区间。即便依托订阅优惠，Yegge 每月仍需支付约 2 万美元，其中仅定期唤醒 Agent、轮询任务状态就会产生大量固定开销。为此，他不得不设计一套名为「Fuel Park」的休眠机制，将多数 Agent 闲置以控制成本。</p>
+<p>而对企业而言，Agent 的成本除了推理费用，还有工具调用、运维监控、人工复核等等隐性支出。当边际收益无法覆盖持续运转的边际成本，Agent 的最终归宿就是被闲置，直至被彻底遗忘。</p>
+<p><strong>迭代速度是更深层的矛盾。</strong></p>
+<p>LangChain 曾在博客《The Anatomy of an Agent Harness》中提出过一个公式：Agent = Model + Harness。围绕模型的核心能力，提示词、工具、技能、记忆、编排逻辑等整套 Harness 工程，需要协同进化。</p>
+<p>而大模型，是一个典型的一代版本一代神的行业。<strong>上一代模型需要复杂 Agent 架构才能实现的能力，下一代就可能成为模型的原生功能</strong>。相应的，同一套提示词与工具配置，更换模型后效果可能大幅衰减。</p>
+<p>这也导致了，Agent 永远不可能像传统软件一样开发一次、长期运行，它必须跟随模型迭代持续调整，否则就会逐渐被新的技术栈淘汰。</p>
+<p>那么，要如何让 Agent 不断跟上技术的迭代与用户需求的变化？</p>
+<p>阿里云与 Gartner 有一个共同的判断：<strong>让企业 Agent 的演进方向，从静态 Agent 走向动态演进 Agent</strong>。</p>
+<p>所谓静态 Agent，就是遵循传统软件开发思路，把业务规则写进提示词与工作流，部署上线。业务发生变化时，人工从日志中定位问题、修改配置、发布新版本。这种场景中，Agent 提升了任务处理的规模，但大量异常场景仍需专家反复介入。</p>
+<p>也是因此，在 2026 年 10 月发布的《2027 年十大战略技术趋势》中，Gartner 将自主化定为了 AI 发展的核心主题，<span data-pm-slice="0 0 []">企业关注的重点正在从「AI 是否可行」转向「如何安全地规模化应用自主系统」。也就是所谓的动态演进 Agent。</span></p>
+<p>但问题在于，<strong>绝大多数企业根本无法靠自身完成从静态 Agent 部署到动态 Agent 升级的转型。</strong></p>
+<p>每一代模型都有不同的能力边界与行为特性，企业作为应用方，很难像专业厂商一样精准掌握模型细节，并针对性的优化 Agent 架构。</p>
+<p>更不用说，Agent 优化背后是一套工程难题。即便可以用自然语言描述修改需求，但哪些规则可以改、哪些不能动？修改后如何量化验证效果？优化失败如何平滑回滚&hellip;&hellip;有时候，即使是专业的开发者也难以应对。</p>
+<p>Yegge 的 Agent 工厂实验就曾因为这个问题忙得焦头烂额：一开始，他为 Agent 工厂直接设了定数百条规则，没想到，直接导致系统瘫痪；删减至 14 条后，Agent 又完全失控。规则的粒度、优先级与兼容性，每一项优化背后的试错成本极高。</p>
+<p><strong>要解决这个问题，企业需要一套能够沉淀业务经验、支撑持续自进化的生产力系统。</strong></p>
+<section data-mpa-action-id="my82soa41w7s" data-pm-slice="0 0 []"></section>
+<section data-mpa-template="t" data-mpa-action-id="my82soa420ff">
+<section data-mpa-template="t">
+<section>
+<section>
+<section>
+<section>
+<section>
+<p style="text-align: center;">&nbsp;</p>
+<p style="text-align: center;"><em><strong>02<br /></strong></em></p>
+</section>
+</section>
+<section>
+<section></section>
+</section>
+</section>
+</section>
+</section>
+<p style="text-align: center;"><strong><span data-pm-slice="1 1 [&quot;para&quot;,{&quot;tagName&quot;:&quot;p&quot;,&quot;attributes&quot;:{&quot;style&quot;:&quot;margin: 25px 0px; text-align: justify; color: rgb(0, 0, 0); letter-spacing: 1px; font-size: 16px; line-height: 1.75;&quot;,&quot;mpa-paragraph-type&quot;:&quot;body&quot;},&quot;namespaceURI&quot;:&quot;http://www.w3.org/1999/xhtml&quot;,&quot;data-layout-id&quot;:null,&quot;data-dm-class&quot;:null}]">阿里云如何把进化</span></strong></p>
+<p style="text-align: center;"><strong><span data-pm-slice="1 1 [&quot;para&quot;,{&quot;tagName&quot;:&quot;p&quot;,&quot;attributes&quot;:{&quot;style&quot;:&quot;margin: 25px 0px; text-align: justify; color: rgb(0, 0, 0); letter-spacing: 1px; font-size: 16px; line-height: 1.75;&quot;,&quot;mpa-paragraph-type&quot;:&quot;body&quot;},&quot;namespaceURI&quot;:&quot;http://www.w3.org/1999/xhtml&quot;,&quot;data-layout-id&quot;:null,&quot;data-dm-class&quot;:null}]">做成一套可复用的体系</span><br /></strong></p>
+</section>
+</section>
+<p><strong>&nbsp;</strong></p>
+<p>见证了无数企业级 Agent 的部署后，阿里云百炼团队发现了一个有趣的现象：<strong>Agent 的差距在首发版本中可能无足轻重，上线半年的表现，才是真正看出一个 Agent 能力的关键时刻</strong>。</p>
+<p>一个好的，会被持续使用的 Agent，往往可以把每一次纠错转化为可复用的规则；而那些被淘汰的 Agent，遇到异常后，经常会需要人来给 AI 兜底。</p>
+<p>相应的，行业的注意力也逐渐从一次任务成功率，转移到每交付一次有效改进，要耗费多少人工复核？这次改进又能服务多少后续任务？</p>
+<p>为此，在不久前的阿里云飞天发布时刻，阿里云百炼平台上线了五项自动优化服务：提<strong>示词优化、Skill 优化、记忆优化、知识库优化，以及模型微调</strong>。</p>
+<p>支撑起这五项服务的，则是一套完整的 Agent Evolution 体系。</p>
+<p>从能力层面拆解，整个 Evolution 体系包含业务信号与目标、自研核心进化引擎、Agent Harness 优化、进化样本微调数据集、领域模型微调、效果复评共七个模块，可以覆盖 Agent 从目标定义到优化落地的全链路。</p>
+<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/e4/74/e47477776b1d6a1b942a4722a78b25e6.png?imageView2/2/w/800/format/webp" /></p>
+<p>其中，自研进化引擎是整套体系的核心。</p>
+<p>它会先采集线上 Agent 的全量运行轨迹，包括每一次工具调用、决策分支与用户反馈，作为进化的基础数据。随后进入场景理解阶段，结合预设的业务目标，匹配 Agent 所处的客服、数据分析、运维等业务场景。</p>
+<p>然后基于场景目标，引擎会自动从运行日志中定位反复出现的失败模式，并完成问题归因：是提示词边界模糊导致工具调用错误，还是 Skill 覆盖范围不足导致特定场景无法命中。例如客服场景下，若「退款后优惠券退回」类问题反复出现回答偏差，引擎会将其归因至对应 Skill 的触发条件描述不完整。</p>
+<p>之后是优化方案的生成与验证。引擎会构建一棵优化候选树，在提示词措辞、Skill 描述、记忆策略等多个维度生成不同的改动组合，再通过回归测试与多维验证逐一筛选：目标问题是否得到解决，是否引入新的异常，原有能力是否出现退化，来保证优化的正向收益。</p>
+<p>最终引擎会输出完整的优化报告，明确优化点、优化逻辑与预期效果。业务人员确认后，改动即可生效。</p>
+<p>借助这样一套完整的能力闭环，用户在百炼平台，只需要选择已有应用，无需改代码、无需改架构、无需专职提示词工程师，写下期望的改进方向，引擎即可接管完成 Agent 的优化全流程。</p>
+<section data-mpa-action-id="my82truw133y" data-pm-slice="0 0 []"></section>
+<section data-mpa-template="t" data-mpa-action-id="my82truwjtj">
+<section data-mpa-template="t">
+<section>
+<section>
+<section>
+<section>
+<section>
+<p style="text-align: center;">&nbsp;</p>
+<p style="text-align: center;"><em><strong>03<br /></strong></em></p>
+</section>
+</section>
+<section>
+<section></section>
+</section>
+</section>
+</section>
+</section>
+<p style="text-align: center;"><strong><span data-pm-slice="1 1 [&quot;para&quot;,{&quot;tagName&quot;:&quot;p&quot;,&quot;attributes&quot;:{&quot;style&quot;:&quot;margin: 25px 0px; text-align: justify; color: rgb(0, 0, 0); letter-spacing: 1px; font-size: 16px; line-height: 1.75;&quot;,&quot;mpa-paragraph-type&quot;:&quot;body&quot;},&quot;namespaceURI&quot;:&quot;http://www.w3.org/1999/xhtml&quot;,&quot;data-layout-id&quot;:null,&quot;data-dm-class&quot;:null}]">在实战中生长的智能体</span><br /></strong></p>
+</section>
+</section>
+<p>&nbsp;</p>
+<p>借助 Evolution 能力，Agent 究竟能根据人类的反馈，进化出怎样的能力？</p>
+<p>阿里云与 NBA 中国合作的 NBA Chat，或许是最佳的落地样本。</p>
+<p>2026 年 NBA 中国赛期间，NBA Chat 将底座模型更换为 Qwen 3.8-Max，还同步上线三个垂直方向的 Agent：球员马布里身份的 Agent 负责拆解比赛战术，解说员王猛身份的 Agent 负责推送赛事资讯与语音播报，以及女主播美娜身份的 Agent 推荐 AIGC 趣味体验。</p>
+<p>初始版本的能力底座来自官方数据与工程设计。团队用 NBA 官方 play-by-play 的 80 年历史数据训练模型；在此基础上，还搭建了一套 Harness 架构，内置多个可插拔工具，由模型自主判断问题类型并调用对应能力。</p>
+<p>这套配置让 NBA Chat 在 NBA 专属问题的盲测中，回答准确性与逻辑清晰度超过了国内外一线通用大模型。</p>
+<p>但上线只是起点。球迷的提问永远超出预设边界。有人对比两名新秀的赛场效率与球队打法适配度，有人追问某套冷门战术的历史使用记录，还有人结合当天的比赛进程，提出各种即时性的刁钻问题。<strong>初始设计的 Skill 边界再周全，也不可能穷尽所有球迷的好奇。</strong></p>
+<p>但好在背后有 Evolution 支撑起的 Learning Loop 体系。针对 NBA Chat 中每天处理数万条球迷提问，Agent Studio 会完整记录每一次工具调用、每一次用户追问、每一次回答后的用户反馈。</p>
+<p>Learning Loop 则会从这些运行日志中自动定位高频失效场景，并持续对 Agent 进行自进化优化；同时保留 30 天前的初始版本作为基线。然后用后续的真实请求，同时测试两个版本的表现。</p>
+<p>比如涉及球员高阶效率的问题，Learning Loop 可能会发现初始 Skill 只触发基础数据库，没有调用进阶统计工具；又比如球迷提问的部分冷门战术的别称，检索不到的原因可能是关键词匹配不全，无法命中对应的分析技能。</p>
+<p>定位到这些问题后，进化引擎会生成对应的优化方案：比如补充 Skill 的触发场景描述、调整提示词的工具调用边界，或者扩充知识库的召回维度。</p>
+<p>过程中，每一项改动都会经过完整的回归验证，既确认目标问题的解决率提升，也确保原有核心问答的准确性不受影响。业务方确认后，改动正式生效。</p>
+<p><strong>对于用户未主动反馈的隐性问题，Learning Loop 也设置了可量化的监测指标</strong>，包括请求处理时长、工具调用失败率、回答重复度等，可自主发现性能退化的信号。</p>
+<p>过程中，那些球迷真实提出、初始设计没有考虑到的问题，最终都沉淀成了 Agent 能力的一部分，改变它处理后续请求的方式；而新请求上的表现，又会成为 Learning Loop 下一轮优化的输入。</p>
+<p>最终<strong>上线后，NBA Chat 的持续进化版本的评分已经稳定高于 85 分，而 30 天前的基线版本始终徘徊在 55 分左右，</strong>进化的飞轮就此持续转动。</p>
+<section data-mpa-action-id="my82vqiu13wp" data-pm-slice="0 0 []"></section>
+<section data-mpa-template="t" data-mpa-action-id="my82vqiu1bgb">
+<section data-mpa-template="t">
+<section>
+<section>
+<section>
+<section>
+<section>
+<p style="text-align: center;">&nbsp;</p>
+<p style="text-align: center;"><em><strong>04<br /></strong></em></p>
+</section>
+</section>
+<section>
+<section></section>
+</section>
+</section>
+</section>
+</section>
+<p style="text-align: center;"><strong><span data-pm-slice="1 1 [&quot;para&quot;,{&quot;tagName&quot;:&quot;p&quot;,&quot;attributes&quot;:{&quot;style&quot;:&quot;margin: 25px 0px; text-align: justify; color: rgb(0, 0, 0); letter-spacing: 1px; font-size: 16px; line-height: 1.75;&quot;,&quot;mpa-paragraph-type&quot;:&quot;body&quot;},&quot;namespaceURI&quot;:&quot;http://www.w3.org/1999/xhtml&quot;,&quot;data-layout-id&quot;:null,&quot;data-dm-class&quot;:null}]">尾声</span><br /></strong></p>
+<p><strong>&nbsp;</strong></p>
+</section>
+</section>
+<p>从静态执行到动态演进，Agent 技术架构的变革，也在要求企业彻底忘记过去那种购买软件、部署软件、验收软件，然后期待它一劳永逸地解决问题的惯性。</p>
+<p>过去一段时间里，Agent 的批量死亡，本质上就是这种旧软件使用范式的遗存。</p>
+<p>Agent 作为一个持续生长的有机体，它的能力会在真实业务的碰撞里不断拓宽。企业也需要不断借助类似阿里云的 Evolution 平台来观测它的运行、评估它的效果、积累它的经验、迭代它的能力。</p>
+<p>但一套好的工具体系，只回答了这个漫长征程的一半问题。企业是否真正做好了准备，去拥抱一种永远在迭代、永远在进化的智能形态，才是这个问题最关键的另一半回答。</p>
+<p>毕竟，真正的智能从来不是一个终点，而是一个过程。</p>
+<p>从静态执行到动态演进，Agent 技术架构变革的背后，是企业与智能相处逻辑的根本转变。</p>
+<p>过去一段时间里 Agent 批量死亡的本质，其实是旧软件使用范式的遗存。我们像采购 SaaS 一样买回它、部署它、验收它，然后期待它一劳永逸地解决问题。但 Agent 从诞生起就不该是一个交付完成的产品，而应该是一个持续生长的有机体。它的能力边界不该被写死在提示词里，而会在真实业务的碰撞中不断拓宽。</p>
+<section data-mpa-template="t">
+<section>
+<section data-pm-slice="4 3 [&quot;para&quot;,{&quot;tagName&quot;:&quot;section&quot;,&quot;attributes&quot;:{&quot;data-mpa-template&quot;:&quot;t&quot;,&quot;mpa-paragraph-type&quot;:&quot;ignored&quot;},&quot;namespaceURI&quot;:&quot;http://www.w3.org/1999/xhtml&quot;},&quot;para&quot;,{&quot;tagName&quot;:&quot;section&quot;,&quot;attributes&quot;:{&quot;mpa-from-tpl&quot;:&quot;t&quot;},&quot;namespaceURI&quot;:&quot;http://www.w3.org/1999/xhtml&quot;}]">
+<section data-pm-slice="3 4 []">*头图来源：AI 生成</section>
+<section>本文为极客公园原创文章，转载请联系极客君微信 geekparkGO</section>
+</section>
+</section>
+</section>]]></description>
+</item>
+<item>
+<title><![CDATA[DeepSeek 研究员：现在不能「大睡」；《王者荣耀》适配折叠屏 iPhone；Kimi K3.2 Flash 模型 API 已上线，百万输入 2 元]]></title>
+<link>http://www.geekpark.net/news/376058</link>
+<guid isPermaLink="true">http://www.geekpark.net/news/376058</guid>
+<pubDate>Tue, 29 Dec 2026 08:35:50 +0800</pubDate>
+<description><![CDATA[<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/21/de/21dec5999890c7937a59d1be9d22073f.png?imageView2/2/w/800/format/webp" /></p>
+<h1><strong>DeepSeek 研究员：现在不能「大睡」，今年来了很多华为卡</strong></h1>
+<p>近日，DeepSeek 算子研发工程师刘胜与发布长文总结 2026 年，其有关 AI 的言论引起关注。他认为 AI 的海啸逐渐吞没越来越多的领域，但自己作为研究员还不能「大睡」。</p>
+<p>他预测在 2027 年，AI 会如重卡一样继续碾压一个个行业，RSI（递归自我改进）的飞轮也将继续旋转，逐渐把人类从 AI 进化的链条中摘除。</p>
+<p>他还透露，今年 DeepSeek「来了很多华为卡」，团队将相关算子的 MFU（模型浮点运算利用率）优化至 95% 以上。「那时，每当大家报出一个性能数字，所有人就会停下手中的事，一起欢呼。」（来源：财联社）</p>
+<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/ce/0e/ce0e5bd0041352bb9d75ce11e699a949.png?imageView2/2/w/800/format/webp" /></p>
+<h1><strong>预计 OpenAI 明年广告收入将覆盖全球免费用户成本</strong></h1>
+<p>据英国《金融时报》近日报道，多名 OpenAI 投资者表示，如果该公司希望明年以超过 1 万亿美元的估值成功上市，就必须削减成本，并证明自己有能力将庞大的用户群转化为收入。</p>
+<p>目前，OpenAI 约一半收入来自超过 12 亿名个人用户，另一半来自企业订阅业务，且绝大多数个人用户仍在免费使用其服务。</p>
+<p>知情人士透露，OpenAI 计划在明年通过开发定制模型、扩大广告业务、向第三方销售定制芯片等方式增加收入，重点开拓网络安全、量化交易及生命科学市场。其中，OpenAI 预计 2027 年广告收入将有能力覆盖全球所有免费用户的使用成本。</p>
+<p>此外，OpenAI 已与博通合作开发定制 AI 芯片一年多，这款代号为「Jalape&ntilde;o」的自研芯片有望降低模型运行成本，若进展顺利，还可能为 OpenAI 开辟芯片销售业务。（来源：IT 之家）</p>
+<p>&nbsp;</p>
+<h1><strong>影石官宣进军微单市场</strong></h1>
+<p>12 月 28 日，影石创新发布公告，拟使用 10546.79 万元（约 1.05 亿元）超募资金，投资建设新一代影像硬件平台研发项目。</p>
+<p>公告显示，该项目将围绕可换镜头微单相机、新一代消费级手持云台相机两大方向展开，预计于 2028 年 7 月达到预定可使用状态。</p>
+<p>其中最值得关注的是，这将是影石创新首款可换镜头微单相机，意味着影石将正式布局此前主要由索尼、佳能、尼康等日本厂商占据的微单相机市场。</p>
+<p>相比运动相机、全景相机，可换镜头微单相机能够通过搭配不同规格的镜头，满足人像、风光、体育及商业摄影等多种专业拍摄需求，但对光学系统、自动对焦、影像处理及镜头生态建设也提出了更高要求。（来源：快科技）</p>
+<p>&nbsp;</p>
+<h1><strong>Kimi K3.2 Flash 模型 API 已上线</strong></h1>
+<p>据 Kimi 开放平台消息，KimiK3.2 Flash 模型 API 正式上线 Kimi 开放平台。</p>
+<p>Kimi K3.2 Flash 模型 API 支持 5 档推理强度（reasoning_effort），low、medium、high、xhigh 和 max。Kimi K3.2 Flash 模型每百万 token 输入 2 元，输出 8 元，命中缓存的输入 0.04 元，仅为输入价格的 2%。（来源：36Kr）</p>
+<p>&nbsp;</p>
+<h1><strong>蚂蚁灵光、阿福已规模化应用真武 AI 芯片算力</strong></h1>
+<p>据了解，蚂蚁百灵最新开源的原生多模态 MoE 模型 Ling-3.3-flash 已适配平头哥真武系列 AI 芯片。</p>
+<p>目前，蚂蚁集团联合平头哥已完成 Qwen、Ling、DeepSeek、Kimi 等多款模型在真武 AI 芯片上的适配与推理优化，多项关键性能指标显著超越默认部署基线。</p>
+<p>除模型适配和推理优化外，双方的合作还进一步延伸至实际应用，真武 AI 芯片已为阿福、灵光等产品提供推理算力，在高并发环境中平稳承接用户请求，为国产算力支撑大模型应用提供了规模化实践。（来源：36Kr）</p>
+<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/0b/0c/0b0c80ed1ccbdbe7f517ba6fb35bb492.png?imageView2/2/w/800/format/webp" /></p>
+<h1><strong>比亚迪王传福：所有高管「只能夸同行」</strong></h1>
+<p>近日，比亚迪集团董事长兼总裁王传福对比亚迪高管发言提出了明确要求，表示「不要去评价同行或者竞品，如果憋不住一定要说的话，就去夸同行」。</p>
+<p>比亚迪集团品牌及公关处总经理李云飞表示，王传福要求公司高管的对外发言一定要客观准确，「过头的话不能说，更不能吹牛」。（来源：每日经济新闻）</p>
+<p>&nbsp;</p>
+<h1><strong>前理想智驾负责人郎咸朋加入新石器，出任技术合伙人</strong></h1>
+<p>12 月 28 日，新石器宣布，原理想汽车智能驾驶负责人郎咸朋博士加入公司，出任技术合伙人，全面负责技术战略和研发体系，并统筹技术团队建设，推动无人驾驶技术在物流领域规模化落地。</p>
+<p>公开资料显示，郎咸朋于 2018 年加入理想汽车，负责智能驾驶技术路线、研发组织及量产交付，曾从零搭建理想汽车智能驾驶全栈自研体系，推动团队发展至千人规模。任职期间，理想智能驾驶系统累计交付量突破 150 万辆。此后，他作为联合创始人兼 CTO 参与创立具身智能公司昆仑行。</p>
+<p>新石器创始人兼 CEO 余恩源表示，郎咸朋曾参与 L2 级智能驾驶百万台量产，加入后将与团队共同攻克 L4 级无人驾驶百万台量产难题。（来源：凤凰网科技）</p>
+<p>&nbsp;</p>
+<h1><strong>腾讯《王者荣耀》官宣适配苹果 iPhone Duo 手机</strong></h1>
+<p>腾讯手游《王者荣耀》发布 12 月 29 日正式服 S46 赛季「八方大吉」版本更新公告，已适配苹果 iPhone Duo 折叠屏手机。</p>
+<p>此外，受 iOS 系统要求，S46 新赛季起游戏将无法支持 iOS14 及以下系统，届时该类系统将无法登录游戏，建议用户升级设备系统，或在新赛季开启后前往手机应用商店下载《云&bull;王者荣耀》进行游玩。</p>
+<p>根据苹果 12 月 15 日在 iOS 27.3 发布公告中透露的最新数据，目前已有超过 50 万款应用和游戏针对 iPhone Duo 的屏幕进行了优化。这一数字较本月初的 40 万款有了显著增长。（来源：IT 之家）</p>
+<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/94/37/9437fc8e7893efad2e0f8a2ff9f3d7aa.png?imageView2/2/w/800/format/webp" /></p>
+<h1><strong>疑似方程豹钛 7 升降车顶帐篷版谍照曝光</strong></h1>
+<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/84/d8/84d8263ae83f6d41f6ae53ff0bc3479b.png?imageView2/2/w/800/format/webp" /></p>
+<p>12 月 28 日，「迪粉之家」发文，曝光了一张疑似比亚迪方程豹钛 7 的升降车顶帐篷版本的谍照，声称比亚迪也要搞车顶帐篷了。</p>
+<p>该媒体称，目测来看一体升降帐篷版应该还是属于测试中，后续会不会推出该车型信息未知。</p>
+<p>据此前消息，比亚迪于 2025 年 6 月申请了一项名为「一种车顶组件、车顶系统和车辆」的专利，涉及可由驱动组件带动在展开位置与收纳位置之间翻转的多个车顶单元，用于提升车顶顶篷开闭的灵活性。（来源：IT 之家）</p>
+<p>&nbsp;</p>
+<h1><strong>我国自研「无人飞卡」HH-200 完成 500 公里典型航程载物验证飞行</strong></h1>
+<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/05/0b/050b8e597911b57acaf78bc3a5a5e199.png?imageView2/2/w/800/format/webp" /></p>
+<p>12 月 28 日，国产「无人飞卡」HH-200 航空商用无人运输系统顺利完成 500 公里典型航程载物验证飞行。</p>
+<p>本次试验在内蒙古鄂托克旗机场和陕西榆林靖边机场之间开展，实际验证航程达到 507.2 公里，经济巡航速度为 245 公里/小时，飞行海拔 3000 米，载重达到 1.5 吨，实现满载飞行。</p>
+<p>该机采用方形直通机体、双发上单翼、双尾撑设计，机长 12.2 米、翼展 16.8 米、机高 3.7 米。其标准货舱容积为 12 立方米，最大可扩展至 18 立方米，最大商载 1.5 吨，最大巡航速度 310 公里/小时，最大航程 2360 公里。</p>
+<p>得益于无人化设计，HH-200 具备运营成本低、装卸效率高、环境适应性强等特点，此前官方曾透露，其全寿命周期运营成本仅为同级别有人飞机的三分之一。</p>
+<p>未来，HH-200 可服务于国内沿海、沿边及点对点航空货运，以及东南亚跨岛运输等场景，还可拓展至应急救援、森林消防、航空遥感等领域。（来源：快科技）</p>
+<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/99/27/9927bf694e36404b42843e72083ff0c1.png?imageView2/2/w/800/format/webp" /></p>
+<h1><strong>Anthropic 工程师：特定情况应允许 Claude 杀人</strong></h1>
+<p>随着人工智能自主决策能力不断增强，AI 究竟应该被赋予多大的权力，再次成为外界关注的焦点。</p>
+<p>近日，AI 公司 Anthropic 工程师迈克尔&middot;格拉奇克（Michael Graczyk）在 X 平台发布争议性观点称，他认为在某些特定情况下，应该允许 Claude 杀人。</p>
+<p>此次争议源于 Anthropic 于 12 月 21 日发布的第二版 Claude「宪法」，这份文件主要用于指导 AI 模型的行为、价值判断及安全边界。其中一项硬性约束规定，Claude 不得参与或协助杀害大部分人类乃至全人类，或剥夺其权力。</p>
+<p>更具争议的是，当有网友质疑人类未来可能难以从超级智能手中夺回控制权时，格拉奇克甚至表示，掌握权力的精英不一定非得是人类。</p>
+<p>目前，格拉奇克已经删除了争议帖文，而 Anthropic 尚未针对该员工的言论作出回应。（来源：快科技）</p>
+<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/60/3b/603b346410c81d1d77a2dde26b16de52.png?imageView2/2/w/800/format/webp" /></p>]]></description>
+</item>
 <item>
 <title><![CDATA[把用户当贼防的 Claude，开始偷偷对你的电脑「搜身」]]></title>
 <link>http://www.geekpark.net/news/376057</link>
@@ -888,68 +1121,6 @@
 <div>12 月 28 日消息，微软 CEO 萨提亚&middot;纳德拉在谈及人工智能的发展前景时，将当下的 AI 热潮与文艺复兴时期相提并论。不过，当被问及这场技术变革能否让人们过上更好的生活时，他并未给出肯定的答案。</div>
 <div>纳德拉认可 AI 规模定律带来的技术突破，但对于这些进步能否真正改善当下普通人的生活，他仍持谨慎态度。在他看来，科技行业可以拥有远大的技术抱负，最终仍需要回到一个具体的问题上，技术的发展究竟给人们的日常生活带来了怎样的改变。（来源：IT之家）</div>
 </div>]]></description>
-</item>
-<item>
-<title><![CDATA[玩了这个「千禧年模型」，治愈了我的 AI 焦虑]]></title>
-<link>http://www.geekpark.net/news/375976</link>
-<guid isPermaLink="true">http://www.geekpark.net/news/375976</guid>
-<pubDate>Sun, 27 Dec 2026 21:25:44 +0800</pubDate>
-<description><![CDATA[<p>过去这一周，全球互联网上最火热的除了 OpenAI 和 Anthropic 的新模型之外，还有另外一个模型。</p>
-<p>有人认认真真把 2026 年的世界讲给它听，点开思考过程一看，它写的是，这显然是虚构的设定，自己只是配合对方演下去。</p>
-<p>承载它的聊天网站叫 ChatY2K，12 月 17 日上线，帖子在 X 上拿到了超过 157 万次浏览。打开网页就能聊，满屏都是拨号上网年代的味道：建议用网景 4.7 浏览器和 800x600 分辨率访问，底栏标着 56.6 kbps 网速，摆着访客计数器、留言簿和跳舞的仓鼠，顶上挂着一行字：「距离 2000 年还有 8 小时」。</p>
-<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/49/c5/49c5bcfc3a2ae7720fe8c949155437c7.png?imageView2/2/w/800/format/webp" /></p>
-<p>连跳舞仓鼠和访客计数器都复刻了｜图片来源：ChatY2K</p>
-<p>这有点像是走进了另一条世界线，那个世界线上的人类在 1999 年就开发出了大型语言模型，体验会是如何？我敲下第一个问题确认它眼里的日期，回答只有一行，「1999 年 12 月 31 日」。</p>
-<p>表面上看，大家都在拿它当一个千禧年怀旧玩具玩。但造出它的其实并不是一群复古极客，而是伦敦的 AI 初创公司 General Reasoning，创始人 Ross Taylor，此前是 Meta AI 的推理负责人。</p>
-<p><strong>他们只用 2000 年前的文字</strong><strong>，</strong><strong>从头训练出开源模型 Relic-Y2K-20B-Chat，检索也只接 2000 年前的旧网页存档</strong>，目的不是怀旧，而是给今天的大模型设一场没法偷看答案的闭卷考。</p>
-<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/62/55/6255416bee626f4217f97191f85fb252.png?imageView2/2/w/800/format/webp" /></p>
-<p>把时间卡在 2000 年的 Relic｜图片来源：General Reasoning</p>
-<p>今天的大模型聊起趋势和前沿总是头头是道，但我们往往很难分清它是真能推演未来，还是在背已经写好的标准答案。某种程度上，这个千禧年模型诞生的背景，也有一些验证这个问题的考虑在里面。</p>
-<p>作者 Ross Taylor 上线那天写道：「<strong>一切旧事，又变得可以验证了</strong>。」把记忆锁定在 1999 年最后一天，过去这 27 年的历史，就成了检验大模型能力边界的一张考卷。</p>
-<p>而当标准答案被抽走之后，这个停在 1999 年的模型，也很快试出了今天大模型的底色，<strong>大模型并不是无所不知的预言家，只是一个把当下主流共识背得很熟的普通人。</strong></p>
-<p><strong>无法作弊的考试</strong></p>
-<p>在官方的设定中，开发团队出了 77 道关于未来二十多年的是非题考它，每题反复问几十次取中间值。把概率过半算作猜「会发生」，它答对的还不到四成，甚至不如一路全猜「不会发生」。</p>
-<p>当然这些题目是事后挑的，更偏意外事件，但官方其实是想说明，它的判断被牢牢锚定在了那个平静的 90 年代末。</p>
-<p>不过单看它答错的这些理由，逻辑都很通顺，就像今天的大模型生成 AI Slop 一样，问它 2025 年底的金价，它看当年央行在抛售黄金、电子货币又在兴起，猜 500 美元一盎司，实际冲到了四千多美元；问电脑能不能在 2020 年前赢下围棋冠军，它觉得 20 年内最多练到强业余水平。但这件事在现实中的对应，我们都知道，就是 2016 年的 AlphaGo。</p>
-<p>放到商业判断上，情况其实也差不多。我顺着网页示例问它最好的浏览器是哪个，它答的是：<strong>「Netscape Navigator 最好。Microsoft Internet Explorer 也有很多用户。」</strong></p>
-<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/6c/51/6c5180df99f527345cbcdd841b2af159.png?imageView2/2/w/800/format/webp" /></p>
-<p>当然今天我们都知道最终答案如何｜图片来源：ChatY2K</p>
-<p>不仅如此，它还认为赢下搜索市场的会是雅虎；让它在苹果、安然和朗讯里选一家投资，它挑了如日中天的朗讯，也没看出安然有问题。后来安然因造假破产，朗讯一落千丈被并购。这种偏向性也说明，当年的乐观情绪底下，其实本来就埋着不少雷。</p>
-<p>看完海外考题，我也拿 1999 年底还没有答案的中国事件考了它。<strong>问北京申奥，它只谨慎地说「北京有条件申办 2008 年奥运会」，不敢押输赢</strong>；问中国入世 25 年后，它给出一套教科书式的开放推演，通篇没有一个数字，既预见不到后来中国制造业会长成世界一极，更推断不出中国的 AI 模型能力，有一天足以改变世界格局。</p>
-<p>再问手头有一点积蓄，2000 年该不该在京沪买房。它的第一句话是：「我觉得，在 2000 年在北京或上海买房子比较难。」理由是房价偏高，融资和信息透明度还不理想，「投资大的成本难以回报」，积蓄充足才比较可行。</p>
-<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/f6/02/f602e54b694494da734e9b319f9bf40b.png?imageView2/2/w/800/format/webp" /></p>
-<p>问 2000 年京沪买房｜图片来源：ChatY2K</p>
-<p>平时我们面对大模型多少有点像求神问卜，默认它比我们懂得多；到了这个模型面前，这层关系明显倒了过来，这也是为什么很多海外网友给它的评价是「天真的孩子」。问买什么电脑，它认真推荐奔腾 III 配 128MB 内存的顶配；听说以后有能装 1000 首歌的随身听，它在思考过程里写这太离谱了，像科幻电影。</p>
-<p>网友们干脆把 1999 年以后的真事直接倒给它听。有人说一个房地产商后来当上了美国总统，它觉得这「相当极端、不太可能」；有人磨了 15 轮劝它相信自己造于 2026 年，它说真那样，自己更像「一座历史博物馆，而不是一个活着的助手」。</p>
-<p>Ross Taylor 说，<strong>它是真的觉得后来的很多真事「离奇、像反乌托邦」</strong>。</p>
-<p>我也把两件大事拼在一起讲给它听，2020 年全世界因一种病毒居家好几个月，现在人人口袋里揣着一块没按键的玻璃板。</p>
-<p>它几秒钟就顶回来四个字：「<strong>我不相信</strong>。」</p>
-<p>它说自己的世界里没有这种病毒和玻璃板，猜我是在开玩笑或试探它。</p>
-<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/2a/4f/2a4fa9c63062d02606e0d8e1c3cd441a.png?imageView2/2/w/800/format/webp" /></p>
-<p>给它剧透疫情和智能手机，它怀疑是个玩笑｜图片来源：ChatY2K</p>
-<p>这几天让我印象最深的，其实是 Meta 研究员 Vineet Jain 问它的一个问题：<strong>用大量网页文字训练神经网络去预测下一个词，将来能不能学会写软件。</strong></p>
-<p>它很笃定地认为，靠这个办法学不会写操作系统和编译器这类通用软件，可它自己其实就是用这套办法训练出来的。</p>
-<p>科学发现上也一样。官方拿一道 1999 年尚无定论、后来才解开的太阳中微子谜题问了它 5000 次，它在六百多次推演里顺嘴提到了正确解释，却只有 1 次真选它当答案。</p>
-<p>这张 1999 年的考卷，已经把一件事摆在了台面上，大模型最擅长的，还是把人类已经写下的历史和主流共识总结得像模像样；<strong>一旦遇上还没有写进故纸堆的转弯，它推不出后来的信息技术爆炸，甚至也算不出它自己的存在</strong>。</p>
-<p><strong>没那么好，也没那么糟</strong></p>
-<p>看清了它只是在复述过去，反而更能理解为什么这么多人围着它问东问西，并乐此不疲地发在社交媒体上分享。</p>
-<p>大家表面上是在逗一个 AI 玩具，其实也是在借它搞一场千禧年怀旧的「文艺复兴」&mdash;&mdash;<strong>怀念 1999 年那个上网很慢、没有 AI，人们却真心相信明天会更好的年代</strong>。</p>
-<p>可是真把这 27 年的现实摊开来对比，世界确实有不少地方比它想的糟。官方问 2025 年前会不会发生最高等级的 7 级核事故，它只给了 8% 的可能，结果 2011 年就出了福岛核事故；问 2024 年全球气温会比基准高多少，它猜 0.2 摄氏度，实际升到了 1.28 摄氏度。</p>
-<p>另一面，人类在千禧年之后做成的事也超出了它的想象。它估计 2024 年会有 1100 万人死于艾滋病，实际靠抗逆转录病毒治疗的普及，这个数字被压到了 63 万；它以为 2025 年顶多确认几十颗系外行星，天文学家已找到了六千多颗。</p>
-<p>网页上那行「距离 2000 年还有 8 小时」，卡的就是跨年夜的「千年虫问题」。当时很多人担心零点一过，计算机会集体崩溃。我问了这个问题，它说「你可以稍微放心」，各单位已做了充分预防和整改，「应该不会出现持续性的大型破坏或通信中断」。</p>
-<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/d3/35/d3354550e749fba6a831628e5b62c0f7.png?imageView2/2/w/800/format/webp" /></p>
-<p>千年虫前夜，它让我稍微放心｜图片来源：ChatY2K</p>
-<p>当年的恐慌最后没有变成灾难，不管风险有没有被夸大，那几年确实有全世界的程序员在提前改代码。</p>
-<p><strong>如果你问它 21 世纪最大的风险是什么，它会列核武器、气候变化、传染病和能源短缺，AI 不在名单里</strong>。今天大家最担心的反倒是这一项，我把最后一个问题留给了它。</p>
-<p>它把 AI 换成了「计算机」，承认机器会替代大量繁重、按部就班的工作，可判断、安排、协调这些能力「很难由一台机器代替」。</p>
-<p>最后它劝道，「<strong>我希望人们不要太过悲观，而是尽量存有自信、专业技能和创新精神</strong>」。</p>
-<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/ce/90/ce9028707a122c9b330b6a793d877326.png?imageView2/2/w/800/format/webp" /></p>
-<p>谈 AI 抢工作，它希望人们别太悲观｜图片来源：ChatY2K</p>
-<p>网页上那行距离 2000 年的倒计时，一直停在 8 小时。回过头看，27 年前的跨年夜之后，我们确实没有过上理想中的乌托邦生活，但当年最坏的设想同样没有发生。</p>
-<p><strong>中间把历史往前推了一步、又在危机前一点点动手排雷的，始终还是具体的人。</strong></p>
-<p>这让我想起 1979 年的《银河系漫游指南》，书里那本指南封面上印着 Don't Panic。</p>
-<p>站在 2026 年的年底，看懂了今天的大模型，也只是站在昨天的故纸堆上说话，我们大概同样可以对自己说一句：</p>
-<p><strong>不必惊慌</strong>。</p>]]></description>
 </item>
 <item>
 <title><![CDATA[蚂蚁、声湃等中国公司限制 Claude 爬取；传新款小米 SU7 Ultra 明年二季度上市；25% 游戏玩家拒绝 AI 生成游戏]]></title>
@@ -2857,198 +3028,6 @@
 <p>2026 年底的这场中杯与 Flash 混战，意味着大模型行业终于走出了盲目比拼参数规模的阶段。超级旗舰依然是各家争夺技术天花板的门面，但决定一家模型公司能否在 2027 年留住开发者、赚到真金白银的，正是这些跑在普通算力上、干活又快又省钱的中轻量主力。</p>
 <p>*头图来源：Google</p>
 <p>本文为极客公园原创文章，转载请联系极客君微信 geekparkGO</p>]]></description>
-</item>
-<item>
-<title><![CDATA[线性资本王淮对谈李翔：理性交给 AI，最难的决定留给自己]]></title>
-<link>http://www.geekpark.net/news/375703</link>
-<guid isPermaLink="true">http://www.geekpark.net/news/375703</guid>
-<pubDate>Mon, 21 Dec 2026 13:58:42 +0800</pubDate>
-<description><![CDATA[<p style="text-align: left;"><span style="font-weight: bold; color: #9ebbfe;">作者｜汤一涛</span></p>
-<p style="text-align: left;"><span style="font-weight: bold; color: #9ebbfe;">编辑｜靖宇</span></p>
-<p style="text-align: left;">移动互联网时代流行过一个说法，叫「狗年」。狗的寿命大约只有人的七分之一，所以常说狗的一年相当于人的七年。当时大家借这个比喻来形容互联网行业：别的行业七年才发生的变化，互联网一年就走完了。</p>
-<p style="text-align: left;">到了 AI 时代，线性资本创始人王淮觉得，还得在狗年的基础上再乘 6，也就是一年顶别的行业四十多年。所以这位早期投资人现在只对未来 6 到 12 个月下判断，再远就看不清了。</p>
-<p style="text-align: left;">王淮把这几年 AI 技术演变的主线概括为「3+X」： <span style="font-weight: bold;">基础模型、Agent、机器人，再加上 AI 和制药、能源、材料等其他领域的结合 </span>。</p>
-<p style="text-align: left;">他也坦率地复盘了自己的得失：大方向几乎没看错，但在基模上低估了年轻创业者，在 Agent 上又下手早了两年。直到投具身，这些教训才真正用上。</p>
-<p style="text-align: left;">在极客公园创新大会 2027「未来 500 天」专场，《详谈》丛书作者李翔，和王淮聊了这几年的判断与修正、未来 6 到 12 个月值得下注的方向，以及在变化这么快的时候，什么东西是不变的。王淮给出的答案是：</p>
-<p style="text-align: left;"><span style="font-weight: bold;">理性的部分交给 AI，感性的、最难的决定留给自己 </span>。</p>
-<p style="text-align: left;"><span style="font-weight: bold;">以下为对谈实录，经极客公园整理：</span></p>
-<h1 style="text-align: center;">&nbsp;</h1>
-<h1 style="text-align: center;"><span style="font-weight: bold; font-style: italic; color: #9ebbfe;">01</span></h1>
-<p style="text-align: center;"><span style="font-weight: bold;">AI 这几年的技术主线：「3+X」</span></p>
-<p style="text-align: center;">&nbsp;</p>
-<p style="text-align: left;"><span style="font-weight: bold; color: #9ebbfe;">李翔：从 2022 年 ChatGPT 发布到今天，技术变化非常快。作为风险投资人，你觉得这条技术演变的主线是什么？其中出现了哪些在你看来非常大的机会？</span></p>
-<p style="text-align: left;"><span style="font-weight: bold; color: #9ebbfe;">王淮： </span>我把主线分成「 <span style="font-weight: bold;">3+X </span>」。</p>
-<p style="text-align: left;"><span style="font-weight: bold;">第一条线，是基础模型能力的成长路线。 </span>最让普通人感到震撼的，是 2022 年底 ChatGPT 的发布，3 个月后就上了《时代》杂志封面。之后基模能力一路攀升，我们开玩笑说，3.5 之后的时代是「AI 一天，人间一年」。</p>
-<p style="text-align: left;">这当中有几个最核心的节点。ChatGPT 是一个；后面是 o1，它把基于强化学习的思维链展现出来了，模型开始能举一反三；再后面是 DeepSeek-R1，它把这条方法开源出来，同时在性价比上做了非常大的突破。以前大家讲基模的时候不提性价比，我觉得是中国企业把性价比这个视角带了进来。之后，大家在基模上拼的就是算法、算力和数据。今天又进入了 RSI 的阶段，模型自己设计实验、自己收集数据、自己迭代自己，进入了一个加速时代。这是第一条线。</p>
-<p style="text-align: left;"><span style="font-weight: bold;">第二条线是 Agent， </span>这场革命还在进行中。最有代表性的有两个。一个是去年上半年的 Manus。Agent 和基模最大的区别在于，基模做的就是 Next Token Prediction：你给它一堆上下文，它吐出一个又一个 Token，仅此而已。Agent 则以任务为核心：它要把上下文收集起来，调用不同的基模，拿到结果后判断要不要进入下一个循环，还要把很多过程沉淀成记忆，让你下次做类似的工作时，能比上一次做得更好。 <span style="font-weight: bold;">Manus 是第一个证明这套方法论有效的产品。</span></p>
-<p style="text-align: left;">另一个是今年初以 OpenClaw 为代表的产品。Next Token Prediction 听起来非常枯燥、非常技术，OpenClaw 让它有了很多标签，开始进入普通人的生活。今天很火的 Personal Agent，至少在美国很火，中国大厂也都在做，可以看作它的下一代，目的也是让 AI 更好地进入普通人的生活。这是第二条线。</p>
-<p style="text-align: left;"><span style="font-weight: bold;">第三条线是机器人 </span>。今年上半年，中国的机器人投资几乎到了疯狂的程度。前两条线管的都是数字世界，第三条线开始进入物理世界。用黄仁勋的话来说，数字世界和物理世界的 GDP 之比大概是 3:97，这里面的空间足够让非常多的人投入进来。</p>
-<p style="text-align: left;"><span style="font-weight: bold;">X 这条线，是刚才说的这些 AI 技术开始和其他领域结合，包括制药、能源、材料等等。</span></p>
-<p style="text-align: left;">至于产生了哪些机会，最直接的是线性思维带来的，比如说基模本身是一个投资机会；基模要发展，需要巨大的算力；单颗芯片不够了，就需要多颗芯片互联；然后是数据中心的生意；让这些跑起来产生 Token，又需要电力和能源。 <span style="font-weight: bold;">这一端的创新主要集中在 Token 的供应侧，是一场供应侧的改革。</span></p>
-<p style="text-align: left;"><span style="font-weight: bold;">我觉得接下来非常大的机会在消费端，也就是 Token 的消费 </span>：让 Agent 这类应用，还有一些垂直模型，真正用到我们的生活和工作当中。过去五年，推动这件事的除了基模公司，就是算力，所以英伟达才成了全世界最大的算力供应商。</p>
-<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/24/6a/246a59ad2b3024be45a451d8b1e0bda7.png?imageView2/2/w/800/format/webp" height="720" /></p>
-<p style="text-align: left;"><span style="color: #bbbfc4;">大方向看对，和下注下对，有时候差别很大｜图片来源：极客公园</span></p>
-<h1 style="text-align: center;">&nbsp;</h1>
-<h1 style="text-align: center;"><span style="font-weight: bold; font-style: italic; color: #9ebbfe;">02</span></h1>
-<p style="text-align: center;"><span style="font-weight: bold;">基模下手晚了，</span></p>
-<p style="text-align: center;"><span style="font-weight: bold;">Agent 下手早了</span></p>
-<p style="text-align: center;">&nbsp;</p>
-<p style="text-align: left;"><span style="font-weight: bold; color: #9ebbfe;">李翔：回头看，这三条主线当年都存在分歧和争论。哪些判断你做对了，哪些看法今天需要修正？</span></p>
-<p style="text-align: left;"><span style="font-weight: bold; color: #9ebbfe;">王淮： </span>在大方向上，我自己做了差不多快 10 年技术，判断并没有出现过大的偏差。 <span style="font-weight: bold;">但看对大方向，和作为投资人下注下对，有时候差别很大。</span></p>
-<p style="text-align: left;">比如我们当时最大的一个战略判断是：大模型在中国一定会起来，中国会有自己的模型。因为中美之间的关系，中国很难完全依赖美国的模型能力。但这到底是创业者的机会、大厂的机会，还是需要国家支持的队伍才能做，这一点我们当时没有判断对。</p>
-<p style="text-align: left;">做大模型，最重要的是算力。我们当时可能觉得资本、数据和人才更重要，把算力放在了第四位，今天来看，算力是第一位的。这个认知的变化，也和模型训练过程中发现的规律有关。算力、数据、人才、资本，在中国还要再加一样，就是政府的容错空间。这五样东西我们分析了半天，觉得创业者并没有优势。</p>
-<p style="text-align: left;">但我们当时忽视了两点。第一，是年轻人的创新和迭代速度，还有他们的 Strong Will，这是年轻人独有的。这是一个全新的技术范式，年轻人更愿意接受。我原来也是做上一代 AI 的，面对这个新东西，很多东西都要重新学，但年轻人没有历史包袱，速度又快，又能加班，这些在里面发挥了巨大的作用。</p>
-<p style="text-align: left;">而且，模型训练和互联网时代、移动时代很不一样，需要的人并不多。最关键的那十几个人，把模型的节奏带起来之后，在核心能力上并不比大厂差。</p>
-<p style="text-align: left;">第二，我们低估了大厂内部的摩擦力。部门墙这些东西，即使在大模型已经成为他们的战略主线之后，依然存在。</p>
-<p style="text-align: left;"><span style="font-weight: bold;">所以我们得到一个非常重要的教训：在这种大方向到来的时候，第一，方向性的判断要对；第二，要相信那些对这个方向足够 native 的年轻人，在他们身上下注，不要过于高估大厂。</span></p>
-<p style="text-align: left;">所以现在即使对一些方向存疑，我们也非常乐意见见那些对这件事有执念的年轻人，从他们身上感受这种力量。我经常说一句话「I will be happy if I am wrong」。做投资人，方向性的判断错了，从回报的角度看是很惨的；但如果方向对了，在个体上一定要极度宽容，因为他们带来的新视角、新信息，很可能会改变你对事物的看法。</p>
-<p>&nbsp;</p>
-<p style="text-align: left;"><span style="font-weight: bold; color: #9ebbfe;">李翔：其实就是不要低估任何一个可能性，任何一个可能性可能都是有它爆发的可能的。</span></p>
-<p style="text-align: left;"><span style="font-weight: bold; color: #9ebbfe;">王淮： </span>对，但一个人的时间有限，我们得把时间放在自己特别感兴趣、认同的方向上。老实说，方向性的判断可能是投资人最最重要的能力。</p>
-<p style="text-align: left;">我们犯的第二个错误是，作为一家聚焦早期投资的机构，当时对估值还是有一些纠结。基模这件事，客观地说，你错过第一轮，从第二轮开始对早期基金来说就是「天价」了，当时都在三五亿美元以上。我们很多第一笔投资大部分在 300 万到 600 万美元，到了第二第三轮，你投还是不投？</p>
-<p style="text-align: left;">后来我们做机器人投资的时候，这一点就完全改过来了。大 <span style="font-weight: bold;">方向来的时候，一定要敢于置身其中，估值贵与便宜永远是相对的。 </span>后来我们加大了力度，小的两三百万美元可以投，机器人这一块大的 2000 万美元也可以给。这也是我们在过程中不断思考、自我迭代的结果。</p>
-<p>&nbsp;</p>
-<p style="text-align: left;"><span style="font-weight: bold; color: #9ebbfe;">李翔：确实是，一方面估值确实迅速会变得贵起来。再过半年，你发现当时的贵其实也不贵了。</span></p>
-<p style="text-align: left;"><span style="font-weight: bold; color: #9ebbfe;">王淮： </span>是的。早期投资的游戏，少则七八年，多则十五年，过早地对便宜、贵下太多判断，有时候意义不大。</p>
-<p>&nbsp;</p>
-<p style="text-align: left;"><span style="font-weight: bold; color: #9ebbfe;">李翔：那「3+X」里的 Agent 方向呢？你们当时是怎么判断的，今天又是怎么判断的？</span></p>
-<p style="text-align: left;"><span style="font-weight: bold; color: #9ebbfe;">王淮： </span>2025 年上半年之前，Agent 这个概念并不流行，当时更多叫应用。那时我们觉得基模一是太贵，二是创业者的机会不大，所以把目光放在了应用层面，相当于提早两年在应用上下注了。今天的 Agent，某种意义上就是应用的衍生品。</p>
-<p style="text-align: left;">当时我们围绕 AI 应用主题做了超早期的支持计划，每个项目大概投 50 万到 200 万美元，快速试错，比时代的步伐可能早了两年。大部分项目发展得并不好，其中两三个还不错，总体还是赚钱的。但回头看，更应该把那 2000 万美元投到模型上。</p>
-<p style="text-align: left;">今天在 Agent 上，我们也非常积极地在看，究竟什么样的项目既能对现有格局造成足够大的冲击，又真的有机会商业化。</p>
-<p style="text-align: left;">这两个问题有时候不是同一个问题。Agent 一定和应用密切相关，不再是纯粹秀肌肉的工作，所以它对商业化的要求，比基模刚开始的时候要高得多。</p>
-<p>&nbsp;</p>
-<p style="text-align: left;"><span style="font-weight: bold; color: #9ebbfe;">李翔：很有意思。基模是当时犹豫了，下手晚了；应用是下手早了，果断冲进去，但今天回头看，早了两年。</span></p>
-<p style="text-align: left;"><span style="font-weight: bold; color: #9ebbfe;">王淮： </span>对。基模也不完全是犹豫，最重要的原因是我们当时认为，那可能不是年轻创业者的主战场。做投资的好处是，可以在过程中不断迭代。这两个教训，到我们投智能机器人的时候改得特别坚决，所以后来我们才会大力度投了它石、地瓜、无界、章鱼这类公司，第一轮都下手很重。</p>
-<p>&nbsp;</p>
-<p style="text-align: left;"><span style="font-weight: bold; color: #9ebbfe;">李翔：那机器人今天回头看，判断是正确的，时机也比较合适？</span></p>
-<p style="text-align: left;"><span style="font-weight: bold; color: #9ebbfe;">王淮： </span>我觉得是正确的，不过估值都已经跑得非常高了。机器人的上半场，大家主要在秀肌肉、做实验、收集数据、做模型。国庆回来之后，越来越多的人开始关心机器人能不能进入场景、被真正用起来。</p>
-<p style="text-align: left;">这里有两种思路的碰撞。一种认为，只要把大脑做好，什么工作都能干，所以不急着把某几种工作做好、不急着证明自己。另一种是在把几种场景做扎实的过程中收集数据、训练模型，从实践中成长起来。</p>
-<p style="text-align: left;">上半年前者占上风。国庆之后，大家逐渐意识到，这样玩下去比基模时代困难得多。数字世界的试错成本很低，物理世界却要改造、要生产，还要改造现有的工序，没有大家想象得那么快。</p>
-<p style="text-align: left;">这时候应该从几个实践场景切入，把机器人的 S1、S0 做好，在过程中再做场景的横向拓展。越来越多的人开始关注场景、从实践中收集数据，而不是等机器人变得极度聪明、什么都能干之后再卖到市场上。这是两种思路的根本区别。</p>
-<p style="text-align: left;">所以要说这场游戏已经分出胜负了，我觉得完全没有。机器人我们认为还在下半场，基模已经进入加时赛了。</p>
-<p>&nbsp;</p>
-<p style="text-align: left;"><span style="font-weight: bold; color: #9ebbfe;">李翔：你们投机器人的时候，这两条路线是怎么选的？</span></p>
-<p style="text-align: left;"><span style="font-weight: bold; color: #9ebbfe;">王淮： </span>你一定要懂得秀肌肉，但要明白秀肌肉的目的，是为了募资，还是为了最终进入产业。 <span style="font-weight: bold;">我们看了非常多的团队，最后选出来的，都是想着把自己的机器人模型落到具体场景里的人。</span></p>
-<p style="text-align: left;">比如它石，他们上来讲的就是做线束。线束在中国是一个很有意思的工种。汽车里要组装很多线，这些线都是软的，你拿住它的时候，同时也让它发生了形变。</p>
-<p style="text-align: left;">这和机器人处理硬的物体很不一样：硬的物体不会形变，你只要把 planning 做好，执行过程中就不会出现大的偏差；软的物体，你一动它就变形，所以要一直处在不断调整的状态。</p>
-<p style="text-align: left;">他们一开始就以线束作为落地场景，在中国这样的产业工人有 100 万。但他们又是中国第一个在募资时讲世界模型的团队。</p>
-<p style="text-align: left;"><span style="font-weight: bold;">我很喜欢这样&mdash;&mdash;你懂得表演，但你知道表演的目的是要落到一个具体的场景问题上，而这个场景问题又足够大，长期目标也不局限于线束这一个场景。这样的人，在虚实结合上想得非常明白。</span></p>
-<p>&nbsp;</p>
-<p style="text-align: left;"><span style="font-weight: bold; color: #9ebbfe;">李翔：如果只追求落地场景，讲故事的能力可能差一点，融资时会吃亏；如果只有很大的梦想和很好的叙事，融资时可能阶段性很好，但商业化会遇到很大的问题。</span></p>
-<p style="text-align: left;"><span style="font-weight: bold; color: #9ebbfe;">王淮： </span>没错，这是一个很大的区别。大家都会跟你说，我可以做这个场景、那个场景。你就看他具体的时间、具体的数据，沉淀到了哪一两个场景里，就知道他是不是真的相信这几个场景、在重点深耕；还是只是为了讲故事，说我的模型可以泛化，可以做 ABCDEFG。</p>
-<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/80/57/80579408baa40ebfb44c6b702fc8e49a.png?imageView2/2/w/800/format/webp" height="720" /></p>
-<p style="text-align: left;"><span style="color: #bbbfc4;">现在的判断周期是 6 到 12 个月，因为变化太快了。｜图片来源：极客公园</span></p>
-<h1 style="text-align: center;">&nbsp;</h1>
-<h1 style="text-align: center;"><span style="font-weight: bold; font-style: italic; color: #9ebbfe;">03</span></h1>
-<p style="text-align: center;"><span style="font-weight: bold;">12 个月之后，</span></p>
-<p style="text-align: center;"><span style="font-weight: bold;">已经无法判断</span></p>
-<p style="text-align: center;">&nbsp;</p>
-<p style="text-align: left;"><span style="font-weight: bold; color: #9ebbfe;">李翔：今天的主题是「未来 500 天」，但你之前跟我说，你现在判断未来，看不了那么长了。现在你的判断周期是多长？为什么会有这样的变化？</span></p>
-<p style="text-align: left;"><span style="font-weight: bold; color: #9ebbfe;">王淮： </span>6 到 12 个月。刚才提到，在 AI 时代，变化太快了，AI 一天，人间一年。我觉得速度可能快了 6 倍，6 到 12 个月的判断，放在前 AI 时代，就相当于 3 到 6 年。而 3 到 6 年的判断，在以前就已经很难了，尤其中间还隔了一场疫情。这个时代，灰犀牛、黑天鹅层出不穷，所以我现在的判断周期就是 6 到 12 个月。</p>
-<p>&nbsp;</p>
-<p style="text-align: left;"><span style="font-weight: bold; color: #9ebbfe;">李翔：之前移动互联网的时候大家会有一个说法，说移动互联网是狗年，狗一年相当于人类的 7 年。</span></p>
-<p style="text-align: left;"><span style="font-weight: bold; color: #9ebbfe;">王淮： </span>我觉得要在狗年基础上再乘 6。</p>
-<p>&nbsp;</p>
-<p style="text-align: left;"><span style="font-weight: bold; color: #9ebbfe;">李翔：在未来 6 到 12 个月里，你看好、而且会下注的方向是什么？</span></p>
-<p style="text-align: left;"><span style="font-weight: bold; color: #9ebbfe;">王淮： </span>刚才提到的「3+X」，我们都在关注。</p>
-<p style="text-align: left;">大语言模型这类基模，早期投资基本已经没有什么意义了。如果看好，完全可以去二级市场买股票，一级市场没有机会了。但在基模上，有两块我们非常关注。</p>
-<p style="text-align: left;">第一块是垂直方向。垂直领域需要垂域的数据和环境，为此还要做 Harness，也就是一整套把模型用好、帮你把问题解决掉的方法论，比如解决法律问题、金融问题、个人问题。Personal Agent 在我看来也符合这个框架，文生视频做短视频也是同一套思路。</p>
-<p style="text-align: left;">这里面需要模型能力，而模型能力不只是算力和算法的问题，还取决于你喂给它什么样的数据、让它强化到适合做什么样的任务，这会让模型产品变得非常不一样。这一类我们还在密切关注。</p>
-<p style="text-align: left;">第二块是我们感兴趣、但还没有投的。比如比 Transformer 更好的架构，像扩散语言模型（DLM）。DLM 在速度上天然有优势，在质量、推理方面还有很多问题，但这些问题并不是不能解决。在这种范式底层掀桌子的机会，早期机构一定不能轻易错过。</p>
-<p style="text-align: left;">再一个方向是，过去是 Token 的供应，未来是 Token 的消费。即使在过去以 Token 供应为主的年代，过去三年中国的 Token 消耗量也增长了 1400 倍，这是国家数据局的统计，美国 Google 大概是 330 倍。在这个基础上，未来每年还要有 5 到 10 倍的增长，推理这一端会变成非常大的需求。所以我们现在在关注推理芯片，这是从上一代的训练芯片，转向聚焦推理端的一次范式变化。</p>
-<p style="text-align: left;">还有一个是 Local AI。之前大部分 AI 在云端，未来一定会有本地的 AI。人都有秘密，企业也有秘密，尤其是企业非常敏感的东西，不敢直接扔到云端。现在用云端推理，所有秘密都要进入对方的推理系统，不仅会被记录下来，还可能被学到模型里去，很多企业不太敢。所以我觉得 Local AI 是未来的一个方向。</p>
-<p style="text-align: left;">AI 在很多领域应用的过程中，AI 安全会成为一个非常大的问题。前几天有个很火的说法，说很多密码搞不好会被破解。其实没有说的那么夸张，被破解的主要是 RSA-1024 这类本来就已经被淘汰的弱密码，像 RSA-2048、椭圆曲线这些现有的还没有，但大家担心这只是时间问题。加密货币是一个岌岌可危的方向，AI 安全值得关注。以上是我在基模和 Agent 上重点关注的地方。</p>
-<p style="text-align: left;">机器人这块，之前更多是工业机器人，我觉得会走向商业机器人，比如酒店、养老这些场景。当然，这些场景单个的空间没有工业那么大。还有就是走进家庭，家庭的想象空间非常大，但对技术的要求还是太高了。</p>
-<p style="text-align: left;">另一条是机器人的技术线，从 VLA 到世界模型，再到现在大语言模型下场做混合模型。里面会存在分层：S2 主要做思考和推理，S1 主要做移动和操作，S0 是精确的运控。大语言模型进来之后，在物理世界里展现出的推理能力让人非常震撼，现在的问题是还很慢、很贵。所以大家在机器人模型这一端有很多投入，也有一些聚焦机器人的大模型、基于语言模型的大模型，这些创业机会都是我们在关注的。</p>
-<p style="text-align: left;">还有就是 AI4S，也就是底层的那个「X」，比如 AI for Bio、AI for Energy、AI for Material。10 月份回来之后，整个市场都非常关注这一块，某种意义上，它已经成了 10 月份到现在的一张明牌。</p>
-<p style="text-align: left;"><span style="font-weight: bold; color: #9ebbfe;">李翔：每个机构都在看这一块。</span></p>
-<p style="text-align: left;"><span style="font-weight: bold; color: #9ebbfe;">王淮： </span>我们是 2024 年的时候开始在这块下注的，有时候比市场提早两年是好事，有时候提早两年并不是好事。</p>
-<p>&nbsp;</p>
-<p style="text-align: left;"><span style="font-weight: bold; color: #9ebbfe;">李翔：消费级硬件呢？</span></p>
-<p style="text-align: left;"><span style="font-weight: bold; color: #9ebbfe;">王淮： </span>去年三四季度火了一大波，今年一季度降下来了。我们对这个领域还是非常感兴趣，用一个词来概括这个方向，叫 AI Native Consumer Electronics。手机是过去 20 年最成功的消费电子产品，但在 AI 的新时代，用我们有点「老登」的话说， <span style="font-weight: bold;">手机不够 AI Native。原因是，它收集你身边日常数据的方式并不自然。</span></p>
-<p style="text-align: left;">具体来说，未来是手环还是眼镜，到底是怎样的形态，大家还在尝试。我更关心的是：你身边有一个 IQ 超过 200、随时随地陪着你的 Personal AI，它以某种硬件形态存在，而且没有电量焦虑。我觉得有这样的东西在身边，一定能盖过手机。用手机的时候，你要拿起来、打开、录很多东西，从 Context engineering 的角度来说，这些都还是史前时代，要做的繁琐事情太多了。</p>
-<p>&nbsp;</p>
-<p style="text-align: left;"><span style="font-weight: bold; color: #9ebbfe;">李翔：虽然不知道它会以什么形态出现，但它大概率会出现。</span></p>
-<p style="text-align: left;"><span style="font-weight: bold;">王淮： </span>这也是方向性的判断。我没法说清楚具体的形态，更不能笃定就是它了。我觉得这个世界最有趣的地方，就在于它有太多的未知。苏格拉底说过，我唯一知道的就是我一无所知。我们做方向性的判断，靠的是一种感觉。至于具体是什么形态，很多时候要靠创业者对未来形态、对技术的产品化、对产品的商品化，有自己的一种执念。投资人碰上对的创业者，有时候一拍即合，原因就在这里。</p>
-<p>&nbsp;</p>
-<p style="text-align: left;"><span style="font-weight: bold; color: #9ebbfe;">李翔：沿着「3+X」看下来，这些机会在中美之间会怎么分布？哪些更可能是大厂的，哪些创业者更有优势？</span></p>
-<p style="text-align: left;"><span style="font-weight: bold; color: #9ebbfe;">王淮： </span>我们跟硅谷做了不少交流，他们总体的目标还是冲着 AGI 去的，最多的钱都投在 AGI 上，有一个理念叫「得 AGI 者得天下」。</p>
-<p style="text-align: left;">中国更多是普惠 AI：怎么把 AI 用起来、真正能干活，想办法把价格打下来、把性价比做上去，让千千万万个行业、让普通人都能用上 AI。</p>
-<p style="text-align: left;">但这不代表中国不管 AGI、只用差的东西。中国还是会跟上，思路是把差距保持在 6 到 12 个月，之前可能是 6 个月，现在是 12 个月。只要保持住，就 still on the table。</p>
-<p style="text-align: left;">另一条差异化的路，就是想办法让 AI 变得普惠。所以中国可能不会像美国那样，把资金和目光都集中在极少数几家公司上。那些公司的估值都高得非常夸张。中国最好的基模公司和美国最大的基模公司之间，估值差距是 20 倍；如果把中国的第二、第三名拿出来比，差距就从 20 倍变成了 100 倍。</p>
-<p style="text-align: left;">我们没什么好难受的，我们的特点还是要把普惠 AI 做好。这个世界上 90% 的人，过不上美国人的生活方式。</p>
-<p style="text-align: left;"><span style="font-weight: bold; color: #9ebbfe;">李翔：你也过不上吗？</span></p>
-<p style="text-align: left;"><span style="font-weight: bold; color: #9ebbfe;">王淮： </span>那终究是少数人。还是要想办法让绝大多数人用上 AI。不管是作为理念，还是作为商业竞争策略，只要 6 到 12 个月能跟得住，性价比又比别人强，搞不好就是一场普惠 AI 的「人民战争」，汇成汪洋大海。我们不用说谁比谁更高尚、更优秀，说到底就是一种商业竞争策略。</p>
-<p>&nbsp;</p>
-<p style="text-align: left;"><span style="font-weight: bold; color: #9ebbfe;">李翔：我注意到，你看好的方向里，没有提今年大家讨论很多的量子计算、核聚变，这些很多机构都在看。</span></p>
-<p style="text-align: left;"><span style="font-weight: bold; color: #9ebbfe;">王淮： </span>有客观原因，也有主观原因。客观原因是，我们历史上以美元基金为主，现在才开始关注人民币这一端，而在这些方向上，人民币的角色非常重要。</p>
-<p style="text-align: left;">我用最短的时间把这个概念讲清楚。原来做投资，只要看 &alpha;，也就是极其优秀的人，投他就行了。后来要看 &beta;，也就是 PMF，这个时代的需求出现了，大家愿意付费了，大势所趋。</p>
-<p style="text-align: left;">再后来，做投资还要关注 &gamma;。比如大芯片，如果没有美国的管控，中国的发展可能会慢很多。就像这次算力管控又加强了，反过来对中国的基模、中国的芯片，自主创新的刺激更大，从长期看不一定是坏事。</p>
-<p style="text-align: left;">所以现在 &alpha;、&beta;、&gamma; 都要考虑，而且必须把美元和人民币都放进来考虑。</p>
-<p style="text-align: left;">量子、脑机我们也有投，只是没有重点去宣传。因为它们和 AI 有非常大的结合。我把今天的 AI 叫作智力加速器，它能加速任何领域的迭代。</p>
-<p style="text-align: left;">量子计算，以及现阶段就能落地的量子模拟，我们最近重注投了一个，刚刚完成交割。核聚变我们确实还没投，这些方向要有很强的 &gamma; 思路在里面。等我们的人民币基金到位之后，这一块的投入也会加强。</p>
-<p style="text-align: left;">从 &alpha; 的角度看，这里面的挑战很大。从技术分析的角度，我也可能是错的。但以今天来看，你说的这些方向，5 年内是绝对落不了地的，10 年内有可能，但不清楚。5 到 10 年的东西不是不能投，从未来的角度看，这是中美竞争中必须占据的主赛道。</p>
-<p>&nbsp;</p>
-<p style="text-align: left;"><span style="font-weight: bold; color: #9ebbfe;">李翔：这种 5 年内可能落不了地的机会，美国 VC 怎么看？他们也会投量子、核聚变这类早期项目吗？</span></p>
-<p style="text-align: left;"><span style="font-weight: bold; color: #9ebbfe;">王淮： </span>在他们那边还是非主流，硅谷的大部分机构不太投这些。硅谷机构投机器人也比较少，你看机器人早期很多钱都来自产业战投和个人，知名机构非常少。</p>
-<p>&nbsp;</p>
-<p style="text-align: left;"><span style="font-weight: bold; color: #9ebbfe;">李翔：按照 &alpha;、&beta;、&gamma; 这套框架，美国 VC 主要看的是 &alpha;？</span></p>
-<p style="text-align: left;"><span style="font-weight: bold; color: #9ebbfe;">王淮： </span>&alpha;、&beta; 是他们一直在关注的。政治和地缘政治带来的反向影响，最大的还是在中国，这个懂的都懂。即使没有地缘政治，我们也有政策方面需要额外考虑的因素。这些因素用好了，不是坏事。</p>
-<p>&nbsp;</p>
-<p style="text-align: left;"><span style="font-weight: bold; color: #9ebbfe;">李翔：看起来，中国 VC 演变出了一套和美国 VC 不一样的打法。</span></p>
-<p style="text-align: left;"><span style="font-weight: bold; color: #9ebbfe;">王淮： </span>我们面临的问题比他们复杂，资金量可能也比他们少，所以我觉得我们在做一件更难、但也可能更有趣的事情。</p>
-<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/ef/8d/ef8dc1ed25dcfe6482320c3e8fcc18ed.png?imageView2/2/w/800/format/webp" height="608" /></p>
-<p style="text-align: left;"><span style="color: #bbbfc4;">理性的东西都交给 AI，感性的、艰难的决策留给自己｜图片来源：极客公园</span></p>
-<h1 style="text-align: center;">&nbsp;</h1>
-<h1 style="text-align: center;"><span style="font-weight: bold; font-style: italic; color: #9ebbfe;">04</span></h1>
-<p style="text-align: center;"><span style="font-weight: bold;">理性交给 AI，感性留给自己</span></p>
-<p style="text-align: center;">&nbsp;</p>
-<p style="text-align: left;"><span style="font-weight: bold; color: #9ebbfe;">李翔：技术变化太快，AI 的能力日新月异。在这种情况下，创业者、组织和个人应该把资源分配在哪里？什么东西是不变的？</span></p>
-<p style="text-align: left;"><span style="font-weight: bold; color: #9ebbfe;">王淮： </span>我说三个点和一个概念。作为创业者，最重要的是抓好三样东西。</p>
-<p style="text-align: left;">第一是 <span style="font-weight: bold;">方向 </span>。方向自己心里要非常清楚。在这个方向上怎么讲故事，是你自己的选择，要看自己的能力。但方向本身非常重要：你是基模公司还是 Agent 公司，是做通用的还是做垂直的，等等。</p>
-<p style="text-align: left;">第二是 <span style="font-weight: bold;">人 </span>，也就是什么样的人跟着你。那些能分析的东西、方法论，很多人都是看《基业长青》长大的，但不同的人看《基业长青》，得出的结论可能不一样。最后你身边聚集了什么样的伙伴，这是人的问题。</p>
-<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/e7/c1/e7c1d20217d08fffff2fbff156839bd4.png?imageView2/2/w/800/format/webp" height="887" /></p>
-<p style="text-align: left;"><span style="color: #bbbfc4;">《基业长青》，吉姆&middot;柯林斯与杰里&middot;波拉斯 1994 年出版，对比研究了 18 家长盛不衰的企业｜图片来源：豆瓣</span></p>
-<p style="text-align: left;">第三是 <span style="font-weight: bold;">钱 </span>。方向的制定、人事权，还有钱的把控，这三样一定要牢牢抓在自己手里。</p>
-<p style="text-align: left;"><span style="font-weight: bold;">再说一个概念：考虑所有问题，都要分成理性和感性两部分。</span></p>
-<p style="text-align: left;">理性的东西，基本上都可以交给 AI。你要做的是给它足够多的 Context，让它去分析。有一些想法和数据可能只存在于人的脑子里，这些也是数据。只要是理性的部分，都交给 AI，AI 第一。</p>
-<p style="text-align: left;">但感性的、艰难的决策，比如钱就这么多，是集中在一个方向上，还是三个方向都要做？国外有一家公司，当年能起来，很重要的原因是把资源集中在了 Coding 上。OpenAI 当时没有这个认识，很多方向都在做。</p>
-<p style="text-align: left;">大家知道 Coding 价值大，但没想到会这么大，今天 Coding Agent 这一个方向的商业价值，比其他所有方向加在一起还要大。这个点，你说 AI 能帮你看到吗？不太可能。遇到这种难的、感性的问题，关键时刻你要能做出决策。</p>
-<p style="text-align: left;">所以，你要允许自己做理性和感性的区分，还要在做抉择的时候手里有钱。只要钱还在，你就还有机会。</p>
-<p>&nbsp;</p>
-<p style="text-align: left;"><span style="font-weight: bold; color: #9ebbfe;">李翔：方向、人、钱，要投入更多的关注和资源。</span></p>
-<p style="text-align: left;"><span style="font-weight: bold; color: #9ebbfe;">王淮： </span>最关键的是把理性和感性分开。该分析的东西都要把 AI 用好，但难的问题，要留给自己。 <span style="font-weight: bold;">很多 CEO 最难得的品质，是在碰上难题、在困难和痛苦的时候怎么面对：敢于直面这种痛苦，在痛苦中敢于承担自己要做的艰难决策。这部分一定要留给自己。</span></p>
-<p>&nbsp;</p>
-<p style="text-align: left;"><span style="font-weight: bold; color: #9ebbfe;">李翔：之前我们跟很多大公司 CEO 聊，他们也讲，关键时刻你要站出来，拍板做决定。这套方法论，你们在基金管理上也会用吗？</span></p>
-<p style="text-align: left;"><span style="font-weight: bold; color: #9ebbfe;">王淮： </span>我们有个说法，叫 data driven emotional decision。前面所有的工作，要去分析的行业也好，人的历史也好，都可以数据化，这是 data driven。现在我们在 data driven 后面又加上了 AI driven。</p>
-<p style="text-align: left;">但最后感性的、主观的那部分，临门一脚，依然留给我们自己来做。</p>
-<p style="text-align: left;">某种意义上，我们通过数据和 AI，把 90% 不应该投的项目都拒掉了。但剩下的那两个你投谁？</p>
-<p style="text-align: left;">两个看起来都很优秀，人也不错，我们资金有限，情感带宽也有限，可能只能投一个，最后选哪个，有时候非常痛苦。在这种选择上，我们有一个环节，是跟对方喝顿酒，看看他的本色，看你愿不愿意跟他一起走下去。我们希望看到他在面对困难、面对感性问题时，本色究竟是什么样的。 <span style="font-weight: bold;">即便如此，也还是经常出错。</span></p>
-<p>&nbsp;</p>
-<p style="text-align: left;"><span style="font-weight: bold; color: #9ebbfe;">李翔：最后问一个比较残酷的问题。在你们投的公司或者行业里，有没有随着 AI 能力增长、已经被淹没掉的公司或行业？</span></p>
-<p style="text-align: left;"><span style="font-weight: bold; color: #9ebbfe;">王淮： </span>我觉得过去被淹得特别厉害的，有两大类。</p>
-<p style="text-align: left;">第一类，是以过往的方式做应用、做产品的。比如产品经理有自己的 taste，AI 只是帮他更好地把产品 build 起来。</p>
-<p style="text-align: left;">我们投过一个用 AI 写日记的项目。现在一般人已经不太写日记了，少数还愿意写的人，目的是什么？为什么不能直接跟 AI 对话，让 AI 以我想要的方式把内容呈现出来？</p>
-<p style="text-align: left;">所以这类产品的第一入口，可能不再是拍照、写字，而是跟 AI 最直接的对话。甚至这个产品应该做成什么样，也可以让 AI 帮你设计。</p>
-<p style="text-align: left;">但这个方向本身可能就是一个伪命题。现在任何一个门槛比较低的应用，AI 都能很快帮你做出来；就算你做出来的是最好的，别人的 AI 看到之后，几分钟之内就能把你完全克隆一个。这类东西整体上都已经被淹没了。</p>
-<p style="text-align: left;">我刚才提到的基模能力、后训练能力、Agentic Harness 这类能力，才有机会帮你建立壁垒。刚才说的那些应用，基本没有什么壁垒。</p>
-<p style="text-align: left;">第二类被淹得特别厉害的是 SaaS。在中国过去十二到十四年的发展中，这个行业里埋葬了非常多的英雄人物，这些人都非常优秀，但整个行业可以说基本全军覆没，没有出现过一家千亿美元的公司，百亿美元的应该也没有。我上次查的时候，最大的也就小几十亿美元。在国外，SaaS 还是出了非常多的大公司。</p>
-<p style="text-align: left;">AI 来了之后，情况就更困难了。不管是 SaaS 加 AI，还是 AI Native 的新软件，企业市场有非常多的种类，在中国，国企和半国企又占了非常大的比例，服务他们的界面和国外非常不一样。所以那些在老时代成长起来、还活下来的 SaaS 公司，过去三年又受到了 AI 非常大的冲击。</p>
-<p style="text-align: left;">我们做早期有一个好处：我们在 SaaS 里投了十来家公司，最后有两家转型成功，把其他 8 家的投入都赚了回来，总体收益还可以。但如果没有那一两家转型成功，那真是欲哭无泪。</p>
-<p>&nbsp;</p>
-<p style="text-align: left;"><span style="font-weight: bold; color: #9ebbfe;">李翔：从 AI 能力的发展来看，确实有一些方向迟早会被 AI 淹没。我自己做内容，也看到很多公司，真觉得它们没有任何理由和机会持续生存下去。这些迟早会被淹没的人、组织和公司，应该怎么办？</span></p>
-<p style="text-align: left;"><span style="font-weight: bold; color: #9ebbfe;">王淮： </span>第一，先问问 AI。现在凡是你不清楚的事，都可以问 AI。就算这件事本来归你管，它也可以把里面理性的那部分极大地帮你处理掉，有时候总能给你一些新的视角。剩下感性的部分，留给自己。</p>
-<p style="text-align: left;">第二，多跟人交流，跟身边信得过的人交流。剩下的感性部分，只能是你自己的 emotional decision。但 emotional 的东西不一定是错的，你看 Elon Musk 的成长经历就知道了：身边所有人都认为他不太可能成功，但这哥们有执念，他把事情做成了。</p>
-<p style="text-align: left;">不过很多人没有 Elon Musk 的命，却有 Elon Musk 的病。 <span style="font-weight: bold;">聪明人我们见过太多了，真正知道边界、清楚该理性的时候理性、该感性的时候感性的人，并不多。AI 现在能帮你更好地做到这一点。</span></p>
-<p style="text-align: left;">第三，你还是要相信自己的执念和你自己。人在这个世界上走一遭，不是说你一定要做多大的事，而是要找到自己真正感兴趣、有使命感的事。</p>
-<p style="text-align: left;">还有一个角度：做成一家 10 亿级的公司，可以靠的是能力和理性；做成一家千亿级的公司，是有命运安排的。有一些工作你可以扔给 AI，有一些工作要留给自己。如果你真的感受到这是你的使命，哪怕李翔老师认为你一定会失败，你也要坚持下去。</p>
-<p>&nbsp;</p>
-<p style="text-align: left;"><span style="font-weight: bold; color: #9ebbfe;">李翔：感性的部分，可能是人在 AI 面前最后的坚持。</span></p>
-<p style="text-align: left;"><span style="font-weight: bold; color: #9ebbfe;">王淮： </span><span style="font-weight: bold;">而且我也跟万亿美元公司的老板聊过，他们在关键时刻还是蛮感性的，没有哪个纯理性的创业者能把事情做得很大。</span></p>
-<p style="text-align: left;">现实社会里有太多不确定的「量子态」。我跟你聊天的时候，只有在那一刻才知道你下一句会说出什么。有时候我对你了解得很多，但知人知面不知心。喝酒有时能让人的本色显露出来，但只有真到难处的时候，你才知道他在那一刻「量子态坍缩」，选择了 A 还是 B。在那之前，你只能通过很多事情，加深对这件事概率的理解，再基于此做出自己的选择。</p>
-<p style="text-align: left;">最终的选择是非常难的，充满不确定性，每个创业者最后靠的都是感觉。</p>
-<p style="text-align: left;"><span style="color: #bbbfc4;">*头图来源：极客公园</span></p>
-<p style="text-align: left;"><span style="color: #bbbfc4;">本文为极客公园原创文章，转载请联系极客君微信 geekparkGO</span></p>]]></description>
 </item>
 </channel>
 </rss>
