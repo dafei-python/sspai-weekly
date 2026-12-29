@@ -6,8 +6,180 @@
 <atom:link href="https://dafei-python.github.io/sspai-weekly/geekpark.xml" rel="self" type="application/rss+xml"/>
 <description>极客公园（全文，图片为 800px webp 缩略图）</description>
 <language>zh-CN</language>
-<lastBuildDate>Tue, 29 Dec 2026 14:12:41 +0800</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 21:40:14 +0800</lastBuildDate>
 <ttl>60</ttl>
+<item>
+<title><![CDATA[法律 AI：面壁智法为自己挑选的一场极限考试]]></title>
+<link>http://www.geekpark.net/news/376116</link>
+<guid isPermaLink="true">http://www.geekpark.net/news/376116</guid>
+<pubDate>Tue, 29 Dec 2026 21:40:14 +0800</pubDate>
+<description><![CDATA[<section data-mpa-template="t">
+<section data-pm-slice="3 5 []">
+<section><strong>作者｜Cynthia</strong><strong><br /></strong></section>
+<section><strong>编辑｜郑玄</strong></section>
+<section><strong>&nbsp;</strong></section>
+</section>
+</section>
+<p>资本的嗅觉，总是比大众提前半拍感受到水温的变化。</p>
+<p>时间轴拉回过去四年，法律科技曾是大模型商业化浪潮中最具确定性的金矿。行业分析机构 Bot Memo 统计发现，从 2023 年 1 月到 2026 年 9 月，全球法律科技 AI 赛道累计完成了 352 笔融资，吸金总额高达 99 亿美元。其中，仅 2025 年一年，融资就高达 43 亿美元，一举超越此前的历史融资总和，AI+法律的市场情绪瞬间被推向顶点。</p>
+<p>但高速增长的故事，到了 2026 年，就被画上了休止符：截至今年前三季度，全球范围内法律 AI 的融资额为 29 亿美元，相比 2025 年基本持平，不再增长。融资轮次，却已经从 95 轮降低为 85 轮。</p>
+<p>其中，四笔大额融资就拿走了前三季度全部资金的 52%，Harvey 与 Legora 两家头部公司更是拿走了整体近半的份额。</p>
+<section>
+<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/89/f1/89f172909c99fe9a37b0a07bcb406e4d.png?imageView2/2/w/800/format/webp" /></p>
+<p><strong style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;">市场快速向头部收敛的背后，是行业技术路线的快速逻辑切换</strong><span style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;">：过去两年，伴随语义检索技术的成熟，只要将海量法条和判例与部分私有数据塞进向量数据库，接上一个通用大模型，就可以构建起一个 RAG demo，开启创业融资。一时之间，法律 AI 玩家如雨后春笋般冒出。</span></p>
+</section>
+<p><strong>但问题在于，纯 RAG 式方案，只能保证局部的检索结果正确，而法律行业的真正需求，还相差甚远。</strong></p>
+<p>近日，由人民法院出版社《数字法治》编辑部、人民法院电子音像出版社、法律人工智能北京市重点实验室主办，北京面壁智能科技股份有限公司承办的 2026 法律 AI 洞见大会暨法律专业服务评测集专家研讨活动举行。在研讨活动上，清华大学陈天昊教授点破了窗户纸：面对高净值客户与普通公众，即便最终的法律结论完全一致，他们对服务内容、表达方式和风险提示的期待也截然不同。多数情况下，即使法律结论相近，如果任务和用户处境不同，什么样的建议最有帮助，其实还需要具体判断。</p>
+<p>换言之，检索的结果正确，只是基础能力；除此之外，如何保证服务过程正确，才是法律 AI 的真正价值所在。</p>
+<p>可问题是，如何判定过程的正确与否？一直以来，行业并没有一个标准的口径。</p>
+<p>直到不久前，在 2026 法律 AI 洞见大会暨法律专业服务评测集专家研讨活动上成立了法律实务 AI 评测专家委员会，委员会推动建立国内首个产学研共建的法律 AI 评测机制，同时发布了国内首套实务级法律专业服务 AI 评测集，面壁智能提供技术支持。</p>
+<p>关于什么是好的法律 AI，第一次有了成体系的中国答案。</p>
+<section data-mpa-action-id="my8glr211d0d" data-pm-slice="0 0 []"></section>
+<section data-mpa-template="t" data-mpa-action-id="my8glr211eze">
+<section data-mpa-template="t">
+<section>
+<section>
+<section>
+<section>
+<section>
+<p style="text-align: center;">&nbsp;</p>
+<p style="text-align: center;"><em><strong>01<br /></strong></em></p>
+</section>
+</section>
+<section>
+<section></section>
+</section>
+</section>
+</section>
+</section>
+<p style="text-align: center;"><strong>法律 AI，只有 RAG 已经远远不够了？<br /></strong></p>
+</section>
+</section>
+<p><strong>&nbsp;</strong></p>
+<p>过去三年，RAG 几乎是所有法律 AI 创业公司的标配。</p>
+<p>作为专业知识数字化程度最高的行业之一，法律行业海量的公开法规、司法解释、裁判文书、指导性案例、专业论著，使得其天然适合搭建 RAG 架构，弥补通用大模型专业知识不足、时效性不够的问题。</p>
+<p><strong>也是在这一时期，知识库覆盖了多少文书、召回率达到了多少、能不能准确引用法条，成为各家产品的核心竞争力</strong>。</p>
+<p>可是，把一家红圈律所过去十年的法律意见书全部灌进知识库，AI 就能顺理成章地学会了顶级合伙人的判断吗？</p>
+<p>在一家律所，知识库中的每一份法律意见书，都是经过数轮推敲、最终交付给客户的成品，像一座浮出水面的冰山一角。</p>
+<p>至于水面之下，初稿为什么被合伙人打回重写？哪几份关键证据因为缺乏关联性被果断舍弃？为什么原本绝对化的表述要加上了一长串限定条件？这些真正体现专业判断的过程，大多没有被完整记录下来。</p>
+<p><strong>RAG 能找到最终的答案，却还原不了推导的路径。</strong>而法律恰恰是一个极度看重过程的行业，结论要站得住脚，首先论证的每一步都要站得住脚。</p>
+<p><strong>传统 RAG 的文档切片机制，进一步加剧了这个问题。</strong>为了匹配向量检索的粒度，长文档往往被切成几百字的片段。但法律文书的逻辑是跨页面、跨章节的：事实认定在开头，法律分析在中间，裁判结论在结尾，三者之间的因果关系散落在全文各处。切片检索或许能精准召回每一个相关片段，却可能割裂了它们之间的逻辑关联。于是，一堆局部正确拼凑起来的，反而可能是整体的谬误。</p>
+<p><strong>相应的，单纯的法律知识考试、单轮问答为主的评测方式，也已经越来越难覆盖真实的法律工作场景需求。</strong></p>
+<p>尽管，2025 年发表于 ACL 的 Legal Agent Bench，已经将多工具调用、中间执行过程和任务完成情况纳入评价范围。但不同国家的法律体系、司法逻辑和执业习惯天差地别，如何基于中国的法律环境和实务场景，建立一套可落地、可验证、可持续更新的专业评价体系，在此之前始终是空白。</p>
+<p><strong>直到两套评测集</strong><strong>的</strong><strong>出现，逐渐填补了这个空白。</strong></p>
+<p>其中，Legal Cognition Benchmark（法律认知评测）构建了从基础知识、法律文本理解，到复杂推理、法律决策与伦理价值的六层递进能力体系，考察的是模型的法律基本功。</p>
+<p>更具标志性意义的 Legal Agent Benchmark（法律智能体评测），则包含 2500 项任务，覆盖 20 个一级执业领域、94 个二级分类，以完整的法律任务作为最小评测单元，可以从任务完成度、工具使用能力、法律推理质量、证据与依据准确性、执行可靠性、执行效率六个维度，对结果、步骤和执行轨迹做分层检查。</p>
+<p>借此，法律 AI 的竞争，正式从知识竞赛进入实务能力竞赛阶段。而制定竞赛规则的人，往往也在定义行业的下一个阶段。</p>
+<section data-mpa-action-id="my8gm7pr1k7x" data-pm-slice="0 0 []"></section>
+<section data-mpa-template="t" data-mpa-action-id="my8gm7pr1kff">
+<section data-mpa-template="t">
+<section>
+<section>
+<section>
+<section>
+<section>
+<p style="text-align: center;">&nbsp;</p>
+<p style="text-align: center;"><em><strong>02<br /></strong></em></p>
+</section>
+</section>
+<section>
+<section></section>
+</section>
+</section>
+</section>
+</section>
+<p style="text-align: center;"><strong>把模型越做越高效的面壁，</strong></p>
+<p style="text-align: center;"><strong>为什么把法律 AI 做得越来越重？<br /></strong></p>
+</section>
+</section>
+<p><strong>&nbsp;</strong></p>
+<p>在商业竞争中，有一条屡试不爽的铁律：<strong>三流企业卷价格，二流企业卷产品，一流企业定标准。</strong></p>
+<p>只是，制定法律 AI 标准这件事，为什么会由面壁这样一家以模型能力闻名的公司参与技术支持？</p>
+<p>完整的 AIM 全栈交付，或许是其中的关键原因。所谓 AIM，即 Agent+infra+model 全家桶。</p>
+<p><strong>先看最底层的 Model（模型）。</strong></p>
+<p>过去，行业里长期存在一个误解：只要一个通用大模型的参数够大、智商够高，就足以应对所有问题。但在司法实务中，并不存在所谓的「一招鲜」：非标准化卷宗、扫描材料数字化需要 OCR 与文档解析能力；海量卷宗和跨文件信息核验，需要具备长上下文与复杂文本理解能力的模型；照片、表格、印章等复合材料分析，需要多模态模型；敏感材料处理与规模化部署，则需要能端侧部署的模型&hellip;&hellip;</p>
+<p>在目前阶段，全部问题仅交给一个模型来完成，成本与技术实现层面都走不通。</p>
+<p><strong>为此，面壁智能搭建了一套分层的模型能力矩阵</strong>：入口端的，是 MiniCPM-OCR，可以处理扫描件、翻拍合同、盖章公文这些最基础也最易出错的识别工作； MiniCPM-OCR Jev 还能自动校验识别质量，让八成以上内容可直接免检入库。针对此后的长文本分析，512K 超长上下文能力的 MiniCPM5-2B 可以支持几百上千页卷宗一次性读入、交叉印证。到了最核心的推理环节，MiniCPM 系列 MiniCPM5-15B-A2.5B 更是达到了首个 IMO、CMO 双金水准，同时面壁智能还提供安全合规的算力集群，在特定任务上提供更大参数的面壁自研垂类模型。<img style="height: auto; width: 1px;" src="https://mmbiz.qpic.cn/mmbiz_gif/z6JAVpoB67SQLdNKjy2icmxAib9jcDibvHC9y64ftUnfbTbMN3nnRLI2ejeDZ35ia8tMPOicRjLGlDzZ2zWoEa3HhNSrPBN4Z1ONl6McDo706eKE/640?wx_fmt=gif&amp;from=appmsg&amp;tp=wxpic&amp;wxfrom=5&amp;wx_lazy=1#imgIndex=3" alt="图片" data-src="https://mmbiz.qpic.cn/mmbiz_gif/z6JAVpoB67SQLdNKjy2icmxAib9jcDibvHC9y64ftUnfbTbMN3nnRLI2ejeDZ35ia8tMPOicRjLGlDzZ2zWoEa3HhNSrPBN4Z1ONl6McDo706eKE/640?wx_fmt=gif&amp;from=appmsg#imgIndex=3" data-ratio="1" data-w="1" data-aistatus="1" data-original-style="null" data-index="3" data-order="0" data-before-load-time="1798551328770" data-report-img-idx="2" data-fail="0" /><img /></p>
+<p>围绕 Agent 能力建设，MiniCPM-o 5.5 作为全球首个原生全双工全模态智能体模型，则能在应对图文表混杂的证据材料之外，还能同时兼顾持续感知音视频流、保持和用户实时对话与独立深度思考、调度工具执行任务。</p>
+<p>&nbsp;最后卡住大多数玩家的，其实是最不起眼的 Infra 侧部署能力。</p>
+<p>案件材料不能出域，模型必须同时兼顾合规与端侧的效率问题。目前，面壁智能的端侧产品线已覆盖 0.8B 到 35B，量化后的旗舰模型仅有 2GB 左右，可以在手机、平板、PC 本地运行，并完成 15+ 家芯片厂商的 Day-0 适配。</p>
+<p><strong>模型基座打底，智能体执行跑通流程，</strong><strong>配套</strong><strong>设施保障落地，至此，面壁智能的完整交付方案才</strong><strong>形成</strong><strong>闭环。</strong></p>
+<p>但众所周知，在法律行业，技术栈再完整，也只是拿到了入场券。</p>
+<section data-mpa-action-id="my8gofy7inl" data-pm-slice="0 0 []"></section>
+<section data-mpa-template="t" data-mpa-action-id="my8gofy7684">
+<section data-mpa-template="t">
+<section>
+<section>
+<section>
+<section>
+<section>
+<p style="text-align: center;">&nbsp;</p>
+<p style="text-align: center;"><em><strong>03<br /></strong></em></p>
+</section>
+</section>
+<section>
+<section></section>
+</section>
+</section>
+</section>
+</section>
+<p style="text-align: center;"><strong>从模型全家桶，</strong></p>
+<p style="text-align: center;"><strong>到专业法律服务 AI 生态<br /></strong></p>
+</section>
+</section>
+<p style="text-align: center;"><strong>&nbsp;</strong></p>
+<p>在过去两年的法律 AI 应用浪潮中，多数创业公司，都会选择从 C 端个人用户或轻量级的律师工具切入，来追求用户增长曲线和更短的变现周期。</p>
+<p>但背后的问题在于，法律服务是一个团队工作。一家大型律所的管理者，除了要关心证据整理、案情分析、草拟代理词这些具体能力，团队协作效率、严格的客户数据物理隔离、不同合伙人与助理的权限分级、文书流转的审核责任归属，这些也同样必不可少。</p>
+<p>如果面对的是司法行政机构，标准还会变得更加严苛：业务流程的绝对合规、公文格式的绝对规范、政务内网的特殊部署环境，以及对错误近乎零容忍的安全审计要求。</p>
+<p>这些隐性规则只能靠双脚踩进泥里，一点点蹚出来。</p>
+<p>而这也是面壁切入法律行业的不同之处：早在 2024 年开始，就<strong>从专业门槛极高、业务流程极其严苛的</strong><strong>法律场景</strong><strong>切入，再顺势向顶级头部律所渗透。</strong></p>
+<section>
+<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/4b/92/4b92f67cb57e12688eb000f980545275.png?imageView2/2/w/800/format/webp" /></p>
+<p><span style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;">为此，在参与北京市行政复议垂直大模型的研发过程中，面壁智能除了标准的产品交付之外，还为该项目组建了一支 20 人的驻场开发团队，直接扎进业务一线，跟着办案人员走完从立案、办案到结案的每一个真实环节。</span></p>
+</section>
+<p>这也使得面壁智能在落地法律行业时，除了掌握具备基本的法律能力外，还对行政复议案件在立案审查时的隐蔽卡点、办案人员在多方取证中的权衡逻辑、结案文书背后的政策尺度这些隐形的行业 Know-how 有了更多的认知。</p>
+<p>而在专业知识生态侧，依托于法律人工智能北京市重点实验室，北京面壁智能作为技术支持方，参与了法律大数据知识工程与可信知识服务技术重点攻关，支持了法律行业原生基座大模型及泛法律行业垂类大模型的研发。</p>
+<p>在商业法律实务侧，面壁则接连与竞天公诚、天驰君泰等国内顶尖律所展开合作，直面中国最复杂、客单价最高的商事法律服务需求。并在 2026 年 7 月，发布 CPM for Legal 平台，将大模型能力、专业数据、工具系统与法律工作流连接起来，让各类法律服务工作逐步实现自动化。</p>
+<section data-mpa-action-id="my8gqd47lwl" data-pm-slice="0 0 []"></section>
+<section data-mpa-template="t" data-mpa-action-id="my8gqd4716gk">
+<section data-mpa-template="t">
+<section>
+<section>
+<section>
+<section>
+<section>
+<p style="text-align: center;">&nbsp;</p>
+<p style="text-align: center;"><em><strong>04<br /></strong></em></p>
+</section>
+</section>
+<section>
+<section></section>
+</section>
+</section>
+</section>
+</section>
+<p style="text-align: center;"><strong>尾声<br /></strong></p>
+</section>
+</section>
+<p><strong>&nbsp;</strong></p>
+<p>站在 2026 年末回望，法律行业的突破，其实也在重塑外界对面壁智能的认知。</p>
+<p>过去几年，当人们谈论端侧大模型时，脑海里浮现的要么是手机里的语音助手、PC 上的文档摘要，再要么就是因为算力受限而不得不妥协的缩水版 AI。</p>
+<p>但其实在更多极度严苛的产业里，端侧模型已经展现出完全不同的商业想象力与价值。</p>
+<p>早期，这些产业要用上靠谱的 AI，需要高昂的算力投入、专业的技术团队和定制化的开发，只有头部机构才能负担得起。而端侧模型+深入行业 Know-how 让这件事的门槛大幅降低，这让更广泛的组织，都可以在本地部署属于自己的专业 AI 能力。</p>
+<p>过去只属于金字塔尖的 AI 生产力，第一次有了惠及更多专业组织和个体的可能。</p>
+<p>更重要的是，这只是面壁智能落地行业的起点。</p>
+<p>放眼望去，金融、保险、医疗、财税&hellip;&hellip; 还有太多严肃决策场景都有着相似的特征：海量的非结构化材料、复杂的专业判断、严格的合规要求，以及极低的错误容忍度。</p>
+<p>这也使得面壁智能构建起的涵盖文档解析、多模态融合、长文本核验、复杂逻辑推理、原生智能体编排、专业过程评测以及端侧安全部署的全栈能力，具备极强的横向复用空间。</p>
+<p>至此，关于端侧大模型的故事，才刚刚走上的新起点。</p>
+<section data-mpa-template="t">
+<section>
+<section data-pm-slice="4 3 [&quot;para&quot;,{&quot;tagName&quot;:&quot;section&quot;,&quot;attributes&quot;:{&quot;data-mpa-template&quot;:&quot;t&quot;,&quot;mpa-paragraph-type&quot;:&quot;ignored&quot;},&quot;namespaceURI&quot;:&quot;http://www.w3.org/1999/xhtml&quot;},&quot;para&quot;,{&quot;tagName&quot;:&quot;section&quot;,&quot;attributes&quot;:{&quot;mpa-from-tpl&quot;:&quot;t&quot;},&quot;namespaceURI&quot;:&quot;http://www.w3.org/1999/xhtml&quot;}]">
+<section data-pm-slice="3 4 []">*头图来源：视觉中国</section>
+<section>本文为极客公园原创文章，转载请联系极客君微信 geekparkGO</section>
+</section>
+</section>
+</section>]]></description>
+</item>
 <item>
 <title><![CDATA[企业级 Agent 为什么正在批量死亡？]]></title>
 <link>http://www.geekpark.net/news/376088</link>
@@ -2957,76 +3129,6 @@
 <p>今天，即使一座图书馆里的所有书都被 AI 读过一遍，我们也依然需要那座图书馆。</p>
 <p>但现在，又有一座图书馆，关门了。</p>
 <p>*头图来源：X</p>
-<p>本文为极客公园原创文章，转载请联系极客君微信 geekparkGO</p>]]></description>
-</item>
-<item>
-<title><![CDATA[「中杯模型」，成为 AI 竞争焦点]]></title>
-<link>http://www.geekpark.net/news/375704</link>
-<guid isPermaLink="true">http://www.geekpark.net/news/375704</guid>
-<pubDate>Mon, 21 Dec 2026 14:05:47 +0800</pubDate>
-<description><![CDATA[<p style="text-align: left;"><strong style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;">作者｜Wildcard</strong></p>
-<div data-page-id="RYI3dQjdcoso38xisZVcyB2inNe" data-lark-html-role="root" data-docx-has-block-data="false">
-<div style="text-align: left;"><strong>编辑｜靖宇</strong></div>
-<div style="text-align: left;">&nbsp;</div>
-</div>
-<p>当地时间 12 月 19 日凌晨，谷歌上线了一款名为 Gemini Helium 的新模型。距离上一代轻量模型 Gemini 4 Hydrogen 发布才过去一个多月，谷歌就迅速完成了新模型的接棒。</p>
-<p>鉴于「北美大豆包」这两个月腹泻式更新，Helium 这个模型甚至连数字都没有，就一个「氦」字完事。</p>
-<p>放在一年前，这种非旗舰档位的更新。很难掀起太大波澜，大家的目光都紧盯着参数更大、榜单第一的重型旗舰。但在 2026 年的最后两个月，事情已经彻底不同了。</p>
-<p>11 月底，Anthropic 首席执行官 Dario 宣布将下一代前沿模型的预训练推迟至少六周至明年一月，OpenAI 的 Sam Altman 也在同日呼吁为前沿能力演进设置动态门槛。</p>
-<p>海外最顶端旗舰的推进节奏，正因为安全评估、巨额投入回本周期以及算力约束而被普遍拉长。</p>
-<p>当超级旗舰纷纷放慢脚步，以谷歌中杯模型和国内大厂 Flash 系列为代表的中轻量主力，正在成为最激烈的竞争焦点。<strong>年底大模型公司抢夺市场份额与真实收入的胜负手，已经全面转移到了中杯和 Flash 档位。</strong></p>
-<h1 style="text-align: center;">&nbsp;</h1>
-<h1 style="text-align: center;"><strong><em>01</em></strong></h1>
-<p style="text-align: center;"><strong>中杯打赢翻身仗</strong></p>
-<p style="text-align: center;">&nbsp;</p>
-<p>评价刚发布的 Gemini Helium 之前，得先回头看一个月前谷歌靠 Gemini 4 Neon 打出的翻身仗。</p>
-<p>在谷歌的 Gemini 4 家族里，梯度非常明确。</p>
-<p>最顶层是重型旗舰 Carbon，每百万输入 Token 定价 4 美元，输出 20 美元。最底层是轻量日常模型 Hydrogen 和今天接棒的 Helium，输入和输出定价分别为 1.5 美元和 7.5 美元。</p>
-<p>11 月 18 日发布的 Gemini 4 Neon 精准卡在腰部中杯位置，每百万输入 3 美元、输出 15 美元，缓存输入仅需 0.15 美元。开发者社区按吞吐量推测，Neon 的参数规模大概在 5000 亿左右。</p>
-<p><strong>就是这样一个体量居中的腰部模型，直接撬动了竞争对手 的 开发者基本盘。</strong></p>
-<p>谷歌在发布时反复强调一个词，帕累托前沿。放在大模型语境下，它意味着用更低的单任务成本，换取逼近甚至反超旗舰的智能表现。在第三方机构 Artificial Analysis 的综合评测中，Neon 的成绩已经超过了 Anthropic 主力模型 Claude Opus 5.5 和 OpenAI 的 GPT-6.2 Sol，与定位更高的 GPT-6.2 Astra 大致持平。</p>
-<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/db/be/dbbe23ee2a5047fb694f333da0239d61.png?imageView2/2/w/800/format/webp" /></p>
-<p>谷歌腰部中杯主力 Gemini 4 Neon 官方主视觉｜图片来源：Google</p>
-<p>能力齐平的同时，速度和账单拉开了明显差距。Neon 的输出速度接近自家旗舰 Carbon 的两倍，跑完同样一套复杂编程任务，综合成本大约只有 Claude Opus 5.5 和 Claude Fable 5.2 的一半。</p>
-<p>真金白银的差价面前，开发者和企业的迁移来得非常直接。</p>
-<p>谷歌首席执行官桑达尔&middot;皮查伊在 12 月初披露，<strong>Neon 上线十余天，API 累计调用量就突破 100 万亿 Token，增速明显快过谷歌此前任何一款模型。</strong></p>
-<p>个人开发者最先动身。开源编程工具 T3 Code 的后台数据显示，Neon 上线短短两天多，就吸走了近一成原本以 Claude Opus 5.5 为主力的活跃用户。</p>
-<p>企业客户同样迅速跟进。AI 代码平台 Replit 总裁米歇尔&middot;卡塔斯塔公开表示，已将 Neon 设为公司内部默认模型，覆盖研发、财务、营销等日常业务，替换掉 Opus 5.5 后预计能省下一到两成开支。</p>
-<p>模型聚合平台 OpenRouter 的账本给出了最直观的注脚。Neon 上线不到两周，<strong>就推动用户在谷歌模型上的单日花费在今年首次反超 Anthropic。</strong></p>
-<h1 style="text-align: center;">&nbsp;</h1>
-<h1 style="text-align: center;"><strong><em>02</em></strong></h1>
-<p style="text-align: center;"><strong>为 Agent 而来</strong></p>
-<p style="text-align: center;">&nbsp;</p>
-<p>尝到中杯甜头的谷歌，在 19 日凌晨顺势推出定价只有 Neon 一半的 Gemini Helium，把这套逻辑往前推了一大步。</p>
-<p>支持 100 万 Token 上下文的 Helium，在最新综合智能榜单上明显跑赢了上一代 Hydrogen。更关键的变化在效率，追平上一代最高智能得分的前提下，Helium 的输出 Token 用量减少了四成以上。在谷歌公布的 Agents' Last Exam 基准测试中，Helium 稳稳落在了低成本与高得分交汇的最优区间。</p>
-<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/b3/b0/b3b04df6f7a8299a7e568d43c0eb1c78.png?imageView2/2/w/800/format/webp" /></p>
-<p>Gemini Helium 在 Agents' Last Exam v1.1 上展现低成本与高得分优势｜图片来源：Google</p>
-<p><strong>进入 Agent 时代，AI 早就告别了过去你问我答的单轮聊天。</strong>现在一个复杂的编程或调研任务丢进去，后台往往会拉起几十轮工具调用、代码排查与反复修改。此时单价低只是账面数字，模型能不能少说废话、少犯错返工，才真正决定最终的账单厚度。</p>
-<p>谷歌内部编程测试印证了这一点。Helium 不仅把编码速度最高提了一倍、拉低了日常调用成本，更让程序员在意的是稳定性&mdash;&mdash;开发者需要撤销或回退代码修改的次数明显减少，模型反复重读同一个文件的废操作更是砍掉了一半以上。</p>
-<p>借着 Helium 的发布，谷歌把 Agent 时代的官方分层协作进行了说明。在 Google Antigravity 的 Orchestrator 调度中，头脑更强的 Neon 或旗舰 Carbon 担任规划层总包，负责拆解复杂目标；具体的信息调研、文件检索、代码实现和测试验证，则拆分给一群 Helium 子代理并行执行，遇到卡壳再交回规划模型修正。</p>
-<p>皮查伊在发布时明确提到，这是一款专为高容量工作负载、并行子代理和复杂日常任务打造的模型。<strong>当轻中量模型的能力跨过日常可用线后，企业和开发者真正算的是一整套任务跑下来的总账单、响应延迟和返工率。</strong>用昂贵缓慢的旗舰去跑每一个细碎子任务，在商业账本上已经算不过来。</p>
-<h1 style="text-align: center;">&nbsp;</h1>
-<h1 style="text-align: center;"><strong><em>03</em></strong></h1>
-<p style="text-align: center;"><strong>国产算力逼出的架构突围</strong></p>
-<p style="text-align: center;">&nbsp;</p>
-<p>谷歌不是唯一看好中杯模型的，中国大模型厂商也看到了这个机会。</p>
-<p>很多人看到国内厂商扎堆推 Flash 模型，容易误以为它们是塞进手机端侧的迷你小模型。实际上，眼下国内主战场上的 Flash 与中杯主力，大多是总参数在 2000 亿到 6000 亿之间、单次推理激活一两百亿到几百亿参数的稀疏 MoE 模型。相比总参数动辄 2 万亿到 3 万亿的巨无霸旗舰，<strong>这批腰部选手才是真正扛起商业化流量洪峰的中坚。</strong></p>
-<p>看一眼 OpenRouter 截至 11 月 30 日的过去 30 天真实流量账本就能明白。Token 消耗量排名前 8 的模型里有 5 款是 Flash 模型，排第一的 DeepSeek V4.1 Flash 1017 消耗的 Token 量约为重型旗舰 Kimi K3.1 Pro 的 17 倍。</p>
-<p>一贯坚持把旗舰做大的月之暗面，最终也加入了这场补课。据《晚点》12 月 10 日报道，月之暗面近期将发布首款 Flash 模型，目前已有体验版，核心特点是激活参数大幅缩减，且能在平头哥等国产芯片和老款 H 系列芯片上高效推理。</p>
-<p>此前发布的 Kimi K3.1 Pro 总参数达 2.8 万亿、激活参数 1040 亿，对显存容量和互联带宽的要求非常苛刻。<strong>今年早些时候 K3 上线仅 48 小时，就因集群承载见顶被迫暂停 C 端付费新用户订阅。</strong>有流量却接不住，成了重型旗舰绕不开的痛点。</p>
-<p>动作更早的智谱和阶跃星辰，已经吃到了这波红利。12 月初在开发者社区走红的阶跃星辰 Step 5，总参数约 6000 亿、每 Token 仅激活约 270 亿参数，靠响应快和首稿可用率高，一度在开发者口碑里与 Neon 齐名。</p>
-<p>智谱则从底层架构上动手降本。今年 8 月底推出的原生多模态模型 GLM-5.3-Flash，总参数 3200 亿，激活参数压到 180 亿，首创稀疏注意力与线性注意力混合架构。相比标准版 GLM-5.3，这套架构将每层注意力计算量降低 3.01 倍，KV 缓存降低 4.44 倍，常规 API 定价低至 GLM-5.3 的十分之一，限时折扣内更是只有二十分之一。公开测试期间，承载它全部流量的正是 10 万张国产芯片集群。</p>
-<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/30/2b/302b9950c1356050dca1a5f4676810fe.png?imageView2/2/w/800/format/webp" /></p>
-<p>智谱 GLM-5.3-Flash 混合注意力架构及 KV 缓存、计算量对比｜图片来源：智谱 AI</p>
-<p>11 月底，智谱又推出采用循环计算架构的 GLM-5.4，尝试用约 7500 亿参数去冲击 2 万亿到 3 万亿旗舰的能力水平；外界原本预期中的 3 万亿参数旗舰 GLM-5.5，节奏则被指延后至明年一季度前后。</p>
-<p>中杯模型上位，还有一个反常识的事实。<strong>厂商争相推出 Flash 模型，真正要省的从来不在于训练阶段 的成本。</strong></p>
-<p>《晚点》的报道与技术报告透露，DeepSeek 今年 4 月同日发布的 V4 Pro 与 V4 Flash，没有走拿大旗舰压缩蒸馏的捷径，两款模型各自完整跑完了一整轮预训练，分别消耗 33 万亿和 32 万亿 Token；智谱 GLM-5.3-Flash 同样喂进了 30 万亿 Token 多模态预训练语料。对算力本就吃紧的非大厂团队而言，同时养旗舰和轻量两条预训练管线，反而分摊了宝贵的研发和算力资源。</p>
-<p>训练环节并没有省下多少力气，国内厂商仍愿意同时养两套模型，核心驱动力出在推理阶段的算力供给。</p>
-<p><strong>超大参数旗舰极度依赖高端算力，一旦放到中端卡或国产芯片上，运行效率就会断崖式下滑。</strong>拿阿里平头哥真武 M890 超节点算一笔账，一套 64 卡、9TB 显存的系统，理论上可以同时跑起 8 到 16 个 DeepSeek V4.1 Flash 实例，但换作满配 Kimi K3.1 Pro，最多只能跑 2 个。</p>
-<p>在高端算力供给趋紧的现实约束下，谁能把主力模型塞进国产芯片里高效运转，谁就能接住商业化的洪峰。12 月 1 日，DeepSeek 开源 V4.1 Flash 在华为昇腾上的推理代码；MiniMax M4 适配昇腾与平头哥；智谱用十万张国产芯片跑通 Flash 公测；月之暗面年底补课支持国产芯片推理的 Flash&mdash;&mdash;所有动作都指向同一本账。</p>
-<p><strong>用国产芯片和旧款 H 系列卡扛住每天海量的日常商业推理，才能把手里最稀缺的高端算力解放出来，去训练下一代决定技术上限的超级旗舰。</strong></p>
-<p>2026 年底的这场中杯与 Flash 混战，意味着大模型行业终于走出了盲目比拼参数规模的阶段。超级旗舰依然是各家争夺技术天花板的门面，但决定一家模型公司能否在 2027 年留住开发者、赚到真金白银的，正是这些跑在普通算力上、干活又快又省钱的中轻量主力。</p>
-<p>*头图来源：Google</p>
 <p>本文为极客公园原创文章，转载请联系极客君微信 geekparkGO</p>]]></description>
 </item>
 </channel>
