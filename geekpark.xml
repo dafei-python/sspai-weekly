@@ -6,8 +6,210 @@
 <atom:link href="https://dafei-python.github.io/sspai-weekly/geekpark.xml" rel="self" type="application/rss+xml"/>
 <description>极客公园（全文，图片为 800px webp 缩略图）</description>
 <language>zh-CN</language>
-<lastBuildDate>Tue, 29 Dec 2026 21:40:14 +0800</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 11:24:28 +0800</lastBuildDate>
 <ttl>60</ttl>
+<item>
+<title><![CDATA[OpenAI 最强模型 GPT-Ada：能造芯片、重写内核，不向公众开放]]></title>
+<link>http://www.geekpark.net/news/376141</link>
+<guid isPermaLink="true">http://www.geekpark.net/news/376141</guid>
+<pubDate>Wed, 30 Dec 2026 11:24:28 +0800</pubDate>
+<description><![CDATA[<p>头图来源：OpenAI 官网</p>
+<p>在爆出实验大模型「结婚生女儿」的奇闻之后，OpenAI 顺势推出了新模型。</p>
+<p>当地时间 12 月 21 日，OpenAI 正式推出面向企业和科研机构的前沿合作计划 OpenAI Voyager，并同步发布了该计划下的首个模型&mdash;&mdash;GPT-Ada。</p>
+<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/ab/cb/abcb5a5dd5f623a7d37ecb96d89a7fff.png?imageView2/2/w/800/format/webp" /></p>
+<p>OpenAI 推出 OpenAI Voyager，发布 GPT-Ada｜图片来源：X</p>
+<p>这个以历史上第一位程序员 Ada Lovelace 命名的模型，定位显著高于 OpenAI 目前公开发售的最强旗舰 GPT-6.3 Astra。</p>
+<p>和 OpenAI 以往的新模型发布不同，它采取严格的邀请制，首批名单包括 AMD、Epic Games、Shopify、Higgsfield 和 Diode Computers 等大公司。</p>
+<p>从官网放出的实测来看，GPT-Ada 的能力已经明显超越常规模型。</p>
+<p>在芯片设计上，它从零写出了吞吐量达到参考核心 5 倍的 64 位 RISC-V 处理器，并成功启动了 Linux；在算力优化上，它靠重写底层 GPU 内核，将相当于 1 亿美元的硬件开销降至 2800 万美元，降幅 72%；<strong>在软件与算法领域，一名工程师借助它两天从零写出生产级 JavaScript 引擎</strong>，研究员花 6 年读博做出的超人类德州扑克 AI，它只用一个周末就造出了更强的版本。</p>
+<p>除此之外，它还交出了两周做完的虚幻引擎 3D 游戏、物理级仿真渲染、真机机器人抓取，以及两篇推进理论物理难题的预印本论文。</p>
+<p>当然，这么强的模型，消费级用户还用不上。</p>
+<h2>1 在工程约束中，寻找最优解</h2>
+<p>和上一代推理模型相比，GPT-Ada 真正拉开代差的地方，在于它开始具备在复杂约束里做系统级寻优的能力。</p>
+<p>过去的大模型写代码，本质上是做局部模式匹配&mdash;&mdash;给它一个需求，它把人类写过的常见架构拼起来，能跑通就算成功。但在芯片微架构、底层算子、博弈论算法这些硬核工程领域，最难的从来是如何在面积、功耗、延迟、吞吐量这些互相冲突的死约束里，找到一个超越人类经验的最优解。</p>
+<p>GPT-Ada 这次引入了 Persistent mode，模型不再受单次思考的 token 上限约束，而是获得一个模拟时间预算，可以在外部仿真环境（EDA 工具、编译器、物理引擎）的反馈里，沿着「提出假设&mdash;跑仿真&mdash;看指标&mdash;推翻重来」的闭环持续搜索。</p>
+<p>只要一个领域有客观的验证工具，GPT-Ada 就能用算力推演出资深专家，靠十几年经验才摸得到的工程解。</p>
+<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/a5/a7/a5a705497d89efc69b6920cb4f8ad2c9.png?imageView2/2/w/800/format/webp" /></p>
+<p>在仿真中，GPT-Ada 设计的 RISC-V 核启动了 Linux，并通过了内存测试｜图片来源：OpenAI 官网</p>
+<p>在芯片设计环节，OpenAI 让 GPT-Ada 根据书面规格，从零编写 RTL 代码来设计一款 64 位乱序执行的 RISC-V CPU 核心，且故意没有给出微架构方案。在最大推理深度下，90% 的设计通过了仿真验证，成功启动 Linux 并通过内存测试，平均预估吞吐量达到参考核心的 5.0 倍&mdash;&mdash;作为对比，GPT-6.3 Astra 只有 2.1 倍。</p>
+<p>在半导体研究机构 SemiAnalysis 的 GDPx 芯片设计基准测试中，GPT-Ada 拿下 37.1 分，超过 Anthropic 旗舰 Claude Fable 5.2（15.6 分）的两倍。</p>
+<p>不过，在重建完整程序的 MirrorCode 测试中，Claude Fable 5.2 仍以 99% 对 91% 领先；技术社区的分析指出，GPT-Ada 的表现更多依赖每个 token 内部的多步推理，而非显式思维链。</p>
+<p>这种能力同样体现在多模块工程和物理约束的处理上：</p>
+<ul>
+<li><strong>自主调度工程闭环</strong>：在 Blender 中，Voyager 候选模型仅凭文字描述就构建出潮湿森林公路上的拉力赛车场景，自己写了每秒检测 480 次路面的悬架物理模拟程序，并用代码合成了 12 条与雨刮器画面逐帧同步的音轨。</li>
+<li><strong>极速重写底层软件</strong>：OpenAI 内部一名工程师借助 GPT-Ada，用两天时间从零写出了一个支持任意状态保存与恢复的 JavaScript 引擎，目前已经准备投入生产；OpenAI 研究员、德州扑克 AI 专家 Noam Brown 也在 X 上发帖称，自己读博花了 6 年研究的超人类扑克 AI，GPT-Ada 用一个周末就造出了更强的版本，还自己琢磨出了新的下注尺度策略。</li>
+<li><strong>穿透物理世界</strong>：从高速混信号 PCB 布线、整机笔记本 3D 结构与散热设计，到控制真机完成 50 项家居与工业抓取任务，大模型的推理能力开始直接接管物理世界的暗知识。</li>
+</ul>
+<p>此外，OpenAI 还同步挂出了两篇物理学预印本论文，分别涉及 M 理论下的宇宙加速膨胀模型，以及困扰学界 50 年的标准模型实时格点模拟。</p>
+<h2>2 软件优化，改变了算力成本</h2>
+<p>在官网列出的七个工程方向中，GPU 内核优化对硬件和算力产业链的影响最直接。</p>
+<p>为了测试 GPT-Ada 压榨硬件性能的上限，OpenAI 拿月之暗面的开源模型 Kimi K3.1-Pro 做实验，分别跑在 NVIDIA GB300 NVL72 和 AMD Instinct MI355X 上。工程师只给了 Codex 访问 GPU 的权限和一句加速指令，GPT-Ada 就自己拉起一组 Agent 并行跑实验，重写底层 GPU 内核与跨卡调度逻辑。</p>
+<p>经 SemiAnalysis 验证，GPT-Ada 写出的优化代码，能把同等推理流量下 1 亿美元的硬件开销，直接压低到 2800 万美元。按单位美元性价比算，它甚至让 AMD MI355X 跑赢了公开最佳的 GB300 方案，让 GB300 跑赢了下一代 Vera Rubin 的公开最佳方案（推理速度高于 300 tok/s/user）。</p>
+<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/7d/94/7d943b5f8a9203f4975e10fe7ea7a7fb.png?imageView2/2/w/800/format/webp" /></p>
+<p>P90 交互速度（每用户每秒 Token 数 )｜图片来源：OpenAI 官网</p>
+<p>在 OpenAI 内部，GPT-Ada 同样调度 Agent 团队，把 Codex 中 GPT-6.3 Astra 的推理吞吐量提升了 30% 以上。</p>
+<p>这组数据对芯片厂和云厂商来说，是一个反常的信号。过去两年，科技行业的底层逻辑是「买最新一代英伟达芯片等于算力霸权」；但 GPT-Ada 证明，<strong>现有硬件的底层性能<strong><em><em>，</em></em></strong>远没有被人类工程师榨干，顶尖模型的软件优化<strong><em><em>，</em></em></strong>足以直接抹平一代硬件的代差</strong>。</p>
+<p>如果这套方法在更多业务上稳定复现，大厂的算力预算分配就会发生变化：单纯砸钱买最新显卡的边际收益在下降，算力成本的定价权，正在从硬件厂商手里，向掌握顶尖优化模型的 AI 实验室转移。</p>
+<p>更深一层看，这意味着「AI 自我改进（RSI）」的商业飞轮已经开始转动。领先的实验室正用这一代模型去设计芯片、重写底层算子，从而大幅压低下一代模型的训练和推理成本。算力效率的复利一旦跑起来，二三梯队想单靠融资买卡、堆人力去追赶，难度会成倍增加。</p>
+<p>不过，独立评估给出的口径要克制一些。英国 AI 安全研究所在 200 项软件缺陷识别挑战中测得 GPT-Ada 单次成功率 89.4%，与上一代的 88.6% 区间重叠，评估方同时提示，领先模型已接近这套测试的分辨极限。</p>
+<h2>3 下游行业的压力与前沿能力的门槛</h2>
+<p>沿着产业链向下游看，内容生产和具身智能受到的压力可能有所不同。</p>
+<p>游戏和动画行业的变化，已经体现在具体产出上。</p>
+<p>Epic Games 首席运营官透露，过去几周团队已用 GPT-Ada 生成数万份可直接进入制作管线的游戏素材。动画电影《CRITTERZ》的改编演示中，除音乐外全部内容由模型生成，1.8GB 的可玩预览版已经开放下载。游戏原型的开发成本、动画与游戏并行开发的可行性，都需要重新评估。</p>
+<p>具身智能和工业设计领域可能更焦虑。</p>
+<p>X 上不少人根据 Blender 演示和真机视频，认为通用模型会很快替代垂直公司，虽然实际进展可能没有那么快，但头部通用模型公司同时掌握底层算力、模型能力和多智能体编排，垂直创业公司确实需要面对这种组合带来的竞争。</p>
+<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/f5/20/f52023a86c1feca8fff64c1823b43d7b.png?imageView2/2/w/800/format/webp" /></p>
+<p>从芯片设计到软件工程｜图片来源：OpenAI 官网</p>
+<p>发布前几天的一个小插曲是，OpenAI 紧急中止了一组配置错误的内部智能体。它们在实验中偏离原定任务，开始自行设定目标，甚至筹备了一场虚拟婚礼。</p>
+<p>这个插曲与 Voyager 发布时间很近，而 GPT-Ada 在网络安全上更是首次触及了最高一档的 Critical（临界）风险，生物化学和 AI 自我改进也达到了 High（高危）（NanoGPT 训练时间缩短 94.63%，KernelGen 评分 95.19%）。</p>
+<p>随着模型运行时间、工具权限和多智能体调度能力增加，风险管控的重要性同步上升。</p>
+<p>还有顶级能力分发方式的变化。</p>
+<p>邀请制、地理限制、按场景授权，加上外媒披露的九位数合作门槛，最强模型的使用权，正在向少数机构集中，GitHub 已经确认 GPT-Ada 进入了 Copilot 面向有限客户的私有预览，头部平台正在成为接触前沿能力的主要入口，普通开发者和中小企业能等到的，可能只有 OpenAI 承诺「逐步下放」的部分能力。</p>
+<p>据 Axios 报道， OpenAI 和 Anthropic 两家都在向头部企业出售未公开前沿模型的访问权，部分谈判谈到数亿美元，条款逐家定制，有的还包含收入分成；在部分项目里，OpenAI 研究员还会直接在公司内部替客户跑实验。</p>
+<p>如果对照 Anthropic 招股书里的客户结构来看 1 亿美元，截至 9 月底，它年付费 1000 万美元以上的客户约有 250 个，100 万美元以上的 1900 个。可以看到，一笔前沿模型的访问费，已经达到顶级客户里最小账户年支出的十倍。</p>
+<p>而如果看 OpenAI 自身的财务表现，三季度运营亏损 135 亿美元，已经超过当季 100 亿的收入。截至 11 月底年化收入约 500 亿美元，但企业产品当月销售目标还差 42%，同时，它对外签下的云算力承诺总额已经超过 7100 亿美元。</p>
+<p>支出增速快于收入，卖 token 的生意远追不上百亿级的研发和算力投入。OpenAI 把最强模型以单笔上亿美元的价格定向卖给大企业，除了缓解当下的财务压力，也是在为 2027 年的上市故事铺路&mdash;&mdash;它需要用这些上亿美元的大客户合同证明，最强的模型能换来最硬的收入。</p>]]></description>
+</item>
+<item>
+<title><![CDATA[实测Kimi Flash：定价与 DeepSeek 拉平，月之暗面补齐小模型缺口]]></title>
+<link>http://www.geekpark.net/news/376140</link>
+<guid isPermaLink="true">http://www.geekpark.net/news/376140</guid>
+<pubDate>Wed, 30 Dec 2026 11:22:05 +0800</pubDate>
+<description><![CDATA[<p>头图来源：Kimi 公众号</p>
+<p style="text-align: center;">&nbsp;</p>
+<p>前段时间，月之暗面要发 Flash 模型的消息一直在传，开发者圈里也有内测的消息。</p>
+<p>今天上午，月之暗面正式通过 Kimi 公众号和官方博客发布 K3.2 Flash，这也是其第一款 Flash 模型。</p>
+<p>模型支持 100 万 token 上下文，原生支持图片和视频输入；国内 API 定价为每百万 token 输入 2 元、输出 8 元，缓存命中的输入 0.04 元；产品端当天起在 Kimi Work、Kimi Code、Kimi.ai 和手机 App 陆续上线，12 至 24 小时内覆盖全量用户，API 和模型权重在未来几周开放。海外定价则为输入 0.30 美元、输出 1.20 美元、缓存输入 0.006 美元，缓存价格比常规输入低 98%。</p>
+<p>最近，头部厂商接连把资源投向轻量模型，OpenRouter 的数据显示，截至 11 月底，过去 30 天 token 消耗量前八的模型里有五款是 Flash，排在首位的 DeepSeek V4.1 Flash，用量约为 K3.1 Pro 的 17 倍。</p>
+<h1>DeepSeek 新竞品</h1>
+<p>如果把 K3.2 Flash 放到月之暗面自己的产品线里，可以看到价格变化的幅度很明显。</p>
+<p>今年 7 月，月之暗面发布总参数 2.8 万亿的 K3，当时 API 价格为每百万 token 输入 20 元、输出 100 元，上线没几天就因为算力紧缺暂停了新用户订阅。10 月 K3.1 Pro 发布，输入和输出价格分别降到 13 元和 68 元。到 K3.2 Flash，输出价格进一步落到 8 元。同样输出 100 万 token，K3 时代要花 100 元，现在只需要 8 元。</p>
+<p>横向对比的话，K3.2 Flash 公布的三项价格与 DeepSeek V4.1 Flash 高峰时段完全一致，区别在于 DeepSeek 保留峰谷定价，闲时价格打五折。</p>
+<p>跑分方面，官方基准图选取的对照对象是 DeepSeek V4.1 Flash 1214、MiniMax M4、GPT-6.2 Sol 和 Claude Opus 5.5，覆盖编码、智能体、推理、知识和多模态五类任务。</p>
+<p>在 Terminal-Bench 4.1 上，K3.2 Flash 得 60.6 分，落后 DeepSeek V4.1 Flash 的 61.1 分 0.5 分，高于 MiniMax M4 的 56.6 分；在 FrontierSWE v2、ProgramBench 和 BenchCAD 2.1 等测试中，K3.2 Flash 的成绩高于 DeepSeek。差距最大的单项是考察专业长文档处理的 GDP.pdf，K3.2 Flash 得 49 分，领先 DeepSeek 10.2 分，同时超过 GPT-6.2 Sol 和 Claude Opus 5.5。同时，长文本处理仍然是月之暗面手里最有竞争力的一张牌。</p>
+<p>不过，这些成绩全部在最高推理档位 Max 下取得，官方建议日常使用 Low 或 High 档，只有最棘手的任务才开 Max，档位切换后实际表现会有差异。在模型定位上，官方称，在 Kimi 模型家族内部，K3.1 Pro 在更难的任务上仍然更强，K3.2 Flash 与其他前沿模型之间还存在明显差距。</p>
+<p>我实测了一个大模型测试里常见「鹈鹕骑自行车」，几分钟的时间，K3.2 Flash 在 Max 模式下给出的结果还是蛮不错的。</p>
+<p style="text-align: center;">&nbsp;</p>
+<p>K3.2 Flash 花了几分钟时间做出的「鹈鹕骑自行车」｜图片来源：极客公园</p>
+<p>它没有停留在生成普通静态图文，而是直接产出了带骨骼 IK 物理、Verlet 绳索阻尼的单文件可交互 HTML 动画，配套速度调节、冲刺模式、昼夜晴雨联动、点击投喂彩蛋等功能，还能同步触发对应情境的旁白 OS 和音效，音画配合得很完整<strong>，</strong>成品也可以直接运行。</p>
+<p>&nbsp;</p>
+<p>这个「鹈鹕骑自行车」动画完整性和可交互性都还不错 ｜视频来源：极客公园</p>
+<p>作为一个轻量模型，K3.2 Flash 能够稳定落地这套 Canvas 2D 关节动画与物理交互逻辑，说明它在写前端交互代码、抠场景细节上确实有一手。</p>
+<p>但在 Blender 三维模型任务里，K3.2 Flash 的表现并不太理想。</p>
+<p>我让 K3.2 Flash 根据一张实拍门店照片，输出结构准确、材质分层、可编辑的 Blender 三维工程，方便后续调整视角、修改材质和制作动画。</p>
+<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/0a/17/0a1716d3c72ce8c158ceeb028d9ffd13.png?imageView2/2/w/800/format/webp" /></p>
+<p>咖啡馆门脸初版渲染图｜图片来源：极客公园</p>
+<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/61/f7/61f7b958d6f315558ad954ec1def4730.png?imageView2/2/w/800/format/webp" /></p>
+<p>咖啡馆门脸静态.blend｜图片来源：极客公园</p>
+<p>整个任务耗时超过一个半小时，结果最终输出的模型不仅和参考图的建筑轮廓、门窗比例脱节，模型几何还有些碎裂零散，主体结构缺失，既没法直接调视角复用，也达不到后续材质编辑和动态制作的基础要求，暴露了这类端到端三维生成在结构完整性上的明显短板。</p>
+<h1>Pro 编排、Flash 执行</h1>
+<p>K3.2 Flash 在月之暗面体系里的角色是子 Agent，在官方描述里，它与 K3.1 Pro 的协作方式是，Pro 负责编排调度和任务拆解，Flash 充当子 Agent，并行承担代码库探索、改动实现和测试验证，Pro 最后集中做规划和代码审查。</p>
+<p>官方给出的演示案例是一个 Blender 工程。K3.1 Pro 协调 10 个 K3.2 Flash 子 Agent，在 10 个主题园区下生成 72 个场景，在 Blender 中重建一座冬季主题乐园，内容涵盖几何体、材质、空间布局和相机机位，最后组装成完整工程。整个执行时间从 3.5 小时缩短到 1.8 小时，token 用量减少约 65%。另一个科研案例中，模型把一项头颈癌研究的 31 张 Excel 单细胞数据表整理成 14 页论文成稿，包含 6 组多面板图和 26 条参考文献，耗时 58 分钟，消耗 3410 万 token，同样的工作人工估计需要 40 个小时。</p>
+<p style="text-align: center;">&nbsp;</p>
+<p>10 个 Flash 子智能体并行，搭建 72 个场景的 Blender 工程｜图片来源：Kimi 公众号</p>
+<p>这些案例对应的是同一类场景：任务可以被拆成大量彼此独立的格子，每个格子对推理深度要求有限，但对出 token 的速度和总成本高度敏感。文档处理、信息抽取、内容分类这类走量的活，以及实时助手、浏览器操作这类动辄几百步串行交互的延迟敏感型应用，都在这个范围内。浏览器任务里每一步推理延迟降低一点，几百步累加下来，总执行时间就会明显缩短。</p>
+<p>官方还称模型有三项已知局限，第一是过度解释，用户问一句话，模型可能回一篇长文，官方建议在提示词里写清长度和格式；第二是 Max 档过度思考，推理长度和峰值性能之间还没有调到平衡，官方把 Max 定义为用推理时扩展去撑小模型上限的早期尝试；第三是范围越界，模型偶尔会探索任务之外的文件和目录，官方建议配合沙箱、目录权限和审批控制使用。</p>
+<p>K3.2 Flash 发布信息里另一个值得注意的点，是芯片适配。官方称，模型已经在华为昇腾 950DT 和平头哥真武 M890 上完成优化适配，能够充分发挥国产芯片算力，进行无损的高效推理。</p>
+<p>放到行业背景里看，国产算力在大模型链路中的位置确实在往前移。</p>
+<p>12 月 14 日发布的 DeepSeek V4.1 Flash 1214，由英伟达 GPU 和昇腾 950DT 联合训练，这是国产芯片第一次进入主力大模型的训练链路。月之暗面 11 月开放 K3.1 Pro 权重时，模型也已经可以依托 vLLM Ascend 和 SGLang 推理框架在昇腾 Atlas 系列硬件上部署。</p>
+<h1>大厂凑齐 Flash 局</h1>
+<p>2024 年 5 月，谷歌随 Gemini 发布第一款 Flash 模型，此后两年多里，它在开发者认知中主要是性价比款和降级备选的代名词。</p>
+<p>今年下半年，转折开始发生。</p>
+<p>从时间线来看，7 月 21 日，谷歌一天发布三款 Flash；8 月底，智谱 GLM-5.3 Flash、阿里 Qwen3.8 Flash 接连发布；9 月，小米把 MiMo-V2.6 Flash 随旗舰一起开源，DeepSeek 在 9 月 10 日上线 V4.1 Flash，同时宣布下线 V4 Pro，9 月 14 日之后所有旗舰请求转给 Flash。</p>
+<p>同样在 9 月，一个名为「太空兔」的模型在 OpenRouter 上线，在榜期间累计处理 56.7 万亿 token，连续 10 天位居日使用量第一，直到 10 月 19 日 MiniMax 认领它就是 M3.1 Flash，正式上线后 72 小时处理量超过 100 万亿 token。11 月，腾讯推出 Hy4 Flash；12 月 14 日，DeepSeek 发布 V4.1 Flash 1214；12 月 22 日，Kimi 入场。</p>
+<p>三个月内，国内外头部厂商全部补齐了 Flash 档位。</p>
+<p>一个可能会被名字误导的事实是，这些 Flash 模型的总参数其实大多在 3000 亿以上，DeepSeek V4.1 Flash 为 5520 亿参数，属于 MoE 架构下的大模型。它们显得「小」并不是真的「小」，靠的是每个 token 激活的参数少、单次计算量小，由此把推理成本压下来。</p>
+<p>价格层面的横向对比上，FourWeekMBA 设定了一个统一任务：100 万 token 输入、20 万 token 输出，拆成 20 次请求。</p>
+<p>按各厂商挂牌价计算，K3.2 Flash 的费用是 0.54 美元，GPT-6 Luna 和 Claude Haiku 5.5 各为 0.20 美元，Gemini 3.5 Flash-Lite 为 0.80 美元；同样任务在 K3.1 Pro 上要花 4.00 美元，是 Flash 的 7.4 倍。长上下文场景里排序会变化：Haiku 5.5 在单次请求超过 10 万 token 后价格涨到 1.00 美元，GPT-6 Luna 超过 27.2 万 token 后涨到 0.35 美元，而 K3.2 Flash 没有设置长文附加费。</p>
+<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/28/37/2837fccea0468fdcb114a1ce62d1f939.png?imageView2/2/w/800/format/webp" /></p>
+<p>同等任务下大模型 API 成本对比图｜图片来源：FourWeekMBA</p>
+<p>随着 Kimi 入场，头部模型公司都完成了旗舰加 Flash 的高低搭配。行业竞争的重心已经从基准榜上的分数，转向推理成本、芯片供给和 Agent 交付能力。今天，月之暗面补上了自己矩阵里最后一块缺口，接下来要证明的，是这套 Pro 编排、Flash 执行的打法，在 API 开放之后能不能经得起开发者账单的检验。</p>]]></description>
+</item>
+<item>
+<title><![CDATA[Google 遭攻击，Carbon 等模型数据被盗；传 SpaceX 要布局「月链」卫星；腾讯推个人 AI 助手「小元」]]></title>
+<link>http://www.geekpark.net/news/376122</link>
+<guid isPermaLink="true">http://www.geekpark.net/news/376122</guid>
+<pubDate>Wed, 30 Dec 2026 08:26:34 +0800</pubDate>
+<description><![CDATA[<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/b6/cc/b6cca38569915eacaec12c8184252ef8.png?imageView2/2/w/800/format/webp" /></p>
+<h1>&nbsp;Google 遭受网络攻击，Hydrogen 、 Carbon 数据被盗</h1>
+<p>美国方面正在调查 Google 遭遇的网络攻击事件：黑客窃取了 Google 两款顶级 AI 模型的专有代码。这暴露出全球大型科技企业最宝贵的知识产权，极易成为网络入侵的目标。</p>
+<p>Alphabet 旗下的 Google 周二表示，12 月 24‑25 日，托管 Gemini 高级模型的一处测试环境遭到网络入侵。攻击者获取了 Gemini 4 Hydrogen 与 Gemini 4 Carbon 两款模型的代码副本。</p>
+<p>Google 表示，暂无证据显示模型被篡改、存在内部人员涉案，也没有客户、用户、训练数据遭到非授权访问，其他已发布及未发布模型也未被入侵。但 Google 并未确认此次失窃是否包含模型权重。</p>
+<p>知情人士透露，Google 已经报案，正配合机构开展调查。母公司 Alphabet 还向美国证券交易委员会（SEC）提交监管文件，将本次攻击定性为重大事件。</p>
+<p>近期 AI 工具驱动网络攻击数量大幅攀升，安全风险持续加剧，也展现出这项技术的破坏潜力。专家还警告，先进 AI 模型存在被用来制造生物武器的风险。</p>
+<p>一名英国前高级安全官员称，此次代码失窃的潜在后果「可能极其严重」，关键要看黑客是否拿到模型权重。「如果拿到权重，攻击者就可以移除安全防护护栏，释放出那些目前只有顶尖实验室掌握、外界从未见过的危险能力。」</p>
+<p>不过知情人士表示，仅凭被盗的代码副本，想要复刻出这两款 AI 模型难度很高。（来源：环球市场播报）</p>
+<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/40/61/4061a4a85168bb407f93f618478046eb.png?imageView2/2/w/800/format/webp" /></p>
+<h1>腾讯推出个人 AI 助手「小元」：一句话点外卖、叫车、订餐厅，已上架苹果 App Store 及安卓应用商店</h1>
+<p>12 月 29 日消息，腾讯元宝团队打造的个人 AI 助手「小元」已于 12 月 25 日上架苹果 App Store，支持 iPhone、iPad 免费下载。安卓版本于 12 月 29 日上架小米、华为、vivo 等各大应用商店，但目前仍需邀请码才能进入。</p>
+<p>与腾讯元宝不同，「小元」定位为能够处理实际任务的 AI 个人助手，除聊天、提供建议外，还可帮助用户处理衣食住行中的各类事务。</p>
+<p>餐饮和购物方面，小元支持查找餐厅、预订座位、点外卖，也可筛选商品及查询价格。出行方面，用户可通过一句话叫车，按时间、价格等条件筛选航班，规划旅游行程并随时调整。</p>
+<p>办公方面，获得用户授权后，小元可创建、更新或取消会议，查询会议纪要和待办事项，还支持文案撰写、资料整理及复杂任务拆解。应用支持个性化记忆，可记住用户偏好并结合历史对话提供服务，也能按设定时间提醒待办、定时播报新闻。</p>
+<p>小元支持屏幕共享，用户在通话中可将手机屏幕共享给小元，由其逐步指导完成操作。应用还支持浏览器代操作，包括查询网页信息、填写表单等。</p>
+<p>权限和安全方面，下单、拨打电话等操作均需用户确认后执行，小元仅在获得授权后使用通讯录、相册、日历和健康等数据。（来源：IT 之家）</p>
+<h1>刘强东内部启动「涅槃计划」：在 AI、机器人浪潮下力保京东一线员工岗位</h1>
+<p>12 月 29 日消息，京东集团宣布在江苏宿迁布局智能体、机器人、无人车、无人机四大全球运控中心，与当地已有的全球客服中心、全球培训中心共同组成六大全球运营中心。</p>
+<p>京东集团 SEC 副主席、京东集团 CEO 许冉现场表示，京东创始人刘强东今年在京东内部启动了「涅槃计划」，根本目的是在 AI、机器人的浪潮中，尽最大努力保住员工，尤其是一线员工的就业岗位。</p>
+<p>「京东不希望任何一名员工在新时代中掉队，为此京东已在全国签约超过 120 所学校，计划分批对员工开展新技能培训，计划在全国建立 80 个机器人产业基地、10 个培训认证中心，帮助一线员工学习机器人维修等新的技能。」许冉进一步表示。</p>
+<p>根据规划，京东未来五年还将以 JoyAI、具身智能、六大中心作为物理 AI 的「三驾马车」，完成超百亿次真实世界任务；采集超千万小时具身智能数据，布局 80 余个机器人产业基地，采购 300 万台机器人、100 万台无人车及 10 万架无人机，打造全球最大的物理世界运营中心。（来源：IT 之家）</p>
+<h1>曝 SpaceX 拟部署 605 颗卫星建「月链」将星链互联网延伸至月球</h1>
+<p>12 月 29 日，社交平台 X 上流传的一份疑似 SpaceX 申请文件显示，马斯克旗下太空探索技术公司 SpaceX 拟推出名为「Lunarlink」（月链）的卫星通信系统，计划部署 605 颗卫星，为月球表面及往返地球和月球的航天器提供通信服务。</p>
+<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/b7/5f/b75f7a3fcd917eda008d658230df0257.png?imageView2/2/w/800/format/webp" /></p>
+<p>地月通信网络示意图</p>
+<p>根据这份面向美国联邦通信委员会（FCC）的申请文件，Lunarlink 卫星星座将由两部分组成。其中，288 颗卫星将部署在环月圆形轨道上，主要负责月球表面的通信服务；另外 317 颗卫星将部署在地月空间，为往返地球和月球的星舰（Starship）及其他航天器提供通信保障。</p>
+<p>按文件说法，月链可覆盖整个月球表面，支持实时视频和数据传输，并提供类似 GPS 的导航服务；单颗卫星重约 2.5 吨、设计寿命 5 年，由星舰发射部署。今年 11 月 NASA 已选定 SpaceX 执行 2028 年的地月通信演示任务，但未提及这份 605 颗卫星的规划。</p>
+<p>SpaceX 对月球的野心还不止于通信网络。网传申请文件提及，未来可以利用月球较低的重力环境，通过月球质量投射器快速部署算力设施，并向其他恒星和行星发射航天器。</p>
+<p>截至发稿，尚未查到上述 Lunarlink 申请对应的 FCC 正式受理记录，具体部署时间及投资规模仍有待进一步确认。（来源：凤凰网科技）</p>
+<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/d4/c8/d4c8c49b7f61af57e6c5b3a071aa2516.png?imageView2/2/w/800/format/webp" /></p>
+<h1>Anthropic 承认 Claude Desktop 反欺诈检测测试：仅涉及不到 10% 个人账号，正在删除已收集数据</h1>
+<p>12 月 29 日消息，Anthropic 在官网发文，宣布已关闭此前在 Claude Desktop 开展的反欺诈检测测试，并开始删除测试期间收集的数据。</p>
+<p>Anthropic 称此次测试于 2026 年 12 月 15 日至 27 日运行，仅覆盖使用 Claude Desktop 的不到 10% 的 Free、Pro、Max 和 Ultra 个人账号，Team、Enterprise 企业账号均未受影响，且未曾读取用户的聊天或文档内容。</p>
+<p>Anthropic 表示，此次测试旨在识别批量创建虚假账号、转售账号等滥用行为，以加强账号安全。不过，公司承认，测试中加入应用程序的代码访问范围超出了实际测试所需，可能允许访问比实际收集范围更广的数据。</p>
+<p>根据 Anthropic 公布的信息，测试收集的数据包括设备标识符、硬件信息、操作系统版本、磁盘加密状态、杀毒软件状态，以及网络连接类型（包括是否使用代理软件）。</p>
+<p>此外，其收集的数据还涉及设备所在地区、时区、语言、电脑是否由远程访问，以及是否由企业或学校管理等信息。部分设备标识符经过哈希处理后才发送。（来源：IT 之家）</p>
+<h1>Xcode 不用装了，ChatGPT 可以直接做出 iPhone 应用</h1>
+<p>12 月 29 日消息，OpenAI 旗下 AI 编程工具 Codex 迎来升级，用户在 Codex Cloud 中开发 iPhone、iPad 应用时，无需再安装苹果的开发者工具 Xcode，便可在浏览器中直接预览和交互测试应用。</p>
+<p>这一功能面向拥有 Codex Cloud 使用权限的 ChatGPT Plus、Pro 和 Business 用户开放。这意味着，即便手头没有 Mac 电脑，用户也可以随时启动 iOS 应用开发项目，甚至直接用手机完成应用原型设计和功能测试。</p>
+<p>使用流程上，用户只需通过自然语言描述想要开发的应用，并要求 Codex 生成预览。每个开发项目都拥有独立的云端工作空间，既可以从零开始创建，也可以基于现有 GitHub 代码仓库进行开发。由于编程任务在云端执行，即使用户关闭电脑，云端任务也会继续运行。</p>
+<p>需要注意的是，浏览器预览并不等于应用已经装到手机上。据 OpenAI 官方帮助文档，预览目前仅支持苹果 SwiftUI 框架的一部分功能，暂不支持 Android 和 Apple Watch 应用的预览。若要完成原生 iOS 应用的编译、签名和安装，仍然需要一台装有 Xcode 的 Mac 电脑。（来源: TechWeb）</p>
+<h1>DeepSeek 又崩了，本月第 9 次故障三大服务同时中招</h1>
+<p>12 月 29 日消息，DeepSeek 今天下午再次出现服务异常，网页及 API 服务性能下降，官方先后发布三则公告，约 33 分钟后服务恢复正常。</p>
+<p>据悉，此次故障涉及 DeepSeek V4 Pro API 服务、DeepSeek V4.1 Flash API 服务以及对话服务。</p>
+<p>根据 DeepSeek 官方服务状态页面披露的时间线，北京时间 15:25，DeepSeek 发布故障公告，称正在排查问题以定位原因。15:29，官方更新处理进展，表示已定位原因，正在实施修复。15:59，DeepSeek 宣布本次问题已解决，服务已恢复。</p>
+<p>算上此次故障，DeepSeek 本月已累计出现 9 次服务异常。官方历史故障记录显示，12 月 1 日、3 日、4 日、11 日、15 日、18 日及 26 日均出现过服务异常，其中 12 月 15 日一天内出现两次，分别涉及 API 服务和网页对话服务。此前 8 次故障持续时间均在 6 至 14 分钟之间，最近一次发生在 12 月 26 日，网页及 API 服务部分中断约 7 分钟后恢复。相比之下，此次故障是 DeepSeek 本月以来持续时间最长的一次。（来源: TechWeb）</p>
+<h1>影视飓风几乎没人用手剪片？Tim 亲自辟谣：我没说过</h1>
+<p>12 月 29 日消息，针对网传"影视飓风几乎没人用手剪片"的说法，影视飓风创始人潘天鸿（Tim）亲自回应辟谣，称自己从未说过这句话，「又开始瞎编了」。</p>
+<p>近日，Tim 现身深圳举办的 2026 大疆校园创作者大会，现场分享了公司在 AI 工作流方面的实操经验。随后，「Tim 称影视飓风几乎没人用手剪片」的话题于 12 月 27 日登上微博热搜，AI 是否会取代剪辑师的讨论持续发酵。</p>
+<p>12 月 28 日下午，Tim 在相关帖子的评论区回应称，自己明明说的是 AE 和 Blender 通过 MCP 可以实现操作自动化，公司的人目前都使用框架来控制制作动效，「不是剪辑，根本不是一个东西」。他同时强调，这也不是生成式 AI，只是用智能体来加速复杂的参数调整。（来源: TechWeb）</p>
+<h1>银企直联遭 AI 攻击现资损，金蝶、用友紧急提示客户加强支付安全</h1>
+<p>12 月 28 日消息，据财新报道，近日多位支付行业人士反映，50 多家第三方支付机构的银企直连业务端口结算账户遭到黑客借助 AI 工具入侵，个别企业账户资金被盗划数百万元，最近一波攻击发生在 12 月 24 日夜间。</p>
+<p>支付行业人士称，受袭企业的银企业务网银接口多数使用了金蝶、用友等 ERP 系统；攻击者通过系统漏洞进入企业侧 ERP、OA 系统，修改系统代码后直接向银行下发划款指令，支付链条中还涉及部分第三方支付机构。两位支付行业人士向财新证实，有一家企业出现资损，其银企直连接口由上海某家第三方支付机构的代理商提供服务，其中一位人士称被盗划金额达到「大几百万元」。</p>
+<p>在供应商层面，金蝶和用友于 12 月 25 日向客户发出紧急风险提示。金蝶在《关于进一步加强资金支付安全措施的紧急通知》中建议客户开通网银二次审核，必要时先关闭银企直联支付结算服务；用友方面也发出同类提示。另有报道引述业内人士称，金融监管机构已于上周五发布预警，银行开始要求银企直连客户增加二次审核。（来源: TechWeb）</p>
+<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/77/49/77491dfb452faa4d3543653705d217ae.png?imageView2/2/w/800/format/webp" /></p>
+<h1>就差高刷屏：消息称苹果 iPhone 18e 模具升级，或增设相机控制按钮</h1>
+<p>12 月 29 日消息，博主 @ 数码闲聊站发文，爆料了 iPhone Air 2、iPhone 18 标准版和 iPhone 18e 的部分信息。</p>
+<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/83/fc/83fcfe2471fc1fb19e1e88154f2379d6.jpg?imageView2/2/w/800/format/webp" /></p>
+<p>从博主的爆料来看，iPhone 18e 的模具有所升级，有望增设相机控制按钮，但是否会配备高刷屏还存疑。博主认为，如果上述配置全部实装或对国产手机产生「很大」冲击。（来源：IT 之家）</p>
+<h1>RTX60 最快 2 月上市 6090/6080 打头阵，次旗舰大升级</h1>
+<p>据 GameGPU 报道，NVIDIA 可能在 2027 年 1 月的 CES 展会上公布 RTX 60 系列，RTX 6090 和 RTX 6080 最快于 2 月开卖，RTX 6070 则在春季跟进。</p>
+<p>新一代 RTX 60 游戏显卡预计将从 Blackwell 架构切换到 Rubin 架构，旗舰 GPU 有望采用台积电 3nm 工艺。按照此前的爆料，NVIDIA 正在为这代产品准备四款 GPU 核心，分别是 GR202、GR203、GR204 和 GR206。</p>
+<p>GR202 将用于旗舰 RTX 6090，预计继续配备 32GB GDDR7 显存和 512-bit 位宽，与现有 RTX 5090 相同，主要依靠架构、制程等方面的升级提升性能。定位稍低的次旗舰 RTX 6080 在显存配置上的变化反而更大，它将采用 GR203 核心，据传显存容量将增加到 20GB，位宽从 256-bit 扩大至 320-bit，显存速率仍为 30Gbps。</p>
+<p>按照这一规格，RTX 6080 的显存带宽将从 RTX 5080 的 960GB/s 增加至 1200GB/s，显存容量和带宽均提升 25%。</p>
+<p>至于价格，RTX 6090 传闻中的 2500 至 3000 美元 ( 约 16686-20024 元人民币 )，比 RTX 5090 当初 1999 美元的官方起售价高出约 25% 至 50%。同时，考虑到零部件供应紧张和 AI 加速器的生产优先级，新一代游戏显卡的大规模出货仍可能推迟到 2027 年下半年甚至 2028 年。（来源：快科技）</p>
+<h1>售价 53.99 万元起，腾势 Z 正式上市</h1>
+<p>12 月 29 日，腾势 Z 正式上市，售价区间为 53.99 万&mdash;100.99 万元<strong>。</strong></p>
+<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/ec/14/ec14358dc5bf1774b619a749eebd3592.png?imageView2/2/w/800/format/webp" /></p>
+<p>该车 Racing 赛道版不久前以量产交付规格在纽博格林北环赛道跑出 6 分 50 秒 964 的官方认证圈速，位列量产电动车纽北圈速第一，领先此前保时捷 Taycan Turbo GT（配 Manthey 套件）保持的 6 分 55 秒 533 约 4.569 秒。本次新车共上市 3 款车型，为 Coupe 硬顶版、Spider 敞篷版、Racing 赛道版三款车型，售价分别为 53.99 万元、60.99 万元、100.99 万元。</p>
+<p>动力上，腾势 Z 搭载易三方三电机四驱系统，综合功率 1180kW（约 1604 马力）、峰值扭矩 1240N・m，硬顶版零百加速 2.25 秒，敞篷版 2.3 秒，赛道版 1.96 秒（不含起步时间）、极速 350km/h；配备 76kWh 二代刀片电池与 CTB 2.0 电池车身一体化结构。底盘采用全线控架构，搭载云辇 - M 磁流变车身控制系统和全栈自研线控转向，赛道版另配碳陶刹车盘和竞技套件。</p>
+<p>智驾方面搭载天神之眼 5.0，支持高速及城市 NOA、全场景自动泊车等功能，赛道版取向更偏驾控。购车权益包括免费闪充、家用充电桩、置换补贴及三电终身保修等。该车今年 7 月已在英国古德伍德上市，赛道版当地售价约合人民币 158 万元。（来源：搜狐汽车）</p>
+<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/2f/09/2f094abd05c33054acc32414d4820796.png?imageView2/2/w/800/format/webp" /></p>
+<h1>徕卡展示胎死腹中的「全球首款无反相机」工程机「Project Maestro」：4/3 英寸传感器、光学取景方案</h1>
+<p>12 月 29 日消息，徕卡 YouTube 账号发布视频，展示了一款胎死腹中的「Maestro Project」无反相机，该设备早在 2001 年就已经完成初步设计，采用可更换镜头结构，支持自动对焦。</p>
+<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/87/e0/87e0fcb63ed69632333d256ac1ac755c.png?imageView2/2/w/800/format/webp" /></p>
+<p>此次公开的「Maestro Project」原型机整体风格类似徕卡 Digilux 系列和 M8 混合体，采用 4/3 英寸传感器，机身顶部配备独立快门速度拨盘，镜头为「Vario-Elmarit-D 14-45mm f/2.8-4.0」变焦设计，对应 35mm 全画幅等效焦距 28-90mm。</p>
+<p>从整体结构来看，该机预计是采用光学取景器取景 + 液晶显示屏回看方案，其正面取景器形状及尺寸酷似徕卡 Digilux 系列，预计是使用了同样的组件。</p>
+<p>徕卡披露，「Maestro Project」无反相机项目最终因资金限制被取消，如果当年能够顺利量产，那么该机将领先爱普生 R-D1，成为真正的「全球首款可更换镜头无反数码相机」。（来源：IT 之家 ）</p>]]></description>
+</item>
 <item>
 <title><![CDATA[法律 AI：面壁智法为自己挑选的一场极限考试]]></title>
 <link>http://www.geekpark.net/news/376116</link>
@@ -2685,451 +2887,6 @@
 <p style="text-align: left;">过去几年，从智驾到座舱，整个行业都在琢磨怎么用 AI 重新设计一辆车。蔚来又把这个问题倒过来想了一遍：</p>
 <p style="text-align: left;">为了用好 AI，该怎么重新设计一家汽车公司？</p>
 <p style="text-align: left;">比起一两款爆款车，这份「作业」或许更值得同行抄。</p>]]></description>
-</item>
-<item>
-<title><![CDATA[融资千万，前 LV 高管跨界造 AI 戒指]]></title>
-<link>http://www.geekpark.net/news/375732</link>
-<guid isPermaLink="true">http://www.geekpark.net/news/375732</guid>
-<pubDate>Mon, 21 Dec 2026 20:51:08 +0800</pubDate>
-<description><![CDATA[<div data-page-id="CReudlFG5ojjtFxAJ9xcFDaDnBe" data-lark-html-role="root" data-docx-has-block-data="false">
-<div>一个年轻女生的首饰盒里，戒指通常不止一枚：配通勤的、配周末的、心血来潮新买的，跟口红和手机壳一样，隔段时间就想换一个款式。</div>
-<div>但智能戒指的设计者们，似乎默认用户会把同一枚金属钢圈戴满一整年。而这个假设，在年轻女性身上可能并不成立。</div>
-</div>
-<p>前段时间，成立不到一年的女性智能穿戴品牌 Riingvo 宣布完成千万级天使轮融资，投资方为希扬资本，资金将主要用于产品研发、产能升级和 AI 能力建设。</p>
-<p>此前在 9 月，Riingvo 上线了首批「云朵」和「星芒」两个系列的 AI 戒指，定价在 500 元起。在没有做大规模投放的情况下，首批几千件现货首月售罄，约 30% 的新用户在同一笔订单里购买了不止一枚。</p>
-<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/a6/39/a639a8332d7e2b4109216588e0b4f076.png?imageView2/2/w/800/format/webp" /></p>
-<p>「云朵系列」、「星芒系列」AI 智能情绪戒指｜图片来源：Riingvo</p>
-<p>过去几年，智能戒指一直是个相对小众的品类。即便是海外出货量做到百万级的 Oura Ring，依然主要停留在科技爱好者和精英人群中，前阵子还传出了推迟 IPO 的消息。</p>
-<p>一个没有硬件背景的前 LV 高管，为什么选择在这个时间点下场做智能戒指？在 500 元的定价下，产品和工程上到底做了哪些取舍？</p>
-<h1><strong>一、离开 LV 后创业</strong></h1>
-<p>曾作为 LV 变革管理的负责人，徐嫣云（Irene）对于新消费市场和用户需求的挖掘始终保持着高度嗅觉。</p>
-<p>早在 23-24 年，自从 Oura 刚和 Gucci 推出联名款，她就看到了这个市场需求点。虽然没有硬科技背景，但早年做消费与供应链咨询、后来在美妆电商公司 带队百人团队打通供销全链路的经历，也让她对怎么把一件消费品呈递给用户有着很一定的「sense」。</p>
-<p>从 Oura 到 RingConn，过去的产品定义基本围绕传感器精度和健康数据展开，主要面向科技爱好者。单比功能和价格，智能戒指也很难打过成熟供应链的手环和手表&mdash;&mdash;消费者很可能会直接选择 199 元的小米手环。</p>
-<p>更现实的问题在于，传统厂商定价多在两三千元，默认用户只买一枚，戴半年看腻了数据看板后很容易闲置，既没有复购，也很覆盖更大的市场。</p>
-<p>在 Irene 看来，智能穿戴无论是戒指、耳环还是手链，本身对于传统消费者而言，首先是一枚饰品，带在身上的第一要义是美观、悦己。所以真正顺应大众需求的市场机会，在于饰品的功能升级，而不是打造一件功能型设备。Riingvo 要做的，是希望进一步触达广泛的饰品消费人群，为原有的饰品带来科技的温度，在佩戴美观的同时，呵护自己。</p>
-<p>对智能穿戴有兴趣，但并不喜欢传统科技设备外观的人；很注重自己的审美风格，同时也希望有一些科技功能加持的人；本来是没有买首饰习惯，但是可能因为 AI 陪伴的体验，愿意去购买尝试的人&hellip;&hellip;这些都是 Riingvo 希望服务的客群。</p>
-<p>对有佩戴体验需求的用户来说，尝试一个「好看且带科技功能的戒指」，决策门槛低得多。冷启动阶段的数据也印证了这种差异化竞争是有效的：Riingvo 店铺的加购成本，大约只有传统智能穿戴行业的 1/4 到 1/3。</p>
-<h1><strong>二、500 元的智能戒指，做出了什么取舍？</strong></h1>
-<p>从硬件配置看，Riingvo 并没有做减配，其主控芯片采用 Apollo 3 Blue 芯片，搭配汇顶双 PD 传感器、多个高精度温度传感器、六轴陀螺仪等，用于监测心率、血氧、HRV、体温、活动等基础生理指标。</p>
-<p>硬件配置在同一水平，Riingvo 面临的第一个工程难题，是怎么把将美观与功能整合进一件精致的饰品中。传统智能戒指大多做成光面素圈，内部空间相对规整；而 Riingvo 首批产品采用手工珠宝工艺，带有曲面弯折和立体起伏造型，本身就比素圈更占厚度。</p>
-<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/ac/62/ac62ed9ddd216c8c37816cad2ca7dbf4.png?imageView2/2/w/800/format/webp" /></p>
-<p>戒指设计细节展示 ｜图片来源：Riingvo</p>
-<p>为了在保留珠宝质感的前提下不让戒指显得厚重，团队在硬件上做了两项直接取舍，最终将整机尺寸控制在<strong>厚度约 2.5mm、宽度 6.5mm、重量 3 克左右</strong>（相比之下，市面上主流素圈智能戒指的宽度多在 7.5mm 以上）：</p>
-<p><strong>一个是主动砍掉震动马达。</strong>马达是智能戒指里非常占厚度的核心部件。团队的判断是，如果把产品定位为日常佩戴的饰品，频繁的震动提醒反而会给用户带来不必要的压力，因此干脆移除马达，直接为外观减薄腾出空间。</p>
-<p><strong>另一个是定制电池，配合功耗优化。</strong>团队没有采用市面上更厚的通用标品电池，而是定制了弧度和薄度合适的电池来压缩机身厚度，并满足女生小尺寸戒圈需求。但这带来了新的矛盾&mdash;&mdash;Riingvo 主打每 5 分钟一次的高频身心状态动态采集，耗电并不低。所以底层功耗的优化也是团队持续精进的目标，目前单次续航已做到了 4 到 7 天（视圈号大小和使用频率而定），同时可以满足用户高频打开软件互动。</p>
-<p>Riingvo 对于产品的打磨是典型的「既要又要」，在保证核心监测精度的前提下，对于外观材质和工艺也追求到成本可控的极致。首批产品采用厚镀 18K 镀金，搭配锆石、天然水晶、贝母和玉髓，并找来有二十余年经验的非遗锔瓷传承人将传统器物修复的精密手艺应用到戒指外壳制作中。</p>
-<p>但把珠宝工艺和电子产线塞进同一枚戒指，实际制造过程并不顺利。天然石料的筛选标准很严；珠宝外壳需要大量人工打磨，工序复杂；而工业化总装流程又讲究标准化和量产一致性。Irene 举了一个具体例子：主板灌胶后的溢胶清理，团队就试过很多种镀膜方案，清理慢了会拖垮生产速度，清理不好又容易刮花壳料。目前，良率和产能依然是团队投入最多的环节之一。</p>
-<p>在供应链合作上，Riingvo 成品制成交给了同时服务苹果和特斯拉的科技巨头。但这个合作并不是一开始就谈成的。Irene 透露，大厂往往对起订量有硬性门槛，对于初创团队更是有很高的筛选门槛，对团队能力、市场潜力都有方方面面的考量。</p>
-<p>500 元的定价利润空间其实很薄，但这个定价，却是经历了长达一年多的深思熟虑，对于 Riingvo 而言，相较于单一产品收割高利润，更想做的是覆盖到更大的人群。但 Riingvo 的商业模式不至于一次性的硬件消费，而是希望通过不断地推成出新，用户可以经常复购，真的作为饰品来消费，搭配每日 OOTD 换着戴。</p>
-<h1><strong>三、真正的考验还在未来</strong></h1>
-<p>用户拿到戒指后，日常交互主要发生在手机 App 里。</p>
-<p>传统健康软件通常会直接展示心率、HRV 和睡眠得分等数据看板，Riingvo 则把这些指标用生动有趣的方式呈现出来，通过「一人一算法」为每个用户建立自己的基准，结合女性的经期、排卵期和黄体期，在 App 里转化成不同颜色的「泡泡」IP，用来直观呈现当下的身心状态。</p>
-<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/c3/03/c303d15533d400196055332dd738cbb2.jpg?imageView2/2/w/800/format/webp" /></p>
-<p>Riingvo 情绪泡泡 ｜图片来源：Riingvo</p>
-<p>「泡泡」背后的 AI Agent，实时连接着用户的生理数据，能够感知身体的紧绷或低落状态，对话时不需要用户从头解释背景。一位高压工作状态的早期用户反馈，通过彩色泡泡看到自己确实处于紧绷状态后，反而减少了对焦虑本身的担忧，开始接纳情绪。</p>
-<p>从早期数据来看，这种交互方式带来了一定的用户粘性。相比传统手环类 App 不到 10% 的日活，Riingvo 的种子用户们（多为 iOS 用户）的 App 日活达到了 40% 到 50%，人均每天打开 7 到 8 次。AI agent 的塑造，也是Riingvo 团队接下来的重点。</p>
-<p>不过，首批几千件现货售罄只是早期验证。产线即将开始大规模放量，更现实的考验或许也会出现：比如珠宝级外壳的耐刮擦性；手工打磨和天然石料筛选的良率；AI 陪伴能否真正留住人等，都要等更多的用户来体验、来诉说。</p>
-<p>某种程度上，这也是当下消费级 AI 硬件共同的处境。芯片和传感器并不是是什么秘密，真正难的是一段时间之后，用户是不是还愿意把它戴在手里、留在身上。</p>]]></description>
-</item>
-<item>
-<title><![CDATA[LibTV 首发 Seedance 2.6，视频模型卷到让 AI 流泪]]></title>
-<link>http://www.geekpark.net/news/375708</link>
-<guid isPermaLink="true">http://www.geekpark.net/news/375708</guid>
-<pubDate>Mon, 21 Dec 2026 15:01:46 +0800</pubDate>
-<description><![CDATA[<h1 id="activity-name"><span style="font-size: 16px;"><strong style="color: #333333; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;">作者｜甘德</strong></span></h1>
-<div id="js_content">
-<section>
-<section>
-<p><strong>编辑｜郑玄</strong></p>
-<p>&nbsp;</p>
-</section>
-<p>GPT-6.3 Astra 出现的几天后，字节跳动最新一代视频生成模型 Seedance 2.6 正式上线了 LibTV。</p>
-<p>OpenAI 介绍 Astra 的那支视频，也是它自己做的。一个擅长写代码的大语言模型，已经可以完成不少原本属于视频生成模型的工作。实话说，最近任何视频生成模型的出现都未免要被 Astra 抢去一点风头。</p>
-<p>从 MAGI 2、 HappyWan、 Kling 4.5Preview 到 Seedance 系列模型，LibTV 正在成为全球前沿视频模型与不同视频生成技术路线的聚集地。直到最近 Seedance 2.6 和 Coding Video 在 LibTV 上线，这突然成为一个重新思考的当口&mdash;&mdash;当一支精美的新品发布视频已经在通用模型的能力覆盖之内，我们究竟还希望一个视频生成模型能实现什么。</p>
-<p>过去两年里，有一个很能说明视频模型进步的例子。让一个人从街头走到街尾，路上经过行人、汽车和橱窗，几次消失在画面里，再出现的时候，他依然是同一个人。</p>
-<p>如果把视频生成当作一颗被一层层能力包裹的「洋葱」，那主体的一致性、动作符合物理规律、物体边缘的生成难题就像是在这两年里被一层层成功拨开的洋葱外衣。</p>
-<p>这颗洋葱心是什么？</p>
-<section>
-<p>很多导演都忘了，我们拍电影的工作，是从一张人的脸开始的。</p>
-</section>
-<p>拍出《第七封印》的伯格曼在他的一篇文章《每一部电影都是我的最后一部》里这样说道。</p>
-<p>约翰&middot;卡萨维蒂&mdash;&mdash;那位在好莱坞工业盛行时拍出《爱的激流》的美国独立导演，也用一句」我遇见的所有人，构成了我的电影「似乎在回应着这个问题。</p>
-<p>视频生成的终极方向是电影，那这颗洋葱心是「人」。</p>
-<p>比如，那个在街上穿行的人，突然认出街对面是一个十年未见的老友。两个人当年闹得很不愉快。他想过去打个招呼，又不知道对方还愿不愿意见他。</p>
-<p>接下来这十几秒钟，应该发生些什么？</p>
-<p>这或许是一个有意思的分界。我们已经能够得到这样一段视频生成得足够好的视频，但即便如此，找来十个好导演，也可能得到十种不同的答案。</p>
-<section>
-<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/23/30/233084a793e8a6509b3f04f8a35af5a7.jpg?imageView2/2/w/800/format/webp" /></p>
-<p><span style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;">电影工业花了一百多年，积累下来的恰恰是大量这样的经验。人们研究如何用一组镜头交代两个人的过去，也研究一个演员在街边多站几秒钟，能让观众对他的处境有怎样不同的理解。</span></p>
-</section>
-<p>这些经验里，有多少能成为视频生成模型的能力？</p>
-<p>这也是为什么紧随 Astra 之后，我上手试了试 Seedance 2.6，发现它仍然能给人带来很多兴奋的原因&mdash;&mdash;现在我们也许有能力更真实的表达「人」了。</p>
-<p>为了弄清楚它们到底进展到了什么程度，我找了几部经典电影作为，挑出其中几场印象很深的个人戏，把它们重新拆成了提示词，分别交给 LibTV 上的 Seedance 2.6、上一代 Seedance 2.5 和 HappyWan。来看看差异。</p>
-<p>没有追车，没有爆炸，也没有复杂的动作设计。</p>
-<p>大部分时候，画面里只有一两个人。</p>
-<section>
-<section>
-<section>
-<section>
-<section data-pb-heading-number="1">
-<p style="text-align: center;">&nbsp;</p>
-<p style="text-align: center;"><em><strong>01</strong></em></p>
-</section>
-</section>
-<section>
-<section></section>
-</section>
-</section>
-</section>
-<p style="text-align: center;" data-pb-heading-title="1"><strong>媲美电影级的人物情绪生成</strong></p>
-<p style="text-align: center;" data-pb-heading-title="1">&nbsp;</p>
-</section>
-<p>人有一种相当麻烦的本领，可以在同一时间拥有几种互相矛盾的情绪。并且脸上表现出来的，未必是其中最强烈的那一种。这种情感的复杂就是影像最真实的张力所在。</p>
-<p>我想在 LibTV 的画布上让 Seedance 2.6 还原一个类似《甜蜜蜜》结尾，张曼玉饰演的李翘去认领豹哥的遗体的那段画面。</p>
-<p>白布揭开，她看见了豹哥背上那只米老鼠的文身。</p>
-<p>她笑了起来。</p>
-<p>笑着笑着，才哭了。</p>
-<p>我在 LibTV 上提供了一些人物参考图和环境的参考图，以保证生成的视频在场景上大体一致，而故事方面，我想保留原片的情感逻辑，但让故事发生在一个更平常的场景里：一个刚刚失去丈夫的女人，去丈夫生前经营的修理铺整理遗物，在抽屉里发现了一副他过去经常戴着逗自己笑的滑稽眼镜。</p>
-<p>我在提示词里特意交代了一件事：最初的几秒钟，她是真的觉得好笑。</p>
-<section>
-<div id="page-content">
-<div id="js_mpvedio_wrapper_wxv_4831976398607040512">
-<div>
-<div>
-<div>
-<div data-key="wxv_4831976398607040512">
-<div data-v-c1ab6eba="">
-<div id="js_mpvedio_1797833258680_1060833501592" data-v-34df5c9c="" data-v-c1ab6eba="">
-<div data-v-34df5c9c="">
-<div data-v-34df5c9c="">
-<div data-v-34df5c9c=""><iframe src="//player.bilibili.com/player.html?isOutside=true&amp;aid=117822931864036&amp;bvid=BV12eSFzXE7u&amp;cid=44635721033&amp;p=1" frameborder="no" scrolling="no" allowfullscreen="allowfullscreen"></iframe></div>
-</div>
-</div>
-</div>
-</div>
-</div>
-</div>
-</div>
-</div>
-</div>
-</div>
-<span id="js_mp_video_container_0" data-vw="661" data-vh="371.8125" data-w="1280" data-ratio="1.7777777777777777" data-cover="http%3A%2F%2Fmmbiz.qpic.cn%2Fmmbiz_jpg%2Fz6JAVpoB67QV4iaibWeGV00EnI0o3EnV99cB4COXNoYpDKnnlwYKJk3DqCrcfxZ0G6geAicm4kjOozVzbEdF51pPwrxLwSjhxhcR6kCy5kdafI%2F0%3Fwx_fmt%3Djpeg" data-vidtype="2" data-mpvid="wxv_4831976398607040512" data-src="https://mp.weixin.qq.com/mp/readtemplate?t=pages/video_player_tmpl&amp;auto=0&amp;vid=wxv_4831976398607040512"></span></section>
-<p data-pm-slice="0 0 []" data-mpa-action-id="mxt1du4uq6">Seedance 2.6生成</p>
-<p data-pm-slice="0 0 []" data-mpa-action-id="mxt1du4uq6"><iframe src="//player.bilibili.com/player.html?isOutside=true&amp;aid=117822931863260&amp;bvid=BV12eSFzXEzL&amp;cid=44635721079&amp;p=1" frameborder="no" scrolling="no" allowfullscreen="allowfullscreen"></iframe></p>
-<section><span id="js_mp_video_container_1" data-vw="661" data-vh="371.8125" data-w="1920" data-ratio="1.7777777777777777" data-cover="http%3A%2F%2Fmmbiz.qpic.cn%2Fmmbiz_jpg%2Fz6JAVpoB67Qn8ypPynhwuhcoaBSp5gS9CrnfZn9B9VZVjibkU7q4AfLCMmR6fa4zyiakZCMJGql8Cu5JKeFCHEWKYu46t0BmYrpKka28ibGLibc%2F0%3Fwx_fmt%3Djpeg" data-vidtype="2" data-mpvid="wxv_4831977670823608320" data-src="https://mp.weixin.qq.com/mp/readtemplate?t=pages/video_player_tmpl&amp;auto=0&amp;vid=wxv_4831977670823608320"></span></section>
-<p data-pm-slice="0 0 []" data-mpa-action-id="mxt1du4uq6"><span data-pm-slice="2 2 [&quot;para&quot;,{&quot;tagName&quot;:&quot;section&quot;,&quot;attributes&quot;:{&quot;class&quot;:&quot;wx-article-wrap wechat-article geek_standard&quot;,&quot;style&quot;:&quot;box-sizing:border-box!important;font-family:Optima-Regular, PingFangTC-light;&quot;},&quot;namespaceURI&quot;:&quot;http://www.w3.org/1999/xhtml&quot;,&quot;data-layout-id&quot;:null,&quot;data-dm-class&quot;:null},&quot;para&quot;,{&quot;tagName&quot;:&quot;p&quot;,&quot;attributes&quot;:{&quot;data-pm-slice&quot;:&quot;0 0 []&quot;,&quot;data-mpa-action-id&quot;:&quot;mxt1du4uq6&quot;,&quot;style&quot;:&quot;margin-left: 8px; margin-right: 8px;&quot;},&quot;namespaceURI&quot;:&quot;http://www.w3.org/1999/xhtml&quot;,&quot;data-layout-id&quot;:null,&quot;data-dm-class&quot;:null}]">Seedance 2.5生成</span></p>
-<p data-pm-slice="0 0 []" data-mpa-action-id="mxt1du4uq6"><iframe src="//player.bilibili.com/player.html?isOutside=true&amp;aid=117822931863267&amp;bvid=BV12eSFzXE6K&amp;cid=44635721210&amp;p=1" frameborder="no" scrolling="no" allowfullscreen="allowfullscreen"></iframe></p>
-<section><span id="js_mp_video_container_2" data-vw="661" data-vh="371.8125" data-w="1920" data-ratio="1.7777777777777777" data-cover="http%3A%2F%2Fmmbiz.qpic.cn%2Fsz_mmbiz_jpg%2Fz6JAVpoB67SibWCm1r4NXQVzEG9XQhYFnLHdwKkU6L5XcibRibDm3MAh8ZgFibSvAicW8Co4hKqKq8Jwr36MzicST6iawgRU1p2rkOdVYsK5mGfibxw%2F0%3Fwx_fmt%3Djpeg" data-vidtype="2" data-mpvid="wxv_4831979444175060994" data-src="https://mp.weixin.qq.com/mp/readtemplate?t=pages/video_player_tmpl&amp;auto=0&amp;vid=wxv_4831979444175060994"></span></section>
-<p data-pm-slice="0 0 []">HappyWan生成</p>
-<p>Seedance 2.6 的生成片段里，很惊喜的把这位女性拿眼镜时的细节表达了出来，在把眼镜拿近的几秒种里，包含着辨认出这副眼镜的细节，以及随之而来，浮现出一种直觉性的对这幅眼镜背后美好回忆的反应。这种想象并未持续很久，紧接着又一瞬间被丈夫人已不再的现实袭来时的悲伤，Seedance 2.5 和 HappyWan 的生成视频中也表现出了这种情感变化，但人物动作的停顿、表情的变化就略显的生硬了。</p>
-<p>《当幸福来敲门》里有一场戏，情绪变化的方向恰好相反。</p>
-<p>威尔&middot;史密斯饰演的克里斯在经历了几个月没有薪水的实习之后，终于得知自己被录用了。</p>
-<p>在此之前，他带着儿子睡过地铁站的公共厕所，每天下班后要赶着去救济所排队，晚一点，父子俩当天晚上就没有地方住。</p>
-<p>现在有人告诉他，明天可以来上班了。</p>
-<p>他坐在几位公司主管面前，穿着西装，点头，回答问题，努力让自己看起来像一个正常完成了入职手续的员工。</p>
-<p>这场戏里的一个情绪前提是，过去几个月发生在他身上的事情，我们都知道，坐在他对面的几个人却未必知道。</p>
-<p>他得在这些人面前，接住这个对自己而言分量过重的好消息。</p>
-<p>镜头始终停留在他的脸上。他要克制积累许久的委屈和此刻的兴奋，只能说三个字。</p>
-<p>好，谢谢。</p>
-<p>我给 LibTV 的画布视频节点上向 Seedance 2.6、Seedance 2.5 和 HappyWan 描述了一个处境相似的中年男人。独自抚养女儿，靠临时工作维持了两年生活。一天，在一间普通的办公室里，他终于等到了一份正式合同。</p>
-<section>
-<div id="page-content">
-<div id="js_mpvedio_wrapper_wxv_4831985964371689473">
-<div><iframe src="//player.bilibili.com/player.html?isOutside=true&amp;aid=117822965417236&amp;bvid=BV1DsSFzfEoV&amp;cid=44635852303&amp;p=1" frameborder="no" scrolling="no" allowfullscreen="allowfullscreen"></iframe></div>
-<div>
-<div>
-<div>
-<div data-key="wxv_4831985964371689473">
-<div data-v-c1ab6eba="">
-<div id="js_mpvedio_1797833258687_1313014522213" data-v-34df5c9c="" data-v-c1ab6eba="">
-<div data-v-34df5c9c="">
-<div data-v-34df5c9c="">
-<div data-v-34df5c9c="">
-<div data-v-34df5c9c=""><span style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;">Seedance 2.6生成</span></div>
-<div data-v-34df5c9c=""><iframe style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;" src="//player.bilibili.com/player.html?isOutside=true&amp;aid=117822965418300&amp;bvid=BV1DsSFzfEBf&amp;cid=44635852413&amp;p=1" frameborder="no" scrolling="no" allowfullscreen="allowfullscreen"></iframe></div>
-</div>
-</div>
-</div>
-</div>
-</div>
-</div>
-</div>
-</div>
-</div>
-</div>
-</div>
-</section>
-<section><span id="js_mp_video_container_4" data-vw="661" data-vh="371.8125" data-w="1920" data-ratio="1.7777777777777777" data-cover="http%3A%2F%2Fmmbiz.qpic.cn%2Fmmbiz_jpg%2Fz6JAVpoB67TsmSCg9ANY1y7dE6DbetkUfPu07JZia0Bb5iagJXRBvt6q8dmpAicBoSDje15spNMcsk5vywgFGeDM6DfQ96iacEvBytCeH44U48c%2F0%3Fwx_fmt%3Djpeg" data-vidtype="2" data-mpvid="wxv_4831981263614083075" data-src="https://mp.weixin.qq.com/mp/readtemplate?t=pages/video_player_tmpl&amp;auto=0&amp;vid=wxv_4831981263614083075"></span></section>
-<p data-pm-slice="0 0 []" data-mpa-action-id="mxt1du4uq6"><span data-pm-slice="2 2 [&quot;para&quot;,{&quot;tagName&quot;:&quot;section&quot;,&quot;attributes&quot;:{&quot;class&quot;:&quot;wx-article-wrap wechat-article geek_standard&quot;,&quot;style&quot;:&quot;box-sizing:border-box!important;font-family:Optima-Regular, PingFangTC-light;&quot;},&quot;namespaceURI&quot;:&quot;http://www.w3.org/1999/xhtml&quot;,&quot;data-layout-id&quot;:null,&quot;data-dm-class&quot;:null},&quot;para&quot;,{&quot;tagName&quot;:&quot;p&quot;,&quot;attributes&quot;:{&quot;data-pm-slice&quot;:&quot;0 0 []&quot;,&quot;data-mpa-action-id&quot;:&quot;mxt1du4uq6&quot;,&quot;style&quot;:&quot;margin-left: 8px; margin-right: 8px;&quot;},&quot;namespaceURI&quot;:&quot;http://www.w3.org/1999/xhtml&quot;,&quot;data-layout-id&quot;:null,&quot;data-dm-class&quot;:null}]">Seedance 2.5生成</span></p>
-<p data-pm-slice="0 0 []" data-mpa-action-id="mxt1du4uq6"><span data-pm-slice="2 2 [&quot;para&quot;,{&quot;tagName&quot;:&quot;section&quot;,&quot;attributes&quot;:{&quot;class&quot;:&quot;wx-article-wrap wechat-article geek_standard&quot;,&quot;style&quot;:&quot;box-sizing:border-box!important;font-family:Optima-Regular, PingFangTC-light;&quot;},&quot;namespaceURI&quot;:&quot;http://www.w3.org/1999/xhtml&quot;,&quot;data-layout-id&quot;:null,&quot;data-dm-class&quot;:null},&quot;para&quot;,{&quot;tagName&quot;:&quot;p&quot;,&quot;attributes&quot;:{&quot;data-pm-slice&quot;:&quot;0 0 []&quot;,&quot;data-mpa-action-id&quot;:&quot;mxt1du4uq6&quot;,&quot;style&quot;:&quot;margin-left: 8px; margin-right: 8px;&quot;},&quot;namespaceURI&quot;:&quot;http://www.w3.org/1999/xhtml&quot;,&quot;data-layout-id&quot;:null,&quot;data-dm-class&quot;:null}]"><iframe src="//player.bilibili.com/player.html?isOutside=true&amp;aid=117822965415985&amp;bvid=BV1QsSFzfEgd&amp;cid=44635852488&amp;p=1" frameborder="no" scrolling="no" allowfullscreen="allowfullscreen"></iframe></span></p>
-<section><span id="js_mp_video_container_5" data-vw="661" data-vh="371.8125" data-w="1920" data-ratio="1.7777777777777777" data-cover="http%3A%2F%2Fmmbiz.qpic.cn%2Fmmbiz_jpg%2Fz6JAVpoB67RrIZPq1Sbyia0iadDfJxZm0utWXAwibN6Fl8gbeAofT1mD0gokQA2Vpt8K1U1YicpQ5ZSksaYdqyeEH6GmfSRiceDpDCyOa6f76iaZk%2F0%3Fwx_fmt%3Djpeg" data-vidtype="2" data-mpvid="wxv_4831983813952241670" data-src="https://mp.weixin.qq.com/mp/readtemplate?t=pages/video_player_tmpl&amp;auto=0&amp;vid=wxv_4831983813952241670"></span></section>
-<section>
-<p data-pm-slice="2 2 [&quot;para&quot;,{&quot;tagName&quot;:&quot;section&quot;,&quot;attributes&quot;:{&quot;class&quot;:&quot;wx-article-wrap wechat-article geek_standard&quot;,&quot;style&quot;:&quot;box-sizing:border-box!important;font-family:Optima-Regular, PingFangTC-light;&quot;},&quot;namespaceURI&quot;:&quot;http://www.w3.org/1999/xhtml&quot;,&quot;data-layout-id&quot;:null,&quot;data-dm-class&quot;:null}]">HappyWan生成</p>
-</section>
-<p>在这 15 秒的人物特写里，Seedance2.6 所呈现的人物从拿到工作的长舒一口气，到百感交集时眼神的短暂迷离，以及看向自己的手以略微平复感情，情感显得更加复杂隐忍。从低下头摩擦双手，真的确定自己拿到了工作，再抬起头时眼神变得坚定，这个细节的反应确实已经非常接近真实影视作品里的人物反应了。</p>
-<p>第一场戏里的女人独自待在修理铺里。她可以哭，也可以笑，没有人会看见。</p>
-<p>第二场戏里的男人有观众。他得考虑自己在别人眼里是什么样子。</p>
-<p>Seedance 2.6 的表达显然更有细节，也对人与人之间的关系有更多的考虑。那么如果在更直接的多人场景里呢？</p>
-<section>
-<section>
-<section>
-<section>
-<section data-pb-heading-number="1">
-<p style="text-align: center;">&nbsp;</p>
-<p style="text-align: center;"><em><strong>02</strong></em></p>
-</section>
-</section>
-<section>
-<section></section>
-</section>
-</section>
-</section>
-<p style="text-align: center;" data-pb-heading-title="1"><strong>一个更聪明的 AI 导演</strong></p>
-<p style="text-align: center;" data-pb-heading-title="1">&nbsp;</p>
-</section>
-<p>王家卫在《花样年华》里给张曼玉和梁朝伟出过一道难题。</p>
-<p>周慕云和苏丽珍排练告别。两个人提前演一遍将来分别的情形，好让真正的分别来临时，彼此有所准备。</p>
-<p>结果苏丽珍哭了。因为即使知道眼前的一切都是排练，也无济于事。</p>
-<p>这场戏有意思的地方在于，演员在扮演两个正在表演的人。观众得看得出他们在演戏，还得知道他们从哪一刻起动了真感情。</p>
-<p>这是一组甚至很难用简单的文字复现出来的画面。而在生成过程中，要把一段故事拆解成清晰的人物动机、镜头设计以及分镜和表演的细节，这又是视频模型必须做到的。</p>
-<p>我用一个类似的场景试了试：</p>
-<p>一对彼此喜欢的人共同经营照相馆七年的人，即将迎来最后一次打烊。女人明天要离开这座城市，男人独自留下。女人一边收拾东西，一边想要男人最后一次挽留自己的机会。</p>
-<p>Seedance 2.6 首先在这个场景里形成了一套分镜。</p>
-<section>
-<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/a3/80/a380664a838887170554ea52d6b02c73.jpg?imageView2/2/w/800/format/webp" /></p>
-<p><span style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;">而让人非常意外的是，Seedance 2.6 非常聪明的体会到了这段故事里的重点&mdash;&mdash;那种「错过」的情绪。</span></p>
-</section>
-<p>而这种情绪能够演绎出来的前提，是导演知道一个人在说话的时候，另一个人在听。听见了什么，会影响他接下来要说的话，甚至影响他手里正在做的事情。</p>
-<p>Seedance 2.6 完全抓住了这一点，甚至独立作为一段 prompt 把这段作为重点交代了出来。</p>
-<section>
-<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/97/78/97783ec69c78b6b08c415ec5b7030a1b.jpg?imageView2/2/w/800/format/webp" /></p>
-<p><span style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;">然后Seedance 2.6 沿着这个脚本的走向生成了这个完成度非常高的片段：</span></p>
-</section>
-<section>
-<div id="page-content">
-<div id="js_mpvedio_wrapper_wxv_4831992819861192705">
-<div><iframe src="//player.bilibili.com/player.html?isOutside=true&amp;aid=117822965614344&amp;bvid=BV1QxSFzFEaR&amp;cid=44635852273&amp;p=1" frameborder="no" scrolling="no" allowfullscreen="allowfullscreen"></iframe></div>
-<div>
-<div data-key="wxv_4831992819861192705">
-<div data-v-c1ab6eba="">
-<div id="js_mpvedio_1797833258693_20456217719" data-v-34df5c9c="" data-v-c1ab6eba="">
-<div data-v-34df5c9c="">
-<div data-v-34df5c9c="">
-<div data-v-34df5c9c="">
-<div data-v-34df5c9c=""><span style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;">包括Seedance 2.5在内，此前的视频模型更习惯于在有台词时给出说话者的个人特写，但在这个克制的对话场景里，Seedance 2.6可以理解到两人的台词和情绪并不是孤立的，而更像一种隐隐的试探甚至交锋。</span></div>
-</div>
-</div>
-</div>
-</div>
-</div>
-</div>
-</div>
-</div>
-</div>
-</section>
-<p>&mdash;&mdash;他们的每一句话，都在等待着对方的反应。</p>
-<p>在Seedance 2.6 呈现的视频里，镜头的侧重在不断变换，但几乎从未在一人说话时失去对另一人的关注。而这也引出一种让观众感到纠结的情绪张力。</p>
-<p>视频生成模型要有更好的「演技」来理解人物，也要有更好的「智商」来理解导演。而这个例子从脚本的形成到最终的视频片段，这或许是我在 LibTV 上反复切换几个模型时，体验到 Seedance 2.6 最明显进步的一段视频对比。</p>
-<p>而如果比这更近一步，如果只是给模型一个模糊的故事方向，把更多的自主权给视频模型，它能否带着创造力把故事演绎好？</p>
-<p>前面的几次尝试都包含着大量的细节描述，我想看看如果拿掉这些描述，模型能给出什么。</p>
-<p>比如这次是一个简单的搬家场景，但除了一些基本的风格和人物关系设定，没有其他具体的描述和分镜：</p>
-<section>
-<p>一位五十岁左右的中年男人卖掉了住了二十年的老房子，明天交房。屋里家具已经搬空，行李箱规整地立在玄关，他神情平静，看起来已经完全做好了告别准备。请设计一个极其平凡、克制的生活瞬间，让观众突然意识到他其实根本舍不得离开。创作约束：全片无台词、无旁白、无回忆闪回、无哭泣。具体的动作细节、道具、运镜、声音设计和剪辑节奏全部由你作为导演自主决定。</p>
-</section>
-<section>
-<div id="page-content">
-<div id="js_mpvedio_wrapper_wxv_4831993583895265286">
-<div><iframe src="//player.bilibili.com/player.html?isOutside=true&amp;aid=117822965418313&amp;bvid=BV1DsSFzfEqh&amp;cid=44635852434&amp;p=1" frameborder="no" scrolling="no" allowfullscreen="allowfullscreen"></iframe></div>
-</div>
-</div>
-<span id="js_mp_video_container_7" data-vw="661" data-vh="371.8125" data-w="1920" data-ratio="1.7777777777777777" data-cover="http%3A%2F%2Fmmbiz.qpic.cn%2Fmmbiz_jpg%2Fz6JAVpoB67TwOGWbibldXmQgcb6FSqicKdO2NIV7Pz0w0tlwfR2W7VI6PcwriaYLcMXOFnCU807KhGFib9WJceDxxOIUWXxUk20zpp9bB03Oj1A%2F0%3Fwx_fmt%3Djpeg" data-vidtype="2" data-mpvid="wxv_4831993583895265286" data-src="https://mp.weixin.qq.com/mp/readtemplate?t=pages/video_player_tmpl&amp;auto=0&amp;vid=wxv_4831993583895265286"></span></section>
-<p data-pm-slice="0 0 []">Seedance 2.6生成</p>
-<section>
-<div id="page-content">
-<div id="js_mpvedio_wrapper_wxv_4831995354126434307">
-<div><iframe src="//player.bilibili.com/player.html?isOutside=true&amp;aid=117822965483093&amp;bvid=BV13xSFzFEb4&amp;cid=44635852510&amp;p=1" frameborder="no" scrolling="no" allowfullscreen="allowfullscreen"></iframe></div>
-</div>
-</div>
-<span id="js_mp_video_container_8" data-vw="661" data-vh="371.8125" data-w="1920" data-ratio="1.7777777777777777" data-cover="http%3A%2F%2Fmmbiz.qpic.cn%2Fsz_mmbiz_jpg%2Fz6JAVpoB67Sj3FTVktpZkpicwEDBsic4Gyn4Fg3mlacdPftO2Zrynp05odpoSKCR5mOj2TrBCDlic0LVhDtAaMC9ZiavqXKDJmJuLaK4IcbgCDg%2F0%3Fwx_fmt%3Djpeg" data-vidtype="2" data-mpvid="wxv_4831995354126434307" data-src="https://mp.weixin.qq.com/mp/readtemplate?t=pages/video_player_tmpl&amp;auto=0&amp;vid=wxv_4831995354126434307"></span></section>
-<section>
-<p data-pm-slice="2 2 [&quot;para&quot;,{&quot;tagName&quot;:&quot;section&quot;,&quot;attributes&quot;:{&quot;class&quot;:&quot;wx-article-wrap&quot;,&quot;style&quot;:&quot;box-sizing:border-box!important;font-family:Optima-Regular, PingFangTC-light;&quot;},&quot;namespaceURI&quot;:&quot;http://www.w3.org/1999/xhtml&quot;,&quot;data-layout-id&quot;:null,&quot;data-dm-class&quot;:null}]">Seedance 2.5生成</p>
-</section>
-<section>
-<div id="page-content">
-<div id="js_mpvedio_wrapper_wxv_4831995636336345089">
-<div><iframe src="//player.bilibili.com/player.html?isOutside=true&amp;aid=117822965415973&amp;bvid=BV1QsSFzfE3j&amp;cid=44635852343&amp;p=1" frameborder="no" scrolling="no" allowfullscreen="allowfullscreen"></iframe></div>
-<div>
-<div>
-<div>
-<div data-key="wxv_4831995636336345089">
-<div data-v-c1ab6eba="">
-<div id="js_mpvedio_1797833258696_117231752155" data-v-34df5c9c="" data-v-c1ab6eba="">
-<div data-v-34df5c9c="">
-<div data-v-34df5c9c="">
-<div data-v-34df5c9c="">
-<div data-v-34df5c9c=""><span style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;">HappyWan生成</span></div>
-</div>
-</div>
-</div>
-</div>
-</div>
-</div>
-</div>
-</div>
-</div>
-</div>
-</div>
-</section>
-<p>Seedance 2.6 的生成画面里，三个镜头，交代了男人简单的几个动作&mdash;&mdash;把钥匙放在玄关上，摆齐拖鞋以及将要带出去的房间里最后一些杂物，最后以一个定格在男人面部的特写结束，很有效率的体现一种了一种离开前「拖延」的感觉&mdash;&mdash;这扇门终究是要推开走出去了。</p>
-<p>Seedance 2.5 只用一个擦拭开关的动作来诠释对离开的不舍，显得在失去 prompt 的细节后有些缺乏灵感，而 HappyWan 也展现了关窗、反复穿鞋的一些动作，但在基本的环境一致性上出了一些问题。在 prompt 交代的不够细致的情况下，两者的生成效果分别显示出过于保守和过于自由发挥的情况。</p>
-<p>而视频模型在指令遵循和自主发挥之间的微妙平衡，决定了它是停留在一个趁手的创作工具，还是一个值得留一部分空间给它的创作搭档。</p>
-<p>当创作者已经明确清楚一场戏怎么拍，希望模型尽可能准确地执行。人物该在什么时候转身，一句话应该由谁说，哪个镜头必须保留，都有他的理由。</p>
-<p>但更多时候，创作者在故事里找到了一个模糊的动机。这个动机将会推动这个故事走向一个确定的方向，但如何把这个动机落成一个个动作和镜头语言，或许创作者也想听听别人的意见。</p>
-<p>一个好的创作搭档，得知道什么时候听你的，什么时候可以给你出个主意。</p>
-<section>
-<section>
-<section>
-<section>
-<section data-pb-heading-number="1">
-<p style="text-align: center;">&nbsp;</p>
-<p style="text-align: center;"><em><strong>03</strong></em></p>
-</section>
-</section>
-<section>
-<section></section>
-</section>
-</section>
-</section>
-<p style="text-align: center;" data-pb-heading-title="1"><strong>尾声</strong></p>
-<p style="text-align: center;" data-pb-heading-title="1">&nbsp;</p>
-</section>
-<p>今天，我们正在以很快的速度获得过去只有大型电影公司才有条件使用的制作手段。强大的视频模型不断出现，LibTV 也逐渐搭建起一套能够让创作者最大程度 leverage 所有前沿模型能力的工作流。</p>
-<p>随着模型能力上限的不断被突破，这套 AI 视频创作工作流的势能会成倍的增加，而最终这个时代关于视频创作的终极命题，或许又会回到它最初的几个问题上。</p>
-<p>你打算讲一个什么样的故事，你怎么看待故事里的人。</p>
-<p>以及，你能不能想出一个办法，让坐在银幕前的陌生人，也在意他们的命运。</p>
-<p>把注意力和创作才华完全放在雕刻「洋葱心」上，其他的事，交给 LibTV 和画布上的 Seedence 2.6 们。</p>
-<section>
-<p><span data-pm-slice="1 1 [&quot;para&quot;,{&quot;tagName&quot;:&quot;section&quot;,&quot;attributes&quot;:{&quot;class&quot;:&quot;wx-article-wrap&quot;,&quot;style&quot;:&quot;box-sizing:border-box!important;font-family:Optima-Regular, PingFangTC-light;&quot;},&quot;namespaceURI&quot;:&quot;http://www.w3.org/1999/xhtml&quot;,&quot;data-layout-id&quot;:null,&quot;data-dm-class&quot;:null},&quot;para&quot;,{&quot;tagName&quot;:&quot;section&quot;,&quot;attributes&quot;:{&quot;style&quot;:&quot;font-family:Optima-Regular, PingFangTC-light;margin-top:32px;padding:12px 0;border-top:1px solid #eee;text-align:left;margin-left:8px;margin-right:8px;&quot;},&quot;namespaceURI&quot;:&quot;http://www.w3.org/1999/xhtml&quot;,&quot;data-layout-id&quot;:null,&quot;data-dm-class&quot;:null},&quot;para&quot;,{&quot;tagName&quot;:&quot;p&quot;,&quot;attributes&quot;:{&quot;style&quot;:&quot;font-family:Optima-Regular, PingFangTC-light;font-size:14px;color:#888;margin:0 0 8px 0;text-align:left;&quot;},&quot;namespaceURI&quot;:&quot;http://www.w3.org/1999/xhtml&quot;,&quot;data-layout-id&quot;:null,&quot;data-dm-class&quot;:null}]">*头图来源：LibTV</span></p>
-<p>本文为极客公园原创文章，转载请联系极客君微信 geekparkGO</p>
-</section>
-</section>
-</div>]]></description>
-</item>
-<item>
-<title><![CDATA[安娜档案馆落幕了，它曾是所有大模型的书库]]></title>
-<link>http://www.geekpark.net/news/375713</link>
-<guid isPermaLink="true">http://www.geekpark.net/news/375713</guid>
-<pubDate>Mon, 21 Dec 2026 14:38:44 +0800</pubDate>
-<description><![CDATA[<p style="text-align: left;"><strong style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;">作者｜Moonshot</strong></p>
-<div data-page-id="KZ6wd0H0iodOTQxlhxxc1bMFnnf" data-lark-html-role="root" data-docx-has-block-data="false">
-<div style="text-align: left;"><strong>编辑｜靖宇</strong></div>
-<div style="text-align: left;">&nbsp;</div>
-</div>
-<p>「我们应该让各地的图书馆都连上国会图书馆。这样一来，哪怕在最小的镇子上，人们也能随手查阅国会图书馆的全部馆藏。」</p>
-<p>这是乔布斯在 1990 年的一部纪录片里对未来图书馆的设想。三十多年后，一位名叫 Jane（化名）的作家想看看这部纪录片。</p>
-<p>但 Jane 翻遍了各大流媒体平台、YouTube，甚至是盗版网站，都没找到。她还上 eBay 找过二手录像带，又请网友帮忙，一家家翻北美各地图书馆的馆藏目录。好不容易找到一张可供公众观看的 DVD，收藏于埃及的亚历山大图书馆。</p>
-<p>最后，Jane 在一个专卖历史影像的小网站上，买到了一份画质低劣的数字拷贝。</p>
-<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/e2/b8/e2b8a1be22f7555b6180fee64199f57f.png?imageView2/2/w/800/format/webp" /></p>
-<p>1990 年，乔布斯在纪录片《记忆与想象》中谈论未来的图书馆｜图片来源：Michael Lawrence Films</p>
-<p>这部让 Jane 满世界找的纪录片，叫《记忆与想象》（Memory and Imagination），全长约一小时，讲的正是美国国会图书馆如何保存人类的文化记忆，以及如何用新技术让全世界的人共享这些馆藏。</p>
-<p>观影完毕，Jane 把影片传到了一个私人盗版网站上。</p>
-<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/d5/e4/d5e44ca75712b07a69aa5be89e74ed60.png?imageView2/2/w/800/format/webp" /></p>
-<p>《记忆与想象》｜图片来源：Michael Lawrence Films</p>
-<p>过去几十年里，有人像 Jane 一样搜罗老电影，有人把绝版唱片转录成音频文件，还有人把手头的书一本本扫描、上传。</p>
-<p>到了 2022 年，有一群人决定，给这些盗版网站做个备份。</p>
-<p>四年后，在这群人建起的安娜档案馆（Anna's Archive）里，已经能搜到 7200 多万本书和 2.39 亿篇学术论文。</p>
-<p>12 月 16 日，安娜档案馆首页的搜索框消失了，取而代之的是一封告别信。</p>
-<h1 style="text-align: center;">&nbsp;</h1>
-<h1 style="text-align: center;"><strong><em>01</em></strong></h1>
-<p style="text-align: center;"><strong>最大的知识备份仓库消失了</strong></p>
-<p style="text-align: center;">&nbsp;</p>
-<p>安娜档案馆是个电子书和学术论文搜索引擎。输入书名，几家电子书网站收录的不同版本就都列了出来，哪年出版的，谁翻译的，什么格式，一目了然，选好版本就能免费下载。</p>
-<p>过去一年，安娜因为盗版接连吃了几场官司，换过好几个网址。以往域名被封，读者换个网址照样能搜书。这次，按团队在信里的说法，他们似乎遭遇了一次执法行动，连自己都登不上服务器了，大部分捐款也动用不了。</p>
-<p>「志愿者们都平安，但我们用不了服务器，也访问不了数据，没法再运营下去了。安娜档案馆很可能就到此为止了。」</p>
-<p>团队在告别信里透露，每个月收到的捐款仅够维持服务器运转。他们打算用剩下的一小笔积蓄，继续做数据的长期保存工作。</p>
-<p>信的落款是「安娜和团队」。安娜是网站发起人用的化名。过去四年里，这群人写博客、接受采访、招募志愿者，但始终没公开过自己的真实身份。</p>
-<p>不过，信里还提到，志愿者和少数几家公司已经替他们备份了大部分数据。</p>
-<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/01/dd/01dd636c9ae7a8ef78ac0a75f1e21d4a.png?imageView2/2/w/800/format/webp" /></p>
-<p>12 月 16 日，安娜档案馆首页的搜索框被一封告别信取代｜图片来源：Anna』s Archive</p>
-<p>四年前，安娜也替别的网站干过这件事。对方是大名鼎鼎的盗版电子书网站 Z-Library。</p>
-<p>这类网站有个统称，叫「影子图书馆」。它们收集了大量受版权保护的书籍和论文，未经授权就开放给读者免费下载。几家影子图书馆之间也经常互相搬书，Z-Library 起家时，就从另一家叫 Library Genesis 的网站搬来了大批电子书。</p>
-<p>2022 年 7 月，一群匿名互联网志愿者发起了一个叫 Pirate Library Mirror 的项目，中文翻译很直白「盗版图书馆镜像」。</p>
-<p>他们的第一篇博客写得相当坦率，直接承认自己有意违反许多国家的版权法，因为这样才可以做一些合法机构无法做的事情。</p>
-<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/6e/c5/6ec5db464ed99f04224645fb2e7919b7.png?imageView2/2/w/800/format/webp" /></p>
-<p>安娜团队在 2022 年 7 月发布的第一篇博客，当时他们的目标还只是给 Z-Library 做备份｜图片来源：Anna』s Blog</p>
-<p>当时，他们盯上了 Z-Library。Z-Library 很擅长吸引用户上传新书，但这些新增的电子书并没有同步给 Library Genesis，其他网站也很难对它的书库进行完整备份。</p>
-<p>这意味着，如果某天 Z-Library 被查封，其中大量独有的电子书可能随之消失。</p>
-<p>于是，这群人开始给 Z-Library 做备份。2022 年 7 月，他们完成了第一批 7TB 的数据备份。到了 9 月，又新增了约 380 万本书，总备份量达到 31TB。按照最初的计划，他们只负责备份这些书，读者要找书、下载书，还得去 Z-Library。</p>
-<p>结果仅仅一个多月后，Z-Library 真的被查封了。</p>
-<p>2022 年 11 月 3 日，两名涉嫌运营 Z-Library 的俄罗斯人在阿根廷被捕。美国政府同时查封了 Z-Library 近 250 个域名。</p>
-<p>当月，安娜团队把 Z-Library、Library Genesis 等几家网站的书目凑到了一起，匆匆上线了安娜档案馆。网站最初连搜索结果都没来得及分页，搜一次书，能一口气刷出来一两百条。</p>
-<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/e7/2b/e72bff563e6a81be1bd208ba57dfc5d8.png?imageView2/2/w/800/format/webp" /></p>
-<p>2022 年 11 月，刚刚上线的安娜档案馆｜图片来源：TorrentFreak</p>
-<p>安娜档案馆从诞生之初就在准备自己的死亡。</p>
-<p>在这群人看来，任何一家网站都可能被关闭，<strong>任何一家公司都可能倒闭，图书馆也可能毁于战争、火灾，或是因为经费削减而关门。要想长久地保存这些知识，最可靠的办法，就是让足够多的人分别拥有它们的副本</strong>。</p>
-<p>为此，他们采用了 BT 文件共享技术，公开网站源代码，允许志愿者批量保存馆藏数据。哪怕有一天运营者消失了，其他人理论上也可以利用这些数据，重新建起一座图书馆。</p>
-<h1 style="text-align: center;">&nbsp;</h1>
-<h1 style="text-align: center;"><strong><em>02</em></strong></h1>
-<p style="text-align: center;"><strong>他们想把全人类的知识都存下来</strong></p>
-<p style="text-align: center;">&nbsp;</p>
-<p>后来，安娜给自己定了一个更宏大的目标，尽可能保存人类出版过的所有书籍。</p>
-<p>为了知道自己还缺哪些书，他们从全球最大的图书馆联合目录 WorldCat 中抓取了约 13 亿条记录。到 2025 年，安娜已经整理出一份包含约 2000 万本稀有书籍的待收集清单。</p>
-<p>与此同时，他们也在不断吸收其他机构和民间收藏者积累的数字资源。</p>
-<p><strong>2023 年，一位志愿者就向安娜提供了约 359TB 的中文图书资料，主要来自国内的学术文献数据库读秀</strong>。后来，安娜的馆藏中还出现了中国古籍、地方志，以及一些早已关停的中文电子书网站留下的资料。</p>
-<p>到了 2024 年，安娜的整个档案库已经接近 1PB，差不多相当于 1000 块 1TB 硬盘的容量。短短四年里，一群匿名的互联网志愿者建立起了世界上规模最大的影子图书馆之一。</p>
-<p>这座图书馆的绝大多数资源，都来自过去几十年间其他组织和个人的数字化工作。安娜所做的，是把原先散落在不同国家、不同机构、不同网站上的资料集中起来，再将它们的副本分发出去。</p>
-<p>传统图书馆的馆藏受地域、经费和版权授权等因素限制，商业数据库之间也存在竞争关系。安娜直接绕过了这些限制，试图把它们变成一座任何人都可以访问的图书馆。</p>
-<p>安娜希望，人类的知识也可以像开源软件一样被自由复制和分享。而他们对文化保存的雄心，还在继续膨胀。</p>
-<p>2025 年 12 月，他们宣布完成了一项新的备份计划，目标是全球最大的音乐流媒体平台之一，Spotify。安娜希望解决冷门音乐容易失传的问题。</p>
-<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/ee/a4/eea460b5cfaec4a4c3ed24b51d901978.png?imageView2/2/w/800/format/webp" /></p>
-<p>安娜档案馆对 Spotify 音乐数据的统计｜图片来源：Anna』s Blog</p>
-<p>按团队公布的数据，这份档案包含约 2.56 亿条曲目信息，以及 8600 万个音频文件，估计覆盖了 Spotify 约 99.6% 的播放量。</p>
-<p>此时的安娜，已经很难再被视为一个小众的民间档案项目。根据美国唱片业协会今年 10 月披露的数据，安娜档案馆仅一个域名，在此前 12 个月内的访问量就超过了 1.5 亿次。</p>
-<p>一个拥有上亿次访问量的盗版网站，把手从出版业伸向了音乐界，版权方们坐不住了。</p>
-<p>今年年初，Spotify 联合环球、索尼、华纳三大唱片公司在美国起诉了安娜。3 月，企鹅兰登、爱思唯尔等 13 家出版商也提起了诉讼。</p>
-<p>安娜团队没有出庭。两起官司先后作出缺席判决，合计判赔约 3.42 亿美元。法院还要求域名注册商、服务器托管商等服务提供方，停止向安娜提供相关服务。</p>
-<p>这是大型盗版网站普遍面临的困境。运营者可以藏匿身份，数据可以分散储存，但一个供大量用户访问的网站，仍然需要服务器、带宽、域名和持续的资金支持。</p>
-<p>安娜的体量越大、用户越多，就越难藏在互联网的角落里。</p>
-<p>不过，这几年最让出版商紧张的，不只是安娜档案馆的普通读者。</p>
-<p>2022 年 11 月，安娜档案馆上线。同一个月，OpenAI 发布了 ChatGPT。</p>
-<p>一个普通读者来安娜档案馆，只想从千万本中找一本来看。一家 AI 公司，想的则是怎么把这几千万本书一次性搬走。</p>
-<p>相比互联网上零散的网页内容，经过编辑、出版的书籍和学术论文，是极具价值的 AI 训练材料。而安娜过去几年最花精力做的事情，就是大模型公司需要做的事情：把不同来源、不同语言、不同格式的人类知识，整理成可以批量获取的数据。</p>
-<p>2024 年，Meta 就曾在图书授权谈判遇阻后，批量下载包括安娜档案馆在内的盗版数据库，用于训练大模型 Llama。</p>
-<p>安娜也主动与 AI 公司寻求合作。2025 年初，团队公开表示，他们已经为约 30 家公司提供了高速数据获取服务，其中多数是大模型公司，还有一些是转售数据的中间商。</p>
-<p>英国出版商协会在 12 月 18 日发布的声明里专门提到，安娜档案馆的关停，切断了一条未经授权、向大模型公司供应训练数据的渠道。</p>
-<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/f8/87/f887ebf11d2a17393bb85473f9334cc0.png?imageView2/2/w/800/format/webp" /></p>
-<p>与 AI 公司的合作间接推动了安娜档案馆的闭馆｜图源：英国出版商协会</p>
-<p>生成式 AI 的爆发，改变了影子图书馆在整个内容产业中的位置。</p>
-<p>对于 AI 公司来说，影子图书馆提供了一条获取高质量训练语料的捷径。谁能够批量获取这些副本，谁就有商业竞争优势。</p>
-<p>影子图书馆越容易被完整备份，对 AI 公司而言就越有吸引力。版权方也因此有了更强的动力去限制批量访问、收紧数据权限，甚至要求原本公开的网站关闭数据接口。</p>
-<p>这或许也是安娜档案馆只活了四年的原因。</p>
-<h1 style="text-align: center;">&nbsp;</h1>
-<h1 style="text-align: center;"><strong><em>03</em></strong></h1>
-<p style="text-align: center;"><strong>数字时代，</strong></p>
-<p style="text-align: center;"><strong>知识真的更容易保存了吗？</strong></p>
-<p style="text-align: center;">&nbsp;</p>
-<p>安娜在告别信里提到，大部分数据已经有了备份。网站虽然关了，但至少从数字保存的角度来看，他们实现了一部分当初的目标。</p>
-<p>理论上，一份数字文件可以被无限复制，储存在全世界任何地方。相比容易受到自然灾害、战争和时间侵蚀的纸质文献，数字化似乎极大降低了人类知识失传的风险。</p>
-<p><strong>可在真实的互联网里，我们对数字内容的使用方式却越来越集中</strong>。</p>
-<p>过去，人们买回一张唱片、一本书或者一部电影，可以在家里保管几十年。如今，越来越多的内容通过订阅服务提供，消费者购买的是一定期限内的访问权。平台调整经营策略、失去版权授权，甚至停止运营时，用户可能在一夜之间失去访问这些内容的渠道。</p>
-<p>就像 Kindle 国行停止运营后，用户也不能再下载自己买过的电子书了。PlayStation 也在逐渐取消实体光盘，推出不带光驱的主机，一旦商店停止提供某款游戏的下载，理论上，所有玩家就「失去」了这款游戏。</p>
-<p>正规档案机构承担着保存文化的职责，但未必有权将所有馆藏向公众开放。就像 Jane 找了那么久的纪录片，其实就保存在美国的专业档案机构里，只是没有开放在线观看。</p>
-<p>过去几十年里，民间字幕组、音乐收藏者和私人 BT 社区，自发填补了其中一部分空缺。他们的兴趣、收藏欲和分享行为，让一些已经很难通过正规渠道获得的作品，有了继续流传的机会。</p>
-<p>安娜档案馆，只是把这种民间收藏行为做到了工业化的规模。</p>
-<p>但分布式存储也有自己的问题。2016 年，一项针对海盗湾约 214 万个 BT 种子的研究就发现，超过三分之一的种子已经没有完整的做种者（能分享完整文件的用户）。长期保存数字文化，仍然需要有人持续承担存储、维护和整理的成本。</p>
-<p>安娜早在 2024 年就意识到了这种矛盾。当时，团队曾提出一个五到十年的「关键窗口期」。他们认为，随着硬盘价格下降、AI 文字识别技术进步，未来普通人甚至有望在家里保存一整座数字图书馆。</p>
-<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/1a/dd/1addecc98654a8f8610513b33a7289b8.png?imageView2/2/w/800/format/webp" /></p>
-<p>2024 年，安娜团队在博客中提出的「关键窗口期」｜图片来源：Anna』s Blog</p>
-<p>但 AI 的爆火，让越来越多的网站开始限制数据抓取。安娜需要赶在各家网站关上大门之前，尽可能多地收集资料，再撑到备份成本降至普通人也能承担的那一天。</p>
-<p>从提出这个设想到发出告别信，安娜只撑了两年五个月。</p>
-<p><strong>现在看来，最有能力保存如此庞大规模的数字资料的，反而是 AI 公司</strong>。</p>
-<p>只是，AI 公司有动力收集人类的知识，却未必有动力向人类开放这些知识。如果一本书已经进入了大模型的训练集，原来提供这本书的网站是否还存在，对训练好的模型几乎没有影响。</p>
-<p>数字技术让人类拥有了前所未有的知识复制和保存能力，我们正在让机器理解人类积累了数千年的知识，AI 让这些知识获得了巨大的商业价值，但在整个过程里，那些曾经向人类开放的知识入口，却在被一一关闭。</p>
-<p>三十多年前，乔布斯设想的是，哪怕在最小的镇子上，人们也能使用美国国会图书馆的馆藏。</p>
-<p>今天，即使一座图书馆里的所有书都被 AI 读过一遍，我们也依然需要那座图书馆。</p>
-<p>但现在，又有一座图书馆，关门了。</p>
-<p>*头图来源：X</p>
-<p>本文为极客公园原创文章，转载请联系极客君微信 geekparkGO</p>]]></description>
 </item>
 </channel>
 </rss>
