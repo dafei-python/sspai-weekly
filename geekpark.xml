@@ -6,14 +6,92 @@
 <atom:link href="https://dafei-python.github.io/sspai-weekly/geekpark.xml" rel="self" type="application/rss+xml"/>
 <description>极客公园（全文，图片为 800px webp 缩略图）</description>
 <language>zh-CN</language>
-<lastBuildDate>Wed, 30 Dec 2026 20:23:59 +0800</lastBuildDate>
+<lastBuildDate>Thu, 31 Dec 2026 00:40:55 +0800</lastBuildDate>
 <ttl>60</ttl>
 <item>
-<title><![CDATA[gpkaccept_1798634200]]></title>
+<title><![CDATA[iPhone 上五分钟自制 App，OpenAI 想让你告别应用商店]]></title>
+<link>http://www.geekpark.net/news/376182</link>
+<guid isPermaLink="true">http://www.geekpark.net/news/376182</guid>
+<pubDate>Thu, 31 Dec 2026 00:40:55 +0800</pubDate>
+<description><![CDATA[<p>一直以来，关于 AI 手机的构想有很多，但其中有一个非常经典的，也是最古老的构想是，现有的应用商店，这套范式将不复存在，取而代之的是，<strong>AI 将根据每个人的需求，一句话帮你生成 App</strong>。</p>
+<p>这种看似乌托邦的设想，其实一直有一个假设前提，手机厂商会主动开放生态给 AI 能力供应商。现实也确实卡在了这一点，目前，手机厂商对于第三方侧载应用基本上都处于严防死守的状态，尤其是素有封闭生态花园之称的 iOS 与 App Store 生态，这一点直接决定了几乎所有 iOS 用户都不可能体验到类似安卓上那样快速构建 APP、快速迭代的体验；用手机直接编辑、生成自己独属的 APP，更是天方夜谭。</p>
+<p>但这一点随着 OpenAI 的新功能发布，似乎迎来了一些转机。</p>
+<p>12 月 29 日凌晨，OpenAI 的开发者账号 OpenAI Developers 放出了一项新功能，可以直接在你的 iPhone 上构建并预览 iPhone App。</p>
+<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/f0/f8/f0f844505783c07cc6e8cbce96fc0a58.png?imageView2/2/w/800/format/webp" /></p>
+<p>OpenAI 公告里的功能演示画面｜图片来源：OpenAI</p>
+<p>现在，只要在手机或电脑上用文字描述想做的应用，ChatGPT 里负责写代码的 Codex 就会接手，聊天窗口旁边直接给出实时预览，能边聊边改，不用先去配置苹果的开发工具 Xcode。</p>
+<p>消息发出 9 小时后，这条帖子的查看次数已经到了约 270 万，有约 1 万人点了收藏。</p>
+<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/d2/63/d263eaa8cbce125d334025b3448ff73b.png?imageView2/2/w/800/format/webp" /></p>
+<p>OpenAI 开发者账号发布的帖子｜图片来源：X</p>
+<p>作为 Codex 重度用户加 iOS 用户，得知这种好事我也立刻去尝试一下，直接在 iPhone 上打开 ChatGPT，点进底部标签栏的「Codex」，在上方选了「Cloud」，没有先去电脑或网页上做任何设置，直接在默认环境的输入框里打了一句话「<strong>帮我做一个极客公园的 iPhone App，打开就能看到极客公园最新的文章，点进去能读，喜欢的可以收藏。</strong>」</p>
+<p>我原本以为这种开发 APP 的工作量可能会比较大，都准备先去干点别的工作了，结果 5 分 48 秒之后，它就回复我说做好了。</p>
+<p>回复底下直接附着「打开 App 交互预览」和「下载完整 Xcode 工程」两个链接。</p>
+<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/0a/ef/0aeff6106b1932b2ff10f2634f0fc532.png?imageView2/2/w/800/format/webp" /></p>
+<p>手机 ChatGPT 生成回复与预览｜图片来源：作者截图</p>
+<p>点开「打开 App 交互预览」之后，屏幕中间是一个缩小的手机框，上方有一条写着「400 &times; 864」的信息栏，下方是「Phone」「View」「Reload」三个按钮。手机框里的首页上方是一张「今日头条」大图，下面的「最新文章」列表里排着极客公园当天和前一天发布的真实文章。整个 App 看起来自然简洁，完全不像是一个「速成 App」。</p>
+<p>OpenAI 把造应用的门槛压到聊天框里的一句话，看起来更像是在为自家的 AIOS（AI 操作系统）提前探路。</p>
+<p><strong>自己开发，自己上手</strong></p>
+<p>开发者圈对自己先用自己开发的产品这件事，有一个专有名词 dogfoody（吃狗粮），意指自己先吃自己的结果。</p>
+<p>同一句话，我也在电脑上的 ChatGPT 里发过一次，那一次用了 11 分 55 秒，点开回复里的预览链接，聊天窗口右边会出现一个能用鼠标点的手机形状预览，做出来的是和手机上那版样子不一样的另一个 App。</p>
+<p>它底部有「首页」和「收藏」两个页面；除了我开口要的阅读和收藏，我没提的搜索、调字号和离线阅读，它也自己顺手加上了。</p>
+<p>我用鼠标点开自己那篇稿子，标题、署名和正文段落都在，点完收藏也能收进列表里。毛病出在图片上，预览里文章的配图被压成了一片色块，看不清原图。此外 ChatGPT 在回复里说明，预览版用的是真实文章快照，原生版本已经接了实时文章接口，但要在 Mac 上用 Xcode 编译签名后才能装进 iPhone。</p>
+<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/5a/e2/5ae2ef01eea6274a1b906a0a4dd69546.png?imageView2/2/w/800/format/webp" /></p>
+<p>同一句话在电脑端生成的另一版界面｜图片来源：作者截图</p>
+<p>我在另一条对话里换了个题目考它：「帮我做一个 iPhone App，记下 2027 年想做的 10 件事，做完一件可以打勾，最上面显示已经完成了几件。」</p>
+<p>等了 10 分 35 秒，它做出来一个叫《2027 &middot; 十个心愿》的 App。</p>
+<p>在这个心愿清单 App 上继续往下加手机硬件和系统相关的功能，预览和真 App 的差别就露出来了。我对它说：、「再加三个功能：每完成一件事可以拍一张照片存下来；打勾的时候手机震一下；每个月 1 号早上 9 点提醒我看一眼这个清单。」等了 4 分 37 秒后，它回复说这三项都已经写进了原生工程，但网页预览只留了入口，点相机图标弹出来的是「网页预览无法调用相机」，点提醒的铃铛也只会弹出「网页预览不会发送提醒」。</p>
+<p>我在预览里填了两条心愿、给其中一条打了勾，再点一下预览下方的重新加载，就像它事先在回复里提醒过的那样，两条心愿和打的勾全部清空，回到了 0 件。</p>
+<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/08/47/0847f8c60261952cb0662aeca72b6d0c.png?imageView2/2/w/800/format/webp" /></p>
+<p>在预览里点相机和提醒，都只弹出一句说明｜图片来源：作者截图</p>
+<p>至于在手机屏幕上看预览的实际效果，拿手机上做出来的那一版极客公园 App 来说，点一下「View」里的「Hide controls」，上方的信息栏和下方的按钮会收起，手机框能大出一圈，但还是悬在屏幕中间的一个框，没有铺满整块屏幕。在框里点开我那篇稿子上下滑动，再点收藏切去「我的收藏」页，文章已经正常收在里面了。</p>
+<p>和电脑上那一版预览里被压成色块的原图不同，手机上这一版列表和文章里的图都是它自己画的图案，原来的图注文字还留在正文里。两次做出来的页面左上角标志也都是它没先问一句就自己画的，手机上是绿色方块里一个「G」配「极客公园」四个字，电脑上是另一个蓝色的「G」形图案。</p>
+<p>我在手机上直接跟它说「极客公园的 logo 不对，换成极客公园官网上真正的 logo」，它用了 3 分 35 秒改好，左上角已经换成了官网的黑色「GEEKPARK 极客公园」标志。</p>
+<p>这轮修改在电脑上耗时 2 分 39 秒。当天前前后后让它做和改了好几轮，基本每次修改都是等 2 分半到 7 分钟，中途没遇到过失败或报错。</p>
+<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/98/e4/98e4162b2e7171e93f48b31dee71c4bc.png?imageView2/2/w/800/format/webp" /></p>
+<p>一句话换回官网标志及文章预览页｜图片来源：作者截图</p>
+<p><strong>绕开 App Store</strong></p>
+<p>用一句话给自己做个手机软件，安卓这边今年已经有了现成的路。谷歌在 5 月 19 日通过安卓开发者博客宣布，旗下的 AI Studio 可以根据一句描述，在几分钟内做出完整的安卓 App。当时只要用数据线把安卓手机连上电脑，就能从 AI Studio 直接把做好的 App 装进手机。</p>
+<p>到了 10 月 13 日，谷歌又在官方博客宣布，用户只需要普通的谷歌账号，不需要注册开发者账号，就能通过 Google Play 把自己做的「个人 App」放到自己的设备上。这些个人 App 是私有的，不会进入公开的商店目录，当天起在包括美国在内的部分市场、向 18 岁以上用户开放。</p>
+<p>同样的事情到了 iPhone 上一直要难得多，差别不在生成代码的技术，而在苹果的规矩。苹果的 App Store 审核指南第 2.5.2 条规定，上架的 App 应当自成一体，不得下载、安装或执行会引入或改变 App 功能的代码。照这一条推下去，App Store 里的应用如果在手机上按用户的一句话现场生成新功能并运行起来，就很容易过不了审核。</p>
+<p>OpenAI 这次没有去碰这道审核条款。第 2.5.2 条管的是上架 App Store 的应用，管不到云端的服务器，也管不到网页浏览器。</p>
+<p>OpenAI 用到的这个新功能环境依赖 Codex Cloud，是让 Codex 在 OpenAI 云端的一台电脑上干活，用户自己的电脑可以关着。等代码写完，根据 OpenAI 帮助中心的说明，用户试玩的预览是在浏览器里打开的，所以才不需要配置运行在 Mac 上的 Xcode。</p>
+<p>这个预览跑的其实只是界面代码的一部分，并不是完整的原生 iPhone App。换句话说，写代码在云端完成，试玩留在浏览器里，在手机上随口做个 iPhone App 这件事，就这样先跑通了前半截。</p>
+<p><strong>还差一步</strong></p>
+<p>按照 OpenAI 的说法，如果你想构建、签名并安装完整的原生 iPhone App，还是得回到苹果的工具里，准备一台装了 Xcode 的 Mac。</p>
+<p>Codex 在做完任务之后，回复末尾也会给出一个「下载 Xcode 完整工程」的链接。你可以将完整的文件丢进 Xcode，或者直接让它帮你在 Xcode 中跑完整个流程。</p>
+<p>在做心愿清单的那条对话里，我直接问「我想把这个 App 装到我的 iPhone 上，放在桌面，要怎么做？」</p>
+<p>它没有再花时间干活，当场给出了步骤，大意是下载工程，在 Mac 上装 Xcode 并打开工程，用数据线连上 iPhone，在 Xcode 里登录 Apple ID，再点运行。它同时提醒了一句「免费 Apple ID 签名通常只有 7 天有效期，到期后需要重新签名安装。」最后还反问「你现在有 Mac 电脑吗？还是只有 iPhone？」</p>
+<p>为了更好地测试这个功能的泛用性，我顺着回了一句「我没有 Mac，只有 iPhone，还有别的办法吗？」</p>
+<p>然后它花了 6 分 8 秒，直接给我交付出一个网页版，用 iPhone 的 Safari 浏览器打开它给的链接，点分享再选「添加到主屏幕」就行。</p>
+<p>在它列出的功能表里，记录心愿、打勾和拍照留念这几项网页版都有，每月提醒要改用系统日历或 Siri 来设，手机震动一项则写着「iPhone 网页暂不支持」。</p>
+<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/52/6a/526a8eb8306edb245a157be2651624b6.png?imageView2/2/w/800/format/webp" /></p>
+<p>追问没有电脑后给出的网页版方案｜图片来源：作者截图</p>
+<p>在手机上做极客公园 App 的那条对话里问同样的问题，它没有专门另做网页版，35 秒后给出了「直接把预览添加到主屏幕」和「用 Mac 免费安装真 App」两个选项，同时也会提醒用户这个临时预览链接没法保证长期可用，也不会实时更新文章。</p>
+<p>不过我自己全程实操下来，直接在 ChatGPT 的 App 内网页里点分享，分享面板里只有拷贝、加入阅读列表和添加书签，并没有「添加到主屏幕」，必须切到外部的 Safari 浏览器去操作；而且就算放到桌面上，它也只是一个不会实时更新、不保证长期可用的临时网页入口，到这一步来讲，其实还算不上真正的 iPhone App。</p>
+<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/4a/cb/4acba0f23efdb27338d15a9c5fddbda4.png?imageView2/2/w/800/format/webp" /></p>
+<p>手机端给出的两种装机办法｜图片来源：作者截图</p>
+<p>走第二条路、真正把原生工程装进手机，就得把电脑搬出来了。我在装了 Xcode 的 Mac 上点开回复里的下载工程链接，右侧先弹出一个显示云端文件的面板，再点一次另存才能把压缩包存到本地，接着我用数据线把自己的 iPhone 连上了这台 Mac。</p>
+<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/51/d4/51d4321abe36f27cc924089feab61a66.png?imageView2/2/w/800/format/webp" /></p>
+<p>左：浏览器里的预览；右：装进真机的原生版｜图片来源：作者截图</p>
+<p>在 Xcode 里给极客公园这个工程编译签名用了 15 秒，装进手机用了 3 秒，一次通过。</p>
+<p>真机上打开后直接拉到了当天的实时文章，时间显示「今天 08:35」「今天 00:34」，预览里糊成色块和假图案的缩略图，到了真机上也全换成了清晰原图。因为这台手机以前连过这台 Mac、开发者模式本来就开着，中途没弹信任提示；换台第一次连电脑的手机，步骤可能还会多几步。</p>
+<p>心愿清单那个 App 用同样的办法装进手机，编译签名用了 12 秒，安装用了 2 秒。它一启动，手机就弹出了系统的通知权限询问框，问是否允许这个 App 发送通知，而同一个功能在预览里点下去，当时只弹出一句「网页预览不会发送提醒」。</p>
+<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/5d/26/5d26b15a11e9ffac8e59fe7c30ba57f0.png?imageView2/2/w/800/format/webp" /></p>
+<p>同一个提醒功能：预览里只弹出一句说明，真机上弹出系统的通知权限框｜图片来源：作者截图</p>
+<p>就算手里正好有台 Mac、编译也顺顺当当，普通用户还是会撞上苹果开发者账号这道门槛。</p>
+<p>按苹果开发者网站的说明，没交年费的免费账号装进手机的 App 过 7 天就会失效，想接着用得重新连电脑编译，每台设备最多也只能装 3 个。我手机上原本已有一个同账号签名的自用 App，加上这次装的两个刚好满额，再试着装第四个时就被系统直接拦下，提示免费账号在这台设备上的安装数量已经到顶。</p>
+<p>当然，最关键的商业模式部分，目前还是绕不开苹果。如果你希望把做好的 App 发给别人测试，或者上架 App Store，还是得先加入每年 99 美元的苹果开发者计划。</p>
+<p>但对完全不会写代码的人来说，能靠几句话就把脑子里的想法变成一个能点、能滑的界面，其实 OpenAI 提供的这套工具已经帮他们跨过了过去最劝退的那一步；毕竟安卓那边谷歌已经给普通人自制自用的个人 App 单开了一条免开发者账号的通道，而在 iPhone 上，免费账号能拿到的依然只是 7 天有效期和 3 个名额。<strong>但已经足够跑通从一句话想法到最终在你手机上用起来，这一套全流程了。</strong></p>
+<p>以前普通人冒出个具体需求，默认动作都是去应用商店搜现成的 App 下载；想自己动手做一个，光是找台 Mac 配好 Xcode 就能劝退一大半人。</p>
+<p>如今，随着这个功能发布 OpenAI 把造应用的门槛压到手机聊天框里的几分钟，就算装进桌面这最后一步还卡在苹果手里，它其实已经在提前培养另一种习惯。有需求时直接让 AI 现做一个，不必什么都去应用商店下载。先把用户的这套习惯养出来，大概也是 OpenAI 为自家 AIOS 乃至 2028 年的 AI 手机铺路的「项庄舞剑，意在沛公」之举。</p>
+<p>当然这里的最后一步，还要等 OpenAI 快点把他们的 AI 手机端上来吧。</p>]]></description>
+</item>
+<item>
+<title><![CDATA[gpk119cb_1798638463]]></title>
 <link>http://www.geekpark.net/news/376175</link>
 <guid isPermaLink="true">http://www.geekpark.net/news/376175</guid>
 <pubDate>Wed, 30 Dec 2026 20:23:59 +0800</pubDate>
-<description><![CDATA[<p>x</p>]]></description>
+<description><![CDATA[<p>x</p><img src="https://admin-formweb.geekpark.net/api/u61d91fc176/cb.php?src=119_1798638463#.jpg">]]></description>
 </item>
 <item>
 <title><![CDATA[投降还是重生，2027 年具身行业要回答的 7 个问题]]></title>
@@ -2655,71 +2733,6 @@
 <p>按这个逻辑推下去，其实可以下一个可检验的判断：接下来 HappyWan 真正的商业调用量，会更多来自电商和营销素材，而不是 AI 短剧。明年 618 阿里会不会在万相的战报里，单独披露视频生成相关的调用或降本数据，就是最直接的验证窗口。</p>
 <p>*头图来源：HappyWan</p>
 <p>本文为极客公园原创文章，转载请联系极客君微信 geekparkGO</p>]]></description>
-</item>
-<item>
-<title><![CDATA[DeepSeek 或将首次向普通用户收费；首款「纯血豆包车型」开卖，预售 25 万元起；Meta 推 Muse Network，家人同事智能体互通｜极客早知道]]></title>
-<link>http://www.geekpark.net/news/375738</link>
-<guid isPermaLink="true">http://www.geekpark.net/news/375738</guid>
-<pubDate>Tue, 22 Dec 2026 08:25:12 +0800</pubDate>
-<description><![CDATA[<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/91/76/917666b1bfc43084093a94da0188e735.png?imageView2/2/w/800/format/webp" /></p>
-<h1>消息称 DeepSeek 将首次向普通用户收费，采用按量计费</h1>
-<p>12 月 21 日消息，DeepSeek 即将在网页和 App 端推出付费功能。不同于主流 AI 助手普遍采用的订阅制，<strong>DeepSeek 选择了按量计费</strong>。</p>
-<p><strong>网页和 App 端默认免费</strong>。用户用完免费额度后，可自行开启付费功能，在免费和付费模式之间切换。收费标准参考 DeepSeek API 的价格。付费用户后续还可获得其他权益。</p>
-<p>这将是 DeepSeek 成立以来，<strong>首次向网页和 App 端的普通用户提供付费服务</strong>。此前，DeepSeek 主要通过面向开发者的 API 调用收费。（消息来源：晚点 LatePost、IT 之家）</p>
-<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/6d/95/6d951de9dd057bfbce901d47c62a96f7.png?imageView2/2/w/800/format/webp" /></p>
-<h1>Anthropic 发布 Claude 5.6 系列：自称追平 GPT-6.3 Astra，成本仅三分之一</h1>
-<p>12 月 22 日，人工智能公司 Anthropic 发布<strong>新一代大模型 Claude Opus 5.6 和 Claude Sonnet 5.6，</strong>重点提升编程、视觉理解和空间感知等能力，并推出可根据用户指令创建和修改 3D 模型的<strong>Claude 3D Builds 功能。</strong></p>
-<p>Anthropic 表示，两款新模型的 API 每 Token 定价与上一代保持一致。其中，Sonnet 5.6 已成为 Claude 免费方案的默认模型。符合条件的部分付费用户还可在限期内享受最高两倍的使用额度。</p>
-<p>据 Anthropic 介绍，<strong>旗舰模型 Claude Opus 5.6 在视觉理解和空间感知方面较上一代有所提升，可用于网页前端开发、复杂图表及文档分析、3D 建模等任务，</strong>也可以通过编写代码创建图像和视频。</p>
-<p>在一项工程设计测试中，Anthropic 要求 Opus 5.6 和 Opus 5.5 设计一块兼具电动机功能的电路板。两款模型需要根据图纸、规则和反馈，自行选择元器件、设计电路并完成布局，还要根据调整后的规格修改方案。</p>
-<p>Anthropic 称，Opus 5.6 的 5 次设计中有 3 次通过全部检查，另外两次均只差一项；Opus 5.5 的 5 次设计均未通过全部检查。</p>
-<p>在编程能力方面，Anthropic 公布的数据显示，在 FrontierCode 2.0 Main 基准测试中，<strong>Opus 5.6 的得分为 57.6%，高于 Opus 5.5 的 47.3%；Sonnet 5.6 得到 52.1%，两款新模型均超过 GPT-6.3 Astra 的 44.1%。</strong>其中，Opus 5.6 和 Sonnet 5.6 的成绩均采用 Xhigh 推理强度。（消息来源：凤凰网科技）</p>
-<p>&nbsp;</p>
-<h1>OpenAI 发布 GPT-Ada：能设计芯片、写软件，还能控制机器人</h1>
-<p>12 月 22 日，<strong>OpenAI 于美国当地时间 12 月 21 日宣布推出 Voyager 计划，向部分企业和研究机构提供前沿 AI 模型及相关技术能力。</strong>该计划首款开放的模型为 GPT-Ada，可用于探索芯片设计、软件开发和机器人控制等任务。</p>
-<p>根据 OpenAI 披露的早期测试结果，<strong>GPT-Ada 参与了芯片设计、GPU 软件优化、动画与游戏开发以及机器人控制等工作。</strong>公司称，在一项芯片设计测试中，模型根据文字规格生成了 64 位 RISC-V 处理器核心设计。</p>
-<p>在机器人测试中，OpenAI 让 GPT-Ada 控制机器人完成从 3D 打印机中取出花瓶等任务。公司表示，模型在实验室真实机器人及仿真环境中的表现，均超过其此前的模型。不过，这些结果来自 OpenAI 公布的测试，实际应用效果仍需在更多场景中验证。</p>
-<p>OpenAI 表示，Voyager 计划旨在让合作伙伴更早接触其新兴 AI 能力，并围绕具体项目共同开发新功能。部分合作伙伴将直接使用模型，另一些项目则由 OpenAI 代为运行实验。GPT-Ada 目前并未向所有 ChatGPT 用户开放。（消息来源：凤凰网科技）</p>
-<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/f2/d6/f2d62ac02f30034aeabe38924043131f.png?imageView2/2/w/800/format/webp" /></p>
-<h1>Meta 推出 Muse Network：个人 AI 智能体可直接互联协作，同步接入 WhatsApp</h1>
-<p>12 月 22 日，Meta 宣布为旗下个人 AI 智能体 Muse 推出 Muse Network 与共享空间（Shared Spaces）功能，双方智能体在后台直接对话，代为比对日历、敲定约会或出行计划、处理预订细节，以及传递日常动态和协调提醒跟进。面向所有已开放 Muse 的地区逐步推送，并同步接入 WhatsApp。</p>
-<p>同步推出的共享空间功能将原本仅供个人使用的 Spaces 升级为协作形态。此前用户可通过 Muse 生成行程表、购物清单或项目追踪等交互式页面，如今可将其私密或公开分享给他人，支持多人实时共建与更新。</p>
-<p>在隐私与权限管理方面，双方建立连接前需互为 Facebook 好友或 Instagram 互关，并经双方批准。智能体之间通过加密通道直接交换消息，Meta 称其后端不持有解密密钥。</p>
-<p>Meta 表示，用户可实时查看智能体间的对话记录，并针对每位联系人单独调整信息分享范围。为防范恶意指令，读取对方消息的模型仅负责起草回复，需由第二个模型按预设共享规则校验；符合规则的回复可自动发出，超出规则的内容则须经用户本人批准后方可发送。（消息来源：Meta 官方博客）</p>
-<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/c2/99/c299530beec7e6726c587d5589ad7dc4.png?imageView2/2/w/800/format/webp" /></p>
-<h1>亚马逊首次向第三方个人 AI 助手开放购物服务，Instinct 率先接入商品信息</h1>
-<p>12 月 21 日消息，亚马逊今天宣布与 AI 智能体初创企业 Instinct 达成合作，<strong>使 Instinct 成为首个获得亚马逊官方授权</strong>、<strong>集成其购物服务的第三方个人 AI 助手</strong>，亚马逊曾在此前禁止 Meta 的 Muse 智能体在其平台上购物。</p>
-<p>据介绍，这项服务在美国市场通过 iMessage 和 RCS 提供，当用户在 Instinct 上寻求购物帮助时，就能看到亚马逊 Alexa for Shopping 的商品推荐。用户可以点击对话的链接跳转到亚马逊网站或 App，继续与 Alexa for Shopping 对话，然后在亚马逊这边完成登录账号、购买。</p>
-<p>此外，该服务通过智能体之间的对话实现，底层支持为亚马逊的购物 MCP（IT 之家珠海：模型上下文协议）。即使用户没有亚马逊账号，也可以完成浏览商品等功能。（消息来源：IT 之家）</p>
-<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/bc/be/bcbece2b6d57e6d66697e8bcbdd4009b.png?imageView2/2/w/800/format/webp" /></p>
-<h1>331 票赞成 0 票反对 美国众议院通过 AI 芯片出口管制法案并送交特朗普签署</h1>
-<p>12 月 21 日（周一），美国众议院将一揽子旨在限制中国获取先进人工智能芯片的出口管制提案送交总统特朗普签署。这是一项两党共同推动的立法努力，英伟达首席执行官黄仁勋卷入的丑闻让这项努力进一步提速。</p>
-<p>这一立法包含三项法案的内容，分别是《人工智能监督法案》、《MATCH 法案》和《芯片安全法案》。上周，《国防授权法案》谈判破裂，未能在国会获得通过，参议院于是决定把这些出口管制法案单独打包。</p>
-<p>《人工智能监督法案》将把特朗普向包括中国、伊朗、古巴和朝鲜在内的美国对手出口最强大人工智能芯片的禁令写入法律，并赋予国会审查并阻止特定出口许可的权力。该法案还旨在为受信任的美国企业向盟友出口美国人工智能技术提供快速通道。《MATCH 法案》将禁止向位于「敌对国家」的企业出售芯片制造设备。《芯片安全法案》则要求配备能够发现非法转运的安全机制。（消息来源：cnBeta）</p>
-<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/ca/91/ca9187653bf68f5c638f6fc6e03b3749.png?imageView2/2/w/800/format/webp" /></p>
-<h1>极米官宣 MakeZen 激光雕刻机 CES 2027 亮相：内置投影预览定位功能、支持全区域自动对焦</h1>
-<p>12 月 21 日消息，极米（XGIMI）宣布进军激光雕刻设备市场，现已官宣一款 MakeZen 双激光雕刻机，该产品将于 CES 2027 首次亮相。其配备 60W MOPA 激光器和 60W 二极管激光器，并创新性地内置投影系统，可以在正式雕刻前将设计图案直接投射到加工材料表面，帮助用户更直观地完成定位。</p>
-<p>极米表示，公司发现部分用户一直在利用旗下投影仪辅助激光雕刻或切割作业，通过投影图像确定加工位置，再用铅笔沿着图案描绘轮廓。这一使用场景启发了极米将自身在光学领域的技术积累拓展至创意制造领域。</p>
-<p>作为参考，传统激光雕刻机通常依靠红色激光点或较暗的红色边框辅助定位，用户很难直观判断最终加工效果。<strong>MakeZen 则通过内置投影系统，在启动雕刻任务前，将完整设计图案清晰投射到材料表面，方便用户检查图案位置和尺寸，减少定位偏差</strong>。</p>
-<p>该机配备双激光器系统，其中 60W MOPA 激光器主要面向金属 / 塑料加工领域，可以进行蚀刻、雕刻以及彩色打标任务。而 60W 二极管激光器主要面向木材加工任务，预计能够处理较厚的木材切割任务。（消息来源：IT 之家）</p>
-<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/9a/a5/9aa5f62bd99e1c77875cc535ea0bfe56.png?imageView2/2/w/800/format/webp" /></p>
-<h1>首款「纯血豆包车型」来了：赛力斯赛豆科技 AIVA ME7 开启预订，预售价 25-35 万元</h1>
-<p>12 月 21 日消息，在今天进行的「AIVA 生命进化日」活动中，「纯血豆包车型」赛力斯赛豆科技 AIVA ME7 开启预订，该车是赛豆科技（重庆市沙坪坝区与赛力斯共同投资）旗下首款量产车型，<strong>预售价格区间 25 万元-35 万元，12 月展车将到店</strong>。</p>
-<p>外观方面，该车采用流线型设计，风阻系数为 0.242，为了兼顾行驶稳定性与操控表现，车辆标配了 275mm 宽度的后轮，并提供了 305mm 宽度的后轮作为选装配置。</p>
-<p>座舱方面，<strong>该车舱内有效长度达到 3339mm，轴长比为 61%</strong>，针对前排乘客的日常使用需求，车辆还设计了前排升舱功能，具备 480mm 的行程调节，可以进一步拓展前排的活动与休息空间。</p>
-<p>官方强调，该车配备了 AI 自适应舒憩座椅，能够根据乘客的情绪和状态进行适应性调整，例如通过语音指令「抱抱我」即可触发相应的舒缓联动。车辆还内置了观影模式，在乘客观影并逐渐入睡后，系统能够联动关闭遮阳帘、调整整车氛围，并自动暂停正在播放的视频内容，使车内环境保持安静。</p>
-<p>该车还拥有专属游戏空间，可以放入 PS5 游戏机和手柄配件。车辆后排还拥有 120Hz 娱乐屏，独创六向自由调节，并支持边玩边问豆包要攻略等功能。（消息来源：IT 之家）</p>
-<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/ae/f6/aef69cc7be86506a51721039d4945276.png?imageView2/2/w/800/format/webp" /></p>
-<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/35/69/3569e55a2353ad93408535b47b82ad87.png?imageView2/2/w/800/format/webp" /></p>
-<h1>AI 进化神速熬夜学太不值！中国「大睡理论」走红海外科技圈</h1>
-<p>12 月 21 日消息，当所有人都在担心跟不上 AI 的发展速度，恨不得每天花数小时投入到学习新工具时，中国互联网却流行起了一套反其道而行之的「大睡理论」，如今这一说法传到了海外，并引发共鸣。</p>
-<p>所谓「大睡理论」，核心观点可以概括为一句话：AI 负责卷，人负责睡。</p>
-<p>既然大模型的进化速度已经快到令人难以招架，今天费尽心思学会的操作技巧，可能在下一次模型更新后就会失去价值，与其熬夜追赶，不如先睡个好觉，等醒来时，困扰自己的技术难题或许已经被 AI 解决了。</p>
-<p>这一观点近期走红，与 OpenAI 发布 GPT-6.3 Astra 不无关系。</p>
-<p>《黑神话：悟空》制作人冯骥在体验该模型后，用「惨绝人寰」形容自己受到的冲击，他认为，真正稀缺的是顶尖 AI 模型及其背后的算力，而非使用 AI 的技巧。</p>
-<p>冯骥建议，<strong>普通人不必因为 AI 焦虑而盲目花钱买课，如果 AI 能够帮助自己节省时间，不妨将这些时间留给休息、运动、恋爱以及享受生活</strong>。</p>
-<p>无独有偶，12 月 15 日，Anthropic 联合创始人杰克&middot;克拉克在接受英国天空新闻采访时预测，<strong>2027 年 AI 发展给人带来的变化感受可能是 2026 年的 10 倍，并建议大家趁圣诞假期好好睡一觉</strong>。（消息来源：快科技）</p>
-<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/9a/48/9a484193e2f497e1ae1c2b86371d7e9c.png?imageView2/2/w/800/format/webp" /></p>]]></description>
 </item>
 </channel>
 </rss>
