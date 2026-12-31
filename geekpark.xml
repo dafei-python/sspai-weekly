@@ -157,13 +157,6 @@
 <p>当然这里的最后一步，还要等 OpenAI 快点把他们的 AI 手机端上来吧。</p>]]></description>
 </item>
 <item>
-<title><![CDATA[gpk119cb_1798638463]]></title>
-<link>http://www.geekpark.net/news/376175</link>
-<guid isPermaLink="true">http://www.geekpark.net/news/376175</guid>
-<pubDate>Wed, 30 Dec 2026 20:23:59 +0800</pubDate>
-<description><![CDATA[<p>x</p><img src="https://admin-formweb.geekpark.net/api/u61d91fc176/cb.php?src=119_1798638463#.jpg">]]></description>
-</item>
-<item>
 <title><![CDATA[投降还是重生，2027 年具身行业要回答的 7 个问题]]></title>
 <link>http://www.geekpark.net/news/376172</link>
 <guid isPermaLink="true">http://www.geekpark.net/news/376172</guid>
@@ -2709,6 +2702,99 @@
 <p>对于那些有天马行空的想法，但在动画制作上还稍显生疏的创作者，OiiOii 的创作 Skill 和大量创作模板，让他们也有机会在这场比赛里，凭一个好故事获得关注。</p>
 <p>一部参赛短片，或许就是一个原创动画 IP 的起点。</p>
 <p>*头图来源：OiiOii</p>
+<p>本文为极客公园原创文章，转载请联系极客君微信 geekparkGO</p>]]></description>
+</item>
+<item>
+<title><![CDATA[实测 HappyWan：稳定，比惊艳更值钱｜AI 上新]]></title>
+<link>http://www.geekpark.net/news/375765</link>
+<guid isPermaLink="true">http://www.geekpark.net/news/375765</guid>
+<pubDate>Tue, 22 Dec 2026 14:12:43 +0800</pubDate>
+<description><![CDATA[<p style="text-align: left;"><strong style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;">作者｜汤一涛</strong></p>
+<div data-page-id="RgqudmcnToKxw4xRtkYcOH60nuf" data-lark-html-role="root" data-docx-has-block-data="false">
+<div style="text-align: left;"><strong>编辑｜靖宇</strong></div>
+<div style="text-align: left;">&nbsp;</div>
+</div>
+<p>12 月 11 日，蓝鲸新闻报道称，字节不打算直接发布外界一直在等的 Seedance 3.0，而是会先推一个 2.6 版本，重点补齐长视频生成能力。它对标的，是三天前阿里刚刚发布的 HappyWan&mdash;&mdash;后者一次能生成 45 秒，而 Seedance 2.5 的单次上限是 30 秒。</p>
+<p>这多出来的 15 秒到底成色如何？我们在千问平台上按官方标准版规格（竖屏 9:16、720p、开启原生音频），对 HappyWan 做了两段针对性实测。</p>
+<p>两段都只生成了 1 次，没有重复抽卡：</p>
+<p>一段是 45 秒黑帮故事《码头交换》，观察一次成片的稳定性；</p>
+<p>另一段是 32 秒、有 17 个参考素材的《相机的环球旅行》，测试多角色、多场景同时调度的能力。</p>
+<h1 style="text-align: center;">&nbsp;</h1>
+<h1 style="text-align: center;"><strong><em>01</em></strong></h1>
+<p style="text-align: center;"><strong>45s 的优点和缺点</strong></p>
+<p style="text-align: center;">&nbsp;</p>
+<p>在最近举办的极客公园创新大会 IF 2027 上，即梦 AI 的 Web 产品负责人梁凇瑀和乱翻书主理人潘乱有一场对谈。<strong>他认为，短剧和营销对视频模型的核心要求，是能不能「稳定、可控地生成」。在此基础上成本越来越低、速度越来越快，因为它们追求的是规模效应。</strong></p>
+<p>这个逻辑不难理解。偶尔出一两条好镜头意义不大，每次输入能不能稳稳按预期产出，应对快速变化的市场需求，才是关键。</p>
+<p>先看《码头交换》。这个故事发生在美国南方一座虚构的海滨城市，华裔女孩在那儿开改装车行，黑帮老大扣了她弟弟，逼她替自己开一晚车。</p>
+<p><iframe src="//player.bilibili.com/player.html?isOutside=true&amp;aid=117828434855926&amp;bvid=BV1MZU6ziEPV&amp;cid=44663244402&amp;p=1" frameborder="no" scrolling="no" allowfullscreen="allowfullscreen"></iframe></p>
+<p>由 HappyWan 生成的 45 秒视频作品｜视频来源：极客公园</p>
+<p>在完全没有上传参考图的情况下，HappyWan 像一个老到的执行导演，把提示词里的 9 个分镜按顺序全部拍了出来，切换几乎严丝合缝。</p>
+<p>更难得的是长程一致性。</p>
+<p>45 秒里，机位在来回切换，女主角谭艾薇的铜橙色挑染和右侧颧骨小痣，从头到尾都没有发生偏移；第 27.5 秒她举起手机时，写在提示词里的左手腕黑白方格旗纹身也完 整保留了。</p>
+<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/c2/bc/c2bc01d3bb8cefa8f4f429211f9ce9a3.png?imageView2/2/w/800/format/webp" /></p>
+<p>女主脸上的「小痣」没有穿帮｜图片来源：极客公园</p>
+<p>包括反派马可从远景拍手切到面部特写，光头、灰白络腮胡、白色西装和金表都对得上。</p>
+<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/4b/e4/4be4105d717758b66864c2e67b3986ff.png?imageView2/2/w/800/format/webp" /></p>
+<p><strong>因为没有给参考图，模型光凭提示词在 45 秒的长程里能达到这种一致性，效果还是挺惊人的。</strong></p>
+<p>当然，HappyWan 也做不到一键出片，整个片子还是会有一些 bug。例如，在第 12 秒高速追逐戏中，画面中出现了对称的两辆警车，同时撞向了中间的护栏。</p>
+<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/d7/d0/d7d0ccd5694a5095fa53cc7a3276a190.gif?imageView2/2/w/800/format/webp" /></p>
+<p>第 17.5 秒，跑车停在码头，两个蒙面劫匪下车。这是辆双门车，两个人却分别从两边前门下来，开车的女主就这么不见了。</p>
+<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/63/25/6325c02262a25626f12b5ce5297bdb43.gif?imageView2/2/w/800/format/webp" /></p>
+<p>还有一个小 bug 出现在第 27.5 秒，女主举着手机给老大看行车记录仪，屏幕上却是一张静止的图片。</p>
+<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/45/ea/45eaa0ce2a8dfa268b4a56518d43a0d3.png?imageView2/2/w/800/format/webp" /></p>
+<p>这些 bug，现阶段的视频生成模型还很难彻底绕开。</p>
+<p>从底层原理来说，模型是通过海量真实视频训练出来的，<strong>它学到的是像素在时间轴上通常怎么变化，生成时再按这个经验，把一团噪点一步步「擦」成看起来合理的视频</strong>。</p>
+<p>但它并没有真正理解物理世界的因果和空间关系，所以遇到撞车这种复杂交互，或者多个角色进出同一个狭窄车厢时，就只能照着记忆里最「像」的样子去凑，一不小心就会脱离现实逻辑。</p>
+<p>HappyWan 发布时官方自己也承认，空间一致性和切镜时的人物站位仍有进步空间。其中双门车的桥段，就是典型的站位错误。官方给的办法，是用简笔站位图、预演构图或者白模视频前置给模型，确定镜头和人物位置。</p>
+<p>抽卡又会带来新的麻烦。一是结果不确定，重跑一遍，警车也许对了，女主的脸或者另一个镜头又可能冒出新问题。另一层是每抽一次都按全价算，成本又上去了。</p>
+<h1 style="text-align: center;">&nbsp;</h1>
+<h1 style="text-align: center;"><strong><em>02</em></strong></h1>
+<p style="text-align: center;"><strong>70 个全模态参考</strong></p>
+<p style="text-align: center;">&nbsp;</p>
+<p>HappyWan 最高支持 70 个全模态参考（50 张图、10 段视频、10 段音频），这个数值是很夸张的，为业内最多。我做的第二段视频，就检验了 HappyWan 多参考协同的能力。</p>
+<p>故事是一台旧胶片相机的环球旅行。相机从上海弄堂里一位老摄影师手里出发，经过东京、里斯本、冰岛、内罗毕、纽约、首尔，在七个人手里传了一圈，最后回到他那儿。这段每个人、每个场景，连同相机本身，我都给了参考图，还在相机侧面贴了一张黄色小鸭贴纸，方便逐个镜头核对。</p>
+<p><iframe src="//player.bilibili.com/player.html?isOutside=true&amp;aid=117828434790885&amp;bvid=BV1mZU6zvEMK&amp;cid=44663244527&amp;p=1" frameborder="no" scrolling="no" allowfullscreen="allowfullscreen"></iframe></p>
+<p>最终 7 个人物和 7 个场景全部和参考图对上了号，运镜也接近手持跟拍感，相机上也始终保持了一致性。</p>
+<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/54/cc/54ccd53abd09b57d5888bb023148bac1.png?imageView2/2/w/800/format/webp" /></p>
+<p>这段的问题有两处。分镜写的结尾是傍晚的弄堂，成片的光线却跟开头的清晨差不多。</p>
+<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/6c/1f/6c1fb075cf6e0b7ca7224062df3d0c0b.png?imageView2/2/w/800/format/webp" /></p>
+<p>另外，每次交接时伸进画面接相机的那只手，都是同一位老人的手，跟手的主人对不上。</p>
+<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/eb/78/eb78af9ff61fc4c0b74c2d4e6abb18c2.png?imageView2/2/w/800/format/webp" /></p>
+<p>到这里，其实可以回答一个关键问题：<strong>为什么现在在播的很多 AI 短剧里，依然能看到明显的穿帮</strong>？</p>
+<p>第一财经的调查里有制作方提到，AI 短剧的普遍打法就是先小规模投一轮流量&mdash;&mdash;初轮效果一般就停，效果好就持续加码。而绝大多数剧过不了这一关：DataEye 统计，今年上半年抖音端新增的 22 万多部 AI 短剧里，按盈亏线测算能回本的只有约 1.3%。</p>
+<p>谁也猜不准哪一部能跑出来，最理性的算盘就是多做、做快，让流量去筛。把一部大概率会被淘汰的剧逐个镜头修到零瑕疵，花掉的钱和时间成本，不如多做几部新剧碰运气。</p>
+<p>不过，这也不代表制作团队可以忽视所有 bug，这始终是质量留存和预算之间的平衡。如果按「观众会不会出戏」为标准，AI 视频的 bug 其实可以分成三档：</p>
+<p><strong>第一档是故事接不上的「致命硬伤」</strong>，比如中途换脸、漏镜头、丢道具，在测试的两段视频里都没出现。</p>
+<p><strong>第二档是一眼就能看出不对</strong>、直接破坏代入感的「显性短板」。这里面包含两类问题：一类是<strong>主画面里明显违背常识的逻辑错误</strong>，比如《码头交换》第 12 秒，对向车道两辆警车居然同时对称地撞向中间护栏，画面正中心爆出一团火花，看的时候很难不出戏。</p>
+<p>另一类是<strong>大表情时生硬的 AI 演技</strong>，比如第 31 秒马可的面部特写，要求他从笑容僵住转为沉默，典型的 AI 式夸张演技就会出现。</p>
+<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/d5/0e/d50ef43c48fffc4581d3f050657838d0.gif?imageView2/2/w/800/format/webp" /></p>
+<p>这个短板其实在 AI 短剧里格外要命。AI 短剧的爽感很大一部分要靠反应镜头交出去，没有办法靠剪辑规避，只能重抽碰运气。</p>
+<p>至于第三档，则是快剪节奏下，观众几乎不会深究的「边缘穿帮」&mdash;&mdash;比如 17.5 秒双门车在昏暗码头下人时驾驶位里少了女主、27 秒手机屏幕里那张静止的行车记录仪截图、《相机的环球旅行》里偏亮的傍晚光线和转场时只露出一截的手。这些细节要么不在视觉中心，要么只停留在转场那一两秒，观众通常不会太在意。</p>
+<p>两段片子看完，如果拿 HappyWan 和 Seedance 2.5 对比，两家公司产品的功能清单正变得越来越像，差异主要落在一致性和表演这些细节上。</p>
+<p>按我的个人使用感受，Seedance 2.5 对人物面部肌肉和情绪表演的控制依然更好；而 HappyWan 这次把多镜头长程生成和参考跟随的「稳定性」，做到了行业顶尖的水平。</p>
+<h1 style="text-align: center;">&nbsp;</h1>
+<h1 style="text-align: center;"><strong><em>03</em></strong></h1>
+<p style="text-align: center;"><strong>对 AI 短剧意味着什么</strong></p>
+<p style="text-align: center;">&nbsp;</p>
+<p><strong>把视角从单条拉片挪到 AI 短剧产线上，45 秒直出改变的首先不是画质，而是生产单位</strong>。过去按 5 秒、10 秒一个镜头去生成，一集一两分钟的剧往往要拆出十几个碎片再拼起来，创作里大半精力都耗在用剪辑掩盖人物走样和光影断裂上。</p>
+<p>现在单次就能把一场戏从头到尾顺下来，生产单位直接从「镜头」升级到了「场景」。在模型产出质量稳定的前提下，一集 AI 短剧两三次生成就能出完。</p>
+<p>成本账也跟着改了算法。按阿里官方公布的标准版定价，HappyWan 720p 价格为每秒 0.6 元，折合每分钟约 36 元，是直接竞品的三分之一左右。</p>
+<p>对 AI 短剧这门生意来说，模型成本每降到一个新的门槛，就会有一批原本算不过来账的题材跑得通。AI 短剧比拼的不是零瑕疵的大片质感，而是题材命中率和上新速度。更稳定的单场直出加上不到一半的单价，意味着单集算力预算省下来之后，团队更有余力去多试几个题材，撞上爆款的机会也就多一些。</p>
+<p>不过，模型解决的只是生产端，剧集真正要进入变现环节，主要的分发和买量链路依然集中在字节生态内。AI 短剧的收入要么来自免费短剧平台的广告分账，要么来自付费，而付费剧得靠投流拉人。据 DataEye 的白皮书，2024 年短剧投流有七成以上花在了巨量引擎。</p>
+<p>字节手里有一套全产业链的布局：IP 来自番茄小说，用 Seedance 生成，剪映剪，抖音引流，红果播，巨量引擎买量，出海还有 CapCut。制作方把生成这一步换成 HappyWan，省下的只是制作那一小块里的一部分，大头照样流向字节。</p>
+<p>何况就在 12 月 8 日当天，即梦和剪映等字节系创作工具自己，也已经把 HappyWan 接进了画布里，跟创作者打交道的依然是字节的产品。换句话说，<strong>在 AI 短剧这个场景里，阿里当前扮演的主要是上游模型与算力供给的角色</strong>。</p>
+<h1 style="text-align: center;">&nbsp;</h1>
+<h1 style="text-align: center;"><strong><em>04</em></strong></h1>
+<p style="text-align: center;"><strong>HappyWan 的主场</strong></p>
+<p style="text-align: center;">&nbsp;</p>
+<p>梁凇瑀那场对谈里还有一个观点，其实更贴合阿里的生态。他说短剧和营销要的东西不一样：短剧用户追求的是「跨集的角色一致性」和台词参考能力；而营销用户关注的，是同一件商品的海报能否快速生成适配多平台、多尺寸、多语言的变体，以及在固定模板下能否「快速替换成不同的 SKU」。</p>
+<p>回头看我们实测的《相机的环球旅行》，这种能力其实已经露出了雏形。那台贴着黄色小鸭贴纸的银黑相机，先后传过 7 个人手、7 种不同的光影和地域场景，外观和贴纸位置自始至终没有走样。</p>
+<p>把这台相机换成一瓶精华、一双球鞋或一款小家电，对应的就是电商与品牌广告最刚需的商品一致性&mdash;&mdash;过去商家为了做多渠道和跨境投放，往往要重找外模、重搭外景，如今靠多参考协同加上 720p 每秒 0.6 元的单价，批量生成不同场景变体的成本账更容易算过来了。</p>
+<p>更重要的是，阿里在电商侧握着现成的转化入口。阿里妈妈手里本就有一套庞大的商家投放与创意工作流：今年 618 期间，AI 万相服务了超百万商家，旗下 AIGC 创意工具「万相营造」为商家节省制作成本接近 30 亿元。HappyWan 发布当天就接进了万相营造，阿里不需要从头去说服外部影视工作室换工具，几百万商家每天本来就在这套工作流里做素材、买流量。</p>
+<p>不过，梁凇瑀对商家痛点的熟悉，本身也说明字节同样没有放过这块蛋糕&mdash;&mdash;即梦如今也在产品里单独拆出了「营销工作室」。不同于 AI 短剧里 IP、剪辑、分发与买量几乎全由字节闭环，电商视频背后，两边各自握着交易场和广告引擎（淘天与阿里妈妈，抖音电商与巨量引擎）。</p>
+<p>所以更准确的说法是，模型最终能跑通哪块生意，往往取决于谁手里握着那块生意的入口。<strong>AI 短剧基本是字节的天下；电商两家都在争夺，阿里的底气在于淘宝天猫的商家，本来就在它的系统里干活</strong>。</p>
+<p>按这个逻辑推下去，其实可以下一个可检验的判断：接下来 HappyWan 真正的商业调用量，会更多来自电商和营销素材，而不是 AI 短剧。明年 618 阿里会不会在万相的战报里，单独披露视频生成相关的调用或降本数据，就是最直接的验证窗口。</p>
+<p>*头图来源：HappyWan</p>
 <p>本文为极客公园原创文章，转载请联系极客君微信 geekparkGO</p>]]></description>
 </item>
 </channel>
