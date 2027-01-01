@@ -6,8 +6,91 @@
 <atom:link href="https://dafei-python.github.io/sspai-weekly/geekpark.xml" rel="self" type="application/rss+xml"/>
 <description>极客公园（全文，图片为 800px webp 缩略图）</description>
 <language>zh-CN</language>
-<lastBuildDate>Thu, 31 Dec 2026 19:57:09 +0800</lastBuildDate>
+<lastBuildDate>Fri, 01 Jan 2027 08:44:12 +0800</lastBuildDate>
 <ttl>60</ttl>
+<item>
+<title><![CDATA[SpaceX 推出 Grok 5，媲美友商旗舰模型；腾讯发全员信：所有业务站上 AI 前线，重启创业；全球 3.5 亿部 iPhone 面临安全威胁]]></title>
+<link>http://www.geekpark.net/news/376244</link>
+<guid isPermaLink="true">http://www.geekpark.net/news/376244</guid>
+<pubDate>Fri, 01 Jan 2027 08:44:12 +0800</pubDate>
+<description><![CDATA[<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/17/54/17545bb95df6a0f3a62276f2cc66242a.png?imageView2/2/w/800/format/webp" /></p>
+<h1>SpaceX 推出 Grok 5 测试版 Grok Bot，首次回复速度提升约六成</h1>
+<p>SpaceX 已向 Ultra 订阅用户和受邀测试者开放 Grok 5 测试版。该公司称，这款新 AI 模型在 Grok Bot 中生成首次回复的速度提高约 60%。</p>
+<p>已订阅 Ultra 的用户可直接使用。其他用户可访问 Grok 测试版页面，点击「Request beta」，并用 Grok 账号登录提交申请。在 iPhone 上订阅 Ultra 的用户，通过网页注册可以每月节省近 60 美元。Grok.com 上 Ultra 的月费为 200 美元，而苹果美国 App Store 中，Grok Build（面向 iPhone 和 iPad）里的 X Ultra 月度订阅标价为 259.99 美元。</p>
+<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/0d/c7/0dc738380fdf447444d0e9a97685c814.png?imageView2/2/w/800/format/webp" /></p>
+<p>Grok 5 主要面向编码和工程场景，擅长应对工程、数学和科学领域的难题，涵盖芯片设计、车辆仿真以及开放性研究问题。SpaceX 的一项测试采用了其工程师在设计可重复使用火箭制导系统时遇到的真实问题。SpaceX 表示，Grok 5 在 SpaceX 和特斯拉的真实工程基准测试中超过其他所有前沿模型，并称这使 SpaceX 跻身顶尖「超级智能」公司的前三位。</p>
+<p>在 Artificial Analysis 智能指数上，SpaceX 给出的 Grok 5 得分为 60，上一代 Grok 4.7 为 34。这一成绩比 Google 的 Gemini 4 Neon 高 1 分，比 OpenAI 的 GPT-6.3 Astra 低 1 分，Anthropic 的 Claude Opus 5.6 得分为 65。（来源：cnBeta）</p>
+<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/4f/b2/4fb26249cc687e6b1e3fce1cf781ea7c.png?imageView2/2/w/800/format/webp" /></p>
+<h1>特斯拉北美推送 FSD v15.2.1 更新，重点优化车速与泊车体验</h1>
+<p>12 月 31 日消息，据 Tesla North 当地时间 2026 年 12 月 30 日报道，特斯拉北美已开始推送 FSD（Supervised，监督版）v15.2.1 更新，此次升级对应软件版本号 2026.44.25.16，主要解决此前车主反映的车辆行驶过慢和泊车不顺畅的问题。</p>
+<p>博主索耶・梅里特（Sawyer Merritt）于北美当地时间 12 月 30 日（周三）下午在 X 平台发文称：「特斯拉 FSD V15.2.1 现已开始推送，我的 Model Y 正在下载中。该版本带来了车速与泊车方面的改进。」其配图截图显示，该更新的软件版本号为 2026.44.25.16。</p>
+<p>就在当地时间本周一晚间，特斯拉自动驾驶负责人段鹏飞（Phil Duan）曾提前透露 v15.2.1 模型已经定稿，并承诺将在新年前推送，重点带来「车速（尤其是 YL 车型）与泊车方面的进一步改进」。随着 12 月 30 日正式启动推送，特斯拉也赶在跨年前一天兑现了这一承诺。（来源：IT 之家）</p>
+<p>&nbsp;</p>
+<h1>腾讯发布新年全员信：所有核心业务站上 AI 前线，开启新一轮创业</h1>
+<p>12 月 31 日，腾讯总办发布全员邮件，回顾了 2026 年业务并展望 2027 年 AI 战略。面向未来，腾讯提出三大方向：一是坚定发展 AI 新业务，从连接的普惠走向智能的普惠；二是让所有核心业务站在 AI 革命最前线，开启新一轮创业；三是以联合作战凝聚整体优势，让核心业务与 AI 新业务彼此赋能，推动整个腾讯在 AI 时代获得新生。信中还提出，管理团队要率先改变，打破组织壁垒，减少不必要的层级和流程，让技术、知识、人才和资源充分流动，让一线的好想法更快获得支持，让优秀的人跨越组织边界，共同解决最有价值的问题。（来源：36 氪）</p>
+<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/34/31/3431bee2b1e954d229aa348653ab00f2.png?imageView2/2/w/800/format/webp" /></p>
+<h1>苹果将 2019 款 15 英寸 MacBook Pro 列入过时产品名单</h1>
+<p>苹果已将 2019 款 15 英寸 MacBook Pro 加入其「复古与过时产品」名单中的「过时」类别。这意味着该机型原则上不再有资格获得硬件维修服务。</p>
+<p>按照苹果的规定，产品停止对外销售超过七年，就会被视为过时产品。不过，Mac 笔记本电脑在零部件供应允许的情况下，仍可能在最长十年内享受仅限电池的维修服务。</p>
+<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/80/e4/80e47138cf68ca60a597051040685c84.png?imageView2/2/w/800/format/webp" /></p>
+<p>2019 款是 MacBook Pro 系列中最后一款 15 英寸机型。它于当年 5 月发布，首次为该系列提供八核处理器选项，但仅在售六个月，就被首款 16 英寸 MacBook Pro 取代。</p>
+<p>这款 15 英寸笔记本搭载了经过改进的蝶式键盘，这种键盘此前饱受批评。苹果在新机发布当天，同步宣布将相关键盘纳入免费维修计划。</p>
+<p>随后推出的 16 英寸 MacBook Pro 重新采用剪刀式键盘结构，并恢复了实体 Esc 键，受到用户欢迎。（来源：cnBeta）</p>
+<p>&nbsp;</p>
+<h1>曝飞书 CEO 谢欣转岗至宏观政策研究团队</h1>
+<p>12 月 31 日下午消息，据媒体报道，飞书 CEO 谢欣将在字节跳动内部转岗至宏观政策研究团队，关注 AI 相关议题。同时，谢欣还将继续兼任飞书首席顾问，服务飞书产品及客户。</p>
+<p>今年 7 月，字节跳动启动面向 AI 业务的组织调整，加强豆包、飞书、火山引擎在企业生产力场景的产品与服务协同。根据调整方案，飞书产品团队与豆包产品团队将整合，成立新的豆包产品团队，由豆包负责人赵祺负责，谢欣向赵祺汇报。</p>
+<p>今年 11 月，有消息称，谢欣将从字节跳动离职。彼时，字节相关负责人回应称，该信息不准确。谢欣本人也在朋友圈发文辟谣。</p>
+<p>公开资料显示，谢欣 2014 年加入字节跳动，担任字节副总裁，最早负责效率工程、HR 系统（飞书 People），2016 年牵头立项 Lark（飞书前身），从 0 到 1 打造飞书，2019 年飞书对外商业化。</p>
+<p>12 月 16 日，梁汝波在 Force 大会上披露，豆包工作与飞书的年度经常性收入（ARR）合计已突破 65 亿元。（来源：新浪科技）</p>
+<p>&nbsp;</p>
+<h1>《愤怒的小鸟》回归首日吸引 440 万用户，登顶苹果等多家应用商店榜单</h1>
+<p>12 月 31 日下午消息，《愤怒的小鸟：经典归来》公布公测首日战报。游戏上线 24 小时内吸引了 440 万用户，登顶苹果 App Store 中国区免费总榜，并在 TapTap、VIVO、鸿蒙游戏、B 站、好游快爆等平台的游戏榜单上位列第一。</p>
+<p>作为全球最具代表性的休闲游戏 IP 之一，《愤怒的小鸟》自 2009 年问世以来，系列游戏全球累计下载量已突破 50 亿次。</p>
+<p>此次《愤怒的小鸟：经典归来》重返中国大陆市场，自预约阶段便受到广大玩家的关注，公测前累计预约量达 1300 万。随着游戏正式上线，短短 24 小时内便吸引 440 万用户加入。</p>
+<p>游戏公测相关话题在各大社交媒体平台持续发酵，「愤怒的小鸟游戏上线」「愤怒的小鸟公测 PV」「愤怒的小鸟重返猪猪岛」等相关话题登上抖音、B 站、微博等平台热搜。（来源：新浪科技）</p>
+<p>&nbsp;</p>
+<h1>P-256 正式被弃用！美国五部门点名 4 类高危加密算法，2027 年底后禁用</h1>
+<p>12 月 31 日消息，在引发数周猜测之后，美国国家安全局（NSA）联合美国国家情报总监办公室（ODNI）、国家网络总监办公室（ONCD）、网络安全和基础设施安全局（CISA）以及国家标准与技术研究院（NIST）于当地时间 2026 年 12 月 30 日发布后续联合声明，正式点名需要优先加速迁移至后量子密码（PQC）的 4 类脆弱加密算法。</p>
+<p>这 4 类被要求加速淘汰的算法分别为：DSA（数字签名算法）；已弃用的 Diffie-Hellman 群（例如 IKE 群 22、23 与 24）；基于配对的椭圆曲线密码学（Elliptic Curve Pairing-based cryptography）；除 P-384 或 P-521 之外的素域椭圆曲线密码学（包括广泛使用的 ECDH P-256、ECDSA P-256 和 Ed25519）。</p>
+<p>联合声明指出，上述类别中，DSA、已弃用的 Diffie-Hellman 群以及基于配对的椭圆曲线密码学风险最高，应立即通过更新配置或采用补偿性控制措施隔离攻击暴露面；其余椭圆曲线密码学则应按照 NSA 安全公告及 NIST、CISA 指南迅速推进迁移。美国国家安全系统业主被要求迁移至商业国家安全算法套件 CNSA 2.0（过渡期内可暂用 CNSA 1.0）。（来源：IT 之家）</p>
+<p>&nbsp;</p>
+<h1>黑客加紧开发漏洞利用工具，研究人员警告全球 3.5 亿部 iPhone 恐面临安全威胁</h1>
+<p>1 月 1 日消息，据路透社报道，当地时间 12 月 31 日，移动安全公司 iVerify 和浏览器安全公司 Report URI 的研究人员警告，黑客正加紧开发一套漏洞利用工具，全球数亿部 iPhone 的安全或将受到威胁。</p>
+<p>两家公司向路透社提供的调查结果显示，一伙身份不明的黑客尝试将近期发现的两个漏洞串联起来，反复测试、改进恶意代码。</p>
+<p>研究人员将这套漏洞利用工具包命名为「d0wnp0ur」。一旦得手，黑客就有可能通过窃取网络流量数据，绕过密码、短信验证码乃至安全密钥等身份验证手段，直接登录受害者的账户。</p>
+<p>iVerify 威胁情报主管奥斯汀 &middot; 拉森指出：「发动这类攻击的门槛确实降下来了，技术水平无论高低，都有能力发动这样的攻击。」</p>
+<p>拉森还提到，一些对外开放的大模型几乎不设安全限制，借助这些模型，更多不同技术水平的黑客都能迅速找出漏洞，或通过逆向分析软件补丁，攻陷尚未更新系统的设备。</p>
+<p>iVerify 估计，全球仍有多达 3.5 亿部 iPhone 尚未升级至最新版 iOS 27.3，相当于每 3 部在用的 iPhone 中就有 1 部可能受到 d0wnp0ur 的威胁。（来源：IT 之家）</p>
+<p>&nbsp;</p>
+<h1>智能戒指制造商 Oura 提交空白招股书，21 亿美元 IPO 重启在即</h1>
+<p>智能戒指制造商 Oura 在周三提交了一份新的空白申报文件（指 SEC 允许发行人在正式提交招股书前，先以空白形式提交注册文件，保留后续填写发行条款的灵活性），撤回了此前 21 亿美元 IPO 的定价条款。据了解，这家总部位于旧金山、2013 年成立于芬兰的健康科技公司三个月前刚刚在距离敲钟仅一步之遥时踩下刹车。（来源：新浪财经）</p>
+<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/3d/0a/3d0a8c057bccfb334be53075188866b0.png?imageView2/2/w/800/format/webp" /></p>
+<h1>比亚迪仰望 U9X MINI 漂移车发布：1:2 复刻超跑造型，配同款大尾翼</h1>
+<p>12 月 31 日消息，比亚迪旗下仰望汽车发布了仰望 U9X MINI 漂移车，以 1:2 的比例复刻了仰望 U9X 超跑的经典造型，支持真人驾驶。</p>
+<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/c1/78/c1788ad7d3b934898ca686a17beb0c05.png?imageView2/2/w/800/format/webp" /></p>
+<p>官方发布的宣传海报上印有「仰望 &times; 英索车业」字样。仰望汽车还公布了一段时长约两分钟的演示视频，展示了大小两辆仰望 U9X 在赛道上同场驰骋的画面。</p>
+<p>这款 MINI 漂移车沿用了原车的红黑配色及「01」号赛车涂装，保留了低趴的车身姿态、标志性前大灯以及大尺寸固定式尾翼等设计，并采用开放式单座座舱，驾驶者的头部和肩部露在车身上方。</p>
+<p>事实上，今年的金盏速度节上，仰望就曾展示过采用 U9X 同款涂装的迷你漂移车，现场观众可在限定场地内体验甩尾、绕圈等驾驶项目。12 月 16 日，仰望汽车正式发布了这款漂移车的预热视频。</p>
+<p>作为这款漂移车的原型，仰望 U9 Xtreme（简称 U9X）于今年 11 月 1 日在阿联酋阿布扎比创下 503.17 公里 / 小时的极速成绩，拿下量产车单向最高车速、纯电动量产车单向最高车速两项吉尼斯世界纪录。（来源：IT 之家）</p>
+<p>&nbsp;</p>
+<h1>小米澎程新内饰「砂陶米 / 摩卡棕双色」上线，全系可选</h1>
+<p>12 月 31 日消息，小米澎程公布新年新内饰：砂陶米 / 摩卡棕双色，2027 年 1 月 1 日 0 点，正式上线，全系可选。</p>
+<p>砂陶米与摩卡棕此前已是澎程的在售内饰配色。据小米澎程 2026 年 10 月 21 日公布的车主选配数据，摩卡棕是选择占比最高的内饰，达到 56%。</p>
+<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/66/21/6621bbb3afa2169047601fc50d9f513a.png?imageView2/2/w/800/format/webp" /></p>
+<p>据官方公布信息，澎程 N70 采用 2+3 大五座布局，纯平地板长 2584mm，舱内最大可用面积 4.01㎡，配 5 根超长滑轨，二排座椅移动行程 600mm，后移后最大乘坐空间 1410mm。N70 前排配 8.8 英寸液晶仪表、20 英寸 HUD 与 16.1 英寸中控屏，内置 HyperOS 座舱系统，标配超级小爱，支持车内音区语音交互与车外语音控制。</p>
+<p>价格方面，澎程在中国内地市场指导价为 N70 Pro 20.99 万元起、N70 Max 23.99 万元起、N90 Max 探索版 29.99 万元起。</p>
+<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/c5/32/c5328e48708bb500abb576df98faedbe.png?imageView2/2/w/800/format/webp" /></p>
+<p>无人出租车也能带毛孩子了 马斯克宣布 Cybercab 解禁普通宠物</p>
+<p>日前，特斯拉 CEO 马斯克在 X 平台发文表示，将调整无人驾驶出租车的服务条款，允许乘客携带宠物出行，无论这些宠物是否属于服务动物。不过，马斯克也强调，乘客仍需对车辆内部的清洁负责，但能够与自己的宠物一起出行非常重要。</p>
+<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/a8/03/a8035e255b5eb94eec96dbec0eb64477.png?imageView2/2/w/800/format/webp" /></p>
+<p>据悉，此事起源于一段乘客搭乘 Cybercab 的视频。一名女性乘客携带服务犬上车后，车辆识别到了犬只，特斯拉 Robotaxi 客服随后联系该乘客，确认其携带的是服务犬。</p>
+<p>按照特斯拉官网目前公布的乘车规定，残障人士可以携带服务动物乘坐 Cybercab，但普通宠物并不在允许乘车的范围内。</p>
+<p>此次马斯克明确表态，意味着未来普通宠物也有望获得乘车资格。不过，宠物种类、体型限制以及新规具体生效时间暂未公布。</p>
+<p>值得注意的是，特斯拉目前已经针对 Robotaxi 乘客制定了车辆清洁及损坏收费标准。</p>
+<p>根据特斯拉官网信息，轻度污渍或遗留垃圾最高收取 10 美元清洁费，中度污染收取 50 美元，严重污染则收取 150 美元，分别约合人民币 67 元、335 元和 1005 元。</p>
+<p>上述收费标准目前并非专门针对携带宠物的乘客，后续是否会为宠物乘车制定额外规则，仍有待特斯拉公布。（来源：快科技）</p>]]></description>
+</item>
 <item>
 <title><![CDATA[当辅助驾驶越来越普及，我们该如何衡量它的进步？]]></title>
 <link>http://www.geekpark.net/news/376242</link>
@@ -2625,91 +2708,6 @@
 <p>在这条赛道上，地平线有几个技术判断有些意思：第一，在具身智能里，带宽比单纯的算力更重要；第二，具身智能的终局一定是端侧模型。为此，地平线开源了面向具身智能的 HoloWorld 模型框架，试图把汽车上验证过的端侧计算和模型能力，复刻到千行百业的机器人身上。</p>
 <p>如果把时间拉长，地平线和汽车行业在 2026 年的这场寒冬并不稀奇。八九十年代的 PC 时代，移动互联网浪潮，在技术大爆发的前夜，都经历过类似虚火过旺、泡沫挤压、行业真正成熟的过程。</p>
 <p>2026 年的煎熬，只是物理 AI 产业的一次「成人礼」。能够穿越周期，在牌桌上留到最后的玩家，是那些真正沉下心来帮客户解决痛点，能给行业和用户创造真实价值的公司。</p>]]></description>
-</item>
-<item>
-<title><![CDATA[AI 动画走到新拐点，OiiOii 和可灵想寻找 AI 时代的神笔马良]]></title>
-<link>http://www.geekpark.net/news/375768</link>
-<guid isPermaLink="true">http://www.geekpark.net/news/375768</guid>
-<pubDate>Tue, 22 Dec 2026 14:22:44 +0800</pubDate>
-<description><![CDATA[<p style="text-align: left;"><strong style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;">作者｜甘德</strong></p>
-<div data-page-id="VoMJdAFgIo4jwYxaiIBc3L1AnGg" data-lark-html-role="root" data-docx-has-block-data="false">
-<div style="text-align: left;"><strong>编辑｜郑玄</strong></div>
-<div>&nbsp;</div>
-</div>
-<p>过去几天，X 上突然又有很多动画作品爆了。</p>
-<p>一个《鬼灭之刃》、《火影忍者》和《海贼王》的人物打斗混剪在 X 上获得了 160 万播放量，一个此前很少见的带有强烈 Sakuga 特征，尤其接近汤浅政明动画美学的日式手绘作品，在发布一周内有 800 万人看过。</p>
-<p>这些作品背后，有很多是 OiiOii 平台上的创作者用最新的 Kling 4.5 Preview 模型所制作的。</p>
-<p>海外创作者 umamiframes，凭借一场酣畅淋漓拳拳到肉的打斗动画，在 ins 上获得超 80 万点赞，1300 万播放。</p>
-<p><iframe src="//player.bilibili.com/player.html?isOutside=true&amp;aid=117828485122030&amp;bvid=BV1XmU6zGEqc&amp;cid=44663574139&amp;p=1" frameborder="no" scrolling="no" allowfullscreen="allowfullscreen"></iframe></p>
-<p>海外创作者 umamiframes，来源 ins</p>
-<p>创作者 Aurora MJ 则做出了一场 王维 vs 白居易的大战，两人的诗句被具像化成交锋的兵器，在抖音斩获 37 万点赞</p>
-<p><iframe src="//player.bilibili.com/player.html?isOutside=true&amp;aid=117828485121021&amp;bvid=BV1XmU6zGERs&amp;cid=44663574203&amp;p=1" frameborder="no" scrolling="no" allowfullscreen="allowfullscreen"></iframe></p>
-<p>创作者 Aurora MJ，来源抖音</p>
-<p>从 Seedance 2.6、HappyWan 到最新的 Kling 4.5 Preview，几乎每一次前沿视频模型在动画生成能力上有所突破，都能很快在 OiiOii 上看到相应的模型更新。Kling 4.5 Preview 在模型上线几乎同一时间迅速出现在了 OiiOii 的模型选项里，并且在 OiiOii 模型竞技场的动漫赛道的最新排名中一骑绝尘。</p>
-<p>在动画创作这个相对垂直的领域，专业 Agent 和前沿视频模型的结合，正在成为一种趋势。</p>
-<h1>&nbsp;</h1>
-<h1 style="text-align: center;"><strong><em>01</em></strong></h1>
-<p style="text-align: center;"><strong>最好的动画模型，</strong></p>
-<p style="text-align: center;"><strong>需要理解动画的 OiiOii</strong></p>
-<p>&nbsp;</p>
-<p>从目前国内外创作者的反馈来看，可灵无疑是市面上最好的动画生成模型之一。</p>
-<p>这次可灵把单次视频生成时长延长到了 45 秒，提示词容量扩充到了 16000 tokens。在动画生成上，它对复杂运镜、连续动作和多镜头叙事的处理能力尤其突出。过去需要分成七八段分别生成，再通过后期剪辑完成的一场打戏，现在可以尝试把几十个分镜写进同一条生成指令里。</p>
-<p><iframe src="//player.bilibili.com/player.html?isOutside=true&amp;aid=117828485121718&amp;bvid=BV1XmU6zGEYe&amp;cid=44663574099&amp;p=1" frameborder="no" scrolling="no" allowfullscreen="allowfullscreen"></iframe></p>
-<p>但是动画制作独特的复杂性决定了，AI 动画生成要真正提高生产力，模型生成能力提高只是一方面，更多的卡点在整个动画制作的流程中。</p>
-<p>这也是为什么最好的动画模型，<strong>需要 OiiOii 这个最理解动画制作工作流的 agent 才能真正把生产力释放出来。</strong></p>
-<p>动画制作有两个鲜明特点。</p>
-<p>一是庞大的前期设定工作。真人电影可以通过选角和勘景，从现实世界里获取大量现成的素材。动画里的人物、服装、道具、建筑，甚至一个角色走路的姿势，都需要被事先设计。这些设定又需要在此后的几百个镜头里，被不同工种、不同制作工具反复调用，并保持一致。</p>
-<p>二是动画有一套自己的创作规律。过去视频模型花了很长时间学习现实世界的物理规律，到了动画里，有时需要主动偏离它们。动画师会故意拉长人物的身体，用几张单独拿出来看比例相当奇怪的画，换取一个动作在连续播放时的速度感。这些形变发生在什么时刻、持续几帧，都需要创作者有相当细致的控制。</p>
-<p>动画创作既有大量依赖依赖创造性的部分，也需要贯穿整个制作周期的大量重复性劳动来做支撑。这也让它成为所有影像创作类型里，或许最适合 Agent 介入的一种。而作为全球首个动画创作 Agent，OiiOii 一直的迭代方向，就是如何把动画工业积累下来的专业制作经验，沉淀为一整套越来越完善的工作流。</p>
-<p>现在 OiiOii 动画制作的工作流已经可以实现 7 个 Agent 串联，覆盖艺术指导、剧本创作、角色设计、场景设计、道具设计、分镜和音效等制作环节。在此基础上，又围绕动画创作者对一致性和可控性的要求开发了一系列专业工具。把原本分散的制作环节连接起来，这也是为什么 Kling 4.5 Preview 的能力能够最大程度得到释放。</p>
-<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/fb/74/fb747ecca63f517bcd57bc22d348bef0.png?imageView2/2/w/800/format/webp" /></p>
-<p>如果你想快速生成一条酷炫的动画视频，OiiOii 已经在平台上线了 Kling 4.5 Preview 的动画模版专区，点击就能看到现成的完整提示词，只要上传你的参考图 or 简单修改，就能快速生成你想要的爆款动画。</p>
-<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/04/8f/048f59913bdac2e4cfefd644a6d4f378.png?imageView2/2/w/800/format/webp" /></p>
-<p>如果你想从 0 开始创作一个自己的动画故事,可以试试 OiiOii 专门针对 Kling4.5 Preview 推出的动画 Skill。</p>
-<p>可灵 4.5 Preview 采用的是首尾帧参考,那么要制作一场超过 45 秒、涉及多个角色的复杂打斗,难点并不仅仅是如何写出几段足够精准的提示词,还有参考图的准确性、多片段衔接的人物一致性，以及怎么安排动作节拍、规划镜头调度,能最大程度发挥可灵 4.5 的导演级运镜优势。</p>
-<p>比如给它一个故事灵感:</p>
-<p>做一条 45 秒横屏手绘动画。夜市收摊，摊主和送货员追一盏滚向河边的红纸灯。先做一张普通首帧图。追逐用低机位跟拍，灯将落水时突然静下来，最后让风把灯送回掌心。只要环境声，不要字幕。</p>
-<p>OiiOii 会先把这段剧情扩展成一个完整的故事脚本：</p>
-<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/e4/cc/e4ccb2306056860bb7c8eea72f925a6b.png?imageView2/2/w/800/format/webp" /></p>
-<p>然后形成首帧图：</p>
-<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/bd/ee/bdee79ae124c023ee39b4ab71539ad1d.png?imageView2/2/w/800/format/webp" /></p>
-<p>以及最后的成片：</p>
-<p><iframe src="//player.bilibili.com/player.html?isOutside=true&amp;aid=117828501897484&amp;bvid=BV1DQU6zzEz6&amp;cid=44663574232&amp;p=1" frameborder="no" scrolling="no" allowfullscreen="allowfullscreen"></iframe></p>
-<p>对于有专业制作经验的动画创作者，OiiOii 也保留了足够的创作自由度，让他们能够进一步控制镜头、动作和角色表演。</p>
-<p>从前期设定、镜头预演到生成和后期修改，OiiOii 解决的是整部动画如何被高效、可控地制作出来的问题，而 Kling 4.5 Preview 则进一步提高了最终作品的表现力。</p>
-<p>一部动画的制作周期里，修改和续写可能发生无数次。这种创作时的纠结不会因为 AI 成为新的创作工具后就消失，但动画生成中每一次新的修改和续写在一致性上的遵循程度，直接决定了整个创作过程的工作量。</p>
-<p>前沿的动画生成模型和懂制作流程的动画 Agent 结合，就有机会将动画制作这件事推到更多人面前。</p>
-<h1>&nbsp;</h1>
-<h1 style="text-align: center;"><strong><em>02</em></strong></h1>
-<p style="text-align: center;"><strong>AI 动画开始变成</strong></p>
-<p style="text-align: center;"><strong>一个所有人的机会</strong></p>
-<p>&nbsp;</p>
-<p>大模型在几年里迅速降低了从文字、图片、到音乐和视频生产的门槛，动画一直有点特殊。</p>
-<p>传统动画制作的三道老门槛&mdash;&mdash;动辄以年为单位的制作周期、庞大的制作人力需求、高成本&mdash;&mdash;让它允许一个人创造出几乎任何他能想象到的世界，却往往需要一家公司的体量才能把这个世界完整的呈现出来。</p>
-<p>相比于模型层的 Kling 4.5 Preview 们，OiiOii 作为动画 agent 的迭代方向，是用更好的工程能力去降低整个动画制作的门槛和成本。</p>
-<p>在 OiiOii 的创作者生态中，已经有一批原本不属于动画行业的人，开始依靠一个人的创意和一套 AI 工作流，做出拥有百万粉丝、数亿播放量的动画 IP。</p>
-<p>今年 9 月，大学专业是电气工程及自动化的郭紫翔开始创作一部没有对白的动画《呱呱历险记》。一只青蛙和一条小蛇，为了不成为鬣狗的盘中餐，每集都要想出一些稀奇古怪的办法自救。郭紫翔毕业后做过几年宣传片导演，此前从未做过动画。今年 8 月开始自学 AI 创作，两个月里，这个系列累计播放量超过 4 亿，账号粉丝突破 113 万。</p>
-<p>《呱呱历险记》爆火的几个月前，另一位创作者阿盐发布了一部 20 分钟的动画《穿越山海经》。这部阿盐一个人用 OiiOii 做完的动画讲的是孙悟空、杨戬和哪吒一起去《山海经》的世界里打怪探险的故事。他把这部作品发布在抖音上，获得了超过 450 万点赞，一周内涨了 60 万粉丝。</p>
-<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/66/52/66529c64dbd1109a822e4d9ca91435f5.png?imageView2/2/w/800/format/webp" /></p>
-<p>比起郭紫翔，阿盐此前离影视创作更远，他大学读的是土木工程，毕业后从事国际商贸工作。在《穿越山海经》之前没有任何动画和影视行业的从业经历。</p>
-<p>类似的故事还在不断发生。此前离动画行业很远的一批人，正在凭借 OiiOii 这样的工具进入这个行业。</p>
-<p>每一次新工具的出现，除了提高原有从业者的生产效率，也势必会改变创作者的构成。当动画这种想象力几乎没有边界、过去却被创作门槛限制的艺术形式，开始向阿盐、郭紫翔这样的「门外汉」敞开大门，新的故事和表达方式才真正有了生长的土壤。</p>
-<h1 style="text-align: center;">&nbsp;</h1>
-<h1 style="text-align: center;"><strong><em>03</em></strong></h1>
-<p style="text-align: center;"><strong>别停留在单个 爆款，</strong></p>
-<p style="text-align: center;"><strong>AI 动画进入「IP 复利」时代</strong></p>
-<p style="text-align: center;">&nbsp;</p>
-<p>门槛降低之后，做出一条爆款不再是遥不可及的难事。但对真正想把创作当成事业的人来说，第一条爆款只是起点，真正的考验在于如何复制并将其沉淀成可以长期创造价值的「IP」。</p>
-<p>在传统动画制作里，一个故事连载越久，意味着重复的劳动量就越大。一个角色的形象可能在创作的第一天就定了稿，动画师却要在接下来的几年里一遍遍重绘，并时刻留意不同角度、动作和表情下的人物形象是否符合角色设定。</p>
-<p>而借助 OiiOii 这样的动画 Agent，创作者可以把自己打磨好的角色设定、场景资产，甚至一套已经验证过的动画制作方法，长期保存下来，在后续每一集里反复调用。第一集里投入的精力，会持续降低后面几十集的制作成本。</p>
-<p>这种复利已经可以在个人创作者身上跑通。郭紫翔用 OiiOii 实现了大约一天制作一集动画的更新效率。《呱呱历险记》靠高频连载建立起影响力后，已经有多个广告品牌、潮玩厂商、影视公司找来合作；同样用 OiiOii 创作的《别闹了法姥》，三个月的时间全网涨粉 169 万，靠着丰富的生活场景和人物互动，拿下了得物、美的、亚朵等品牌合作。当繁琐的执行交给 AI，所有创作者都能从中受益，可以把最宝贵的精力留给讲故事、塑造人物。</p>
-<p>工具降低了创作动画的门槛，但要让更多新人把脑子里的故事变成好作品、好 IP，往往还需要一个能被行业、被观众看到的舞台，以及冷启动阶段必须的资金支持。</p>
-<p>12 月 21 日， OiiOii 发起「百万现金 召唤神笔马良」全球原创动画短片大赛，邀请创作者来用 Kling 4.5 Preview 制作动画作品。大赛时间是 12 月 21 日至明年 1 月 15 日，总奖池是 100 万，单条最高的奖金也会高达 20 万。</p>
-<p style="text-align: center;"><img src="https://imgslim.geekpark.net/uploads/image/file/33/be/33bea47d7bc5a40c1d80d8dc2bd4de61.png?imageView2/2/w/800/format/webp" /></p>
-<p>对于那些有天马行空的想法，但在动画制作上还稍显生疏的创作者，OiiOii 的创作 Skill 和大量创作模板，让他们也有机会在这场比赛里，凭一个好故事获得关注。</p>
-<p>一部参赛短片，或许就是一个原创动画 IP 的起点。</p>
-<p>*头图来源：OiiOii</p>
-<p>本文为极客公园原创文章，转载请联系极客君微信 geekparkGO</p>]]></description>
 </item>
 </channel>
 </rss>
